@@ -4,8 +4,8 @@
    main.js (heroShapes) cambia de figura un punto a la vez, al azar: punto y
    figura distintos cada vez (círculo, cuadrado, triángulo, rombo). Aquí solo
    viven las figuras y la transición entre ellas.
-   El logotipo ALGOLOCAL no se anima: siempre sólido. Abajo, una línea que
-   baja invita a hacer scroll.
+   El logotipo ALGOLOCAL no se anima: siempre sólido, abajo, justo arriba de
+   "Desliza". La línea de "Desliza" baja con una gota que cambia de color.
    Caída y figuras usan propiedades distintas (translate / rotate, scale,
    border-radius, clip-path) para no pisarse.
    ========================================================================== */
@@ -23,8 +23,12 @@
   padding: 0 24px;
 }
 
-.hero .dots {
-  margin-bottom: var(--hero-gap);
+/* Logotipo abajo, justo arriba de "Desliza" (los puntos quedan al centro) */
+.hero__brand {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: var(--hero-brand-bottom);
 }
 
 /* --- Caída --- */
@@ -106,13 +110,23 @@
   top: -16px;
   width: 1px;
   height: 16px;
-  background: var(--color-text);
-  animation: cue-drip 2.2s cubic-bezier(0.6, 0, 0.4, 1) infinite;
+  background: var(--brand-red);
+  animation:
+    cue-drip var(--cue-drip) cubic-bezier(0.6, 0, 0.4, 1) infinite,
+    cue-colors calc(var(--cue-drip) * 4) step-end infinite;
 }
 
 @keyframes cue-in {
   from { opacity: 0; }
   to { opacity: 1; }
+}
+
+/* Cada gota cambia de color: rojo → verde → azul → amarillo */
+@keyframes cue-colors {
+  0%   { background: var(--brand-red); }
+  25%  { background: var(--brand-green); }
+  50%  { background: var(--brand-blue); }
+  75%  { background: var(--brand-yellow); }
 }
 
 @keyframes cue-drip {

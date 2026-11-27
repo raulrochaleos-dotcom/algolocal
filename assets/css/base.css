@@ -85,6 +85,34 @@ img {
   color: var(--color-muted);
 }
 
+/* Etiqueta en azul ALGOLOCAL (texto) */
+.label--blue {
+  color: var(--brand-blue);
+}
+
+/* Etiqueta con un punto de color de marca antes del texto.
+   Para verde y amarillo se usa el punto y no el texto: en letra tan pequeña
+   no tienen contraste suficiente sobre blanco. */
+.label--dot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.label--dot::before {
+  content: "";
+  flex: none;
+  width: var(--dot-size-sm);
+  height: var(--dot-size-sm);
+  border-radius: 50%;
+  background: var(--label-dot, var(--brand-blue));
+}
+
+.label--dot-red { --label-dot: var(--brand-red); }
+.label--dot-green { --label-dot: var(--brand-green); }
+.label--dot-blue { --label-dot: var(--brand-blue); }
+.label--dot-yellow { --label-dot: var(--brand-yellow); }
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
