@@ -332,3 +332,36 @@
     height: 100svh;
   }
 }
+
+/* --- Foto firmada con el logo de ALGOLOCAL (esquina inferior izquierda) --- */
+.photo-full--signed {
+  position: relative;
+}
+
+.photo-sign {
+  position: absolute;
+  left: var(--gutter);
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-bg);
+  filter: drop-shadow(0 1px 6px rgba(0, 0, 0, 0.45));
+}
+
+.photo-sign .dots--small {
+  grid-template-columns: repeat(2, 10px);
+  gap: 4px;
+}
+
+.photo-sign .dots--small .dots__dot {
+  width: 10px;
+  height: 10px;
+}
+
+.photo-sign__name {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
