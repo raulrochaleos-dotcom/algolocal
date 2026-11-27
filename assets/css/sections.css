@@ -2,9 +2,9 @@
    sections.css — Estilos por sección de la página (en orden de aparición)
    ========================================================================== */
 
-/* --- 1. Loader: ver loader.css --- */
+/* --- 1. Portada: ver hero.css --- */
 
-/* --- 2. Logotipo (primera pantalla al terminar el loader) --- */
+/* --- 2. Logotipo --- */
 .brand {
   min-height: 640px;
   display: flex;
@@ -13,11 +13,6 @@
   justify-content: center;
   text-align: center;
   padding: 96px 24px;
-}
-
-.brand--first {
-  min-height: 100vh;
-  min-height: 100svh;
 }
 
 .brand__name {

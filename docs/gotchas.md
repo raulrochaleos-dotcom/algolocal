@@ -78,6 +78,9 @@
 
 ## Loader
 
+### 2026-11-27 · A Raúl no le gustan las capas que se desvanecen
+- **Preferencia:** la página se recorre con el scroll natural. Nada de overlays que desaparezcan ni bloqueo de scroll.
+
 ### 2026-11-27 · Un loader nunca debe depender solo de JS
 - **Riesgo:** si `main.js` falla, la pantalla blanca se queda para siempre.
 - **Solución:** respaldo con animación CSS que lo oculta a los 3 s (`--loader-fallback`). El bloqueo de scroll solo aplica con la clase `.js`.

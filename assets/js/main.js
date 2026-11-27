@@ -10,33 +10,28 @@
   // main.js se carga con defer, antes de pintar el contenido de abajo.
   document.documentElement.classList.add("js");
 
-  var LOADER_MIN_MS = 600;   // evita parpadeo si todo carga al instante
-  var LOADER_MAX_MS = 2500;  // nunca dura más que esto
+  var LOADER_MIN_MS = 600;   // latido mínimo, para que no parpadee
+  var LOADER_MAX_MS = 2500;  // latido máximo, aunque algo siga cargando
 
   var INSTAGRAM_EMBED_SRC = "https://www.instagram.com/embed.js";
 
   /**
-   * Loader: espera a que la página y las fuentes carguen, con un mínimo para
-   * que no parpadee y un máximo para que nunca haga esperar de más.
+   * Portada: los puntos laten mientras carga la página y las fuentes, con un
+   * mínimo para que no parpadee y un máximo para no alargarlo. No oculta nada:
+   * la portada se queda y se recorre con el scroll normal.
    */
-  function initLoader() {
-    var loader = document.getElementById("loader");
-    if (!loader) return;
+  function initHeroLoading() {
+    var hero = document.getElementById("hero");
+    if (!hero) return;
 
-    var root = document.documentElement;
     var start = Date.now();
-    var closed = false;
-    root.classList.add("is-loading");
+    var done = false;
 
-    function close() {
-      if (closed) return;
-      closed = true;
+    function finish() {
+      if (done) return;
+      done = true;
       var wait = Math.max(0, LOADER_MIN_MS - (Date.now() - start));
-      setTimeout(function () {
-        loader.classList.add("is-done");
-        loader.setAttribute("aria-hidden", "true");
-        root.classList.remove("is-loading");
-      }, wait);
+      setTimeout(function () { hero.classList.add("is-loaded"); }, wait);
     }
 
     var pageLoaded = new Promise(function (resolve) {
@@ -45,8 +40,8 @@
     });
     var fontsLoaded = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
 
-    Promise.all([pageLoaded, fontsLoaded]).then(close, close);
-    setTimeout(close, LOADER_MAX_MS);
+    Promise.all([pageLoaded, fontsLoaded]).then(finish, finish);
+    setTimeout(finish, LOADER_MAX_MS);
   }
 
   /**
@@ -124,7 +119,7 @@
     if (el) el.textContent = String(new Date().getFullYear());
   }
 
-  initLoader();
+  initHeroLoading();
 
   document.addEventListener("DOMContentLoaded", function () {
     revealOnScroll();

@@ -2,7 +2,7 @@
 
 - **Propuesto por:** Raúl Rocha Leos
 - **Fecha:** 2026-11-27
-- **Estado:** ✅ Ejecutado. En la prueba local cerró en ~0.9 s; sin JS se oculta a los 3 s; con movimiento reducido no late.
+- **Estado:** ↩️ Reemplazado por [portada con scroll natural](2026-11-27-portada-scroll-natural.md) (a Raúl no le gustó el desvanecido). Ejecutado antes: En la prueba local cerró en ~0.9 s; sin JS se oculta a los 3 s; con movimiento reducido no late.
 
 ## Lo que se pidió
 

@@ -42,12 +42,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
-  <!-- ===== Estilos (orden: tokens → base → componentes → secciones → loader) ===== -->
+  <!-- ===== Estilos (orden: tokens → base → componentes → secciones → portada) ===== -->
   <link rel="stylesheet" href="/assets/css/tokens.css">
   <link rel="stylesheet" href="/assets/css/base.css">
   <link rel="stylesheet" href="/assets/css/components.css">
   <link rel="stylesheet" href="/assets/css/sections.css">
-  <link rel="stylesheet" href="/assets/css/loader.css">
+  <link rel="stylesheet" href="/assets/css/hero.css">
 
   <!-- ===== Datos estructurados (schema.org, JSON-LD) ===== -->
   <script type="application/ld+json">
@@ -120,19 +120,18 @@
 </head>
 <body>
 
-  <!-- 1. Loader: los 4 puntos mientras carga el sitio (máx. ~2.5 s) -->
-  <div class="loader" id="loader" role="status" aria-live="polite">
-    <div class="dots dots--loading" aria-hidden="true">
+  <!-- 1. Portada: los 4 puntos. Laten mientras carga el sitio y se quedan quietos al terminar. -->
+  <section class="hero" id="hero" aria-label="Portada">
+    <div class="dots dots--loading" role="img" aria-label="Isotipo de ALGOLOCAL">
       <span class="dots__dot dots__dot--red"></span>
       <span class="dots__dot dots__dot--green"></span>
       <span class="dots__dot dots__dot--blue"></span>
       <span class="dots__dot dots__dot--yellow"></span>
     </div>
-    <span class="visually-hidden">Cargando ALGOLOCAL</span>
-  </div>
+  </section>
 
   <!-- 2. Logotipo -->
-  <header class="brand brand--first reveal">
+  <header class="brand reveal">
     <h1 class="brand__name">ALGOLOCAL</h1>
     <p class="brand__tagline">Producción audiovisual y marketing · León, Gto.</p>
   </header>

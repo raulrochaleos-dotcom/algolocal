@@ -1,0 +1,45 @@
+/* ==========================================================================
+   hero.css — Portada con el isotipo
+   Sección normal a pantalla completa: se recorre con el scroll.
+   Mientras carga el sitio, los puntos laten; al terminar se quedan quietos
+   (main.js agrega .is-loaded; si no hay JS, dejan de latir a los 3 ciclos).
+   ========================================================================== */
+
+.hero {
+  height: 100vh;
+  height: 100svh;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Latido en secuencia: rojo → verde → amarillo → azul (sentido horario) */
+.dots--loading .dots__dot {
+  animation: dot-pulse 1.2s var(--ease-out) 3;
+}
+
+.dots--loading .dots__dot:nth-child(1) { animation-delay: 0s; }
+.dots--loading .dots__dot:nth-child(2) { animation-delay: 0.15s; }
+.dots--loading .dots__dot:nth-child(4) { animation-delay: 0.30s; }
+.dots--loading .dots__dot:nth-child(3) { animation-delay: 0.45s; }
+
+/* Con JS: late sin límite hasta que carga, y luego se detiene */
+.js .dots--loading .dots__dot {
+  animation-iteration-count: infinite;
+}
+
+.js .hero.is-loaded .dots__dot {
+  animation: none;
+}
+
+@keyframes dot-pulse {
+  0%, 60%, 100% { transform: scale(1); opacity: 1; }
+  30% { transform: scale(0.55); opacity: 0.45; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dots--loading .dots__dot {
+    animation: none;
+  }
+}
