@@ -10,51 +10,7 @@
   // main.js se carga con defer, antes de pintar el contenido de abajo.
   document.documentElement.classList.add("js");
 
-  var LOADER_MIN_MS = 600;   // latido mínimo, para que no parpadee
-  var LOADER_MAX_MS = 2500;  // latido máximo, aunque algo siga cargando
-
   var INSTAGRAM_EMBED_SRC = "https://www.instagram.com/embed.js";
-
-  /**
-   * Portada: los puntos laten mientras carga la página y las fuentes, con un
-   * mínimo para que no parpadee y un máximo para no alargarlo. No oculta nada:
-   * la portada se queda y se recorre con el scroll normal.
-   */
-  function initHeroLoading() {
-    var hero = document.getElementById("hero");
-    if (!hero) return;
-
-    var start = Date.now();
-    var done = false;
-
-    // Se detiene al terminar el ciclo en curso del último punto, para que el
-    // latido lento no se corte a la mitad.
-    var lastDot = hero.querySelector(".dots__dot:nth-child(3)");
-
-    function stop() {
-      hero.classList.add("is-loaded");
-    }
-
-    function finish() {
-      if (done) return;
-      done = true;
-      var wait = Math.max(0, LOADER_MIN_MS - (Date.now() - start));
-      setTimeout(function () {
-        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        if (!lastDot || reduce) return stop();
-        lastDot.addEventListener("animationiteration", stop, { once: true });
-      }, wait);
-    }
-
-    var pageLoaded = new Promise(function (resolve) {
-      if (document.readyState === "complete") resolve();
-      else window.addEventListener("load", resolve, { once: true });
-    });
-    var fontsLoaded = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
-
-    Promise.all([pageLoaded, fontsLoaded]).then(finish, finish);
-    setTimeout(finish, LOADER_MAX_MS);
-  }
 
   /**
    * Carga el script oficial de Instagram solo cuando los reels están por
@@ -180,8 +136,6 @@
     var el = document.querySelector("[data-year]");
     if (el) el.textContent = String(new Date().getFullYear());
   }
-
-  initHeroLoading();
 
   document.addEventListener("DOMContentLoaded", function () {
     revealOnScroll();

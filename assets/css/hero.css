@@ -1,46 +1,134 @@
 /* ==========================================================================
-   hero.css — Portada con el isotipo
-   Sección normal a pantalla completa: se recorre con el scroll.
-   Mientras carga el sitio, los puntos laten; al terminar se quedan quietos
-   (main.js agrega .is-loaded al terminar el ciclo en curso, para que no corte
-   de golpe; si no hay JS, dejan de latir a los 2 ciclos).
+   hero.css — Portada: isotipo + logotipo
+   Los cuatro puntos caen y rebotan en su lugar (una sola vez). Después se
+   transforman, uno tras otro, en figuras geométricas: círculo → cuadrado →
+   triángulo → rombo → círculo. El logotipo ALGOLOCAL no se anima: siempre
+   sólido. Abajo, una línea que baja invita a hacer scroll.
+   Caída y figuras usan propiedades distintas (translate / rotate, scale,
+   border-radius, clip-path) para poder correr juntas sin pisarse.
    ========================================================================== */
 
 .hero {
+  position: relative;
   height: 100vh;
   height: 100svh;
   min-height: 480px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  text-align: center;
+  padding: 0 24px;
 }
 
-/* Latido en secuencia: rojo → verde → amarillo → azul (sentido horario) */
-.dots--loading .dots__dot {
-  animation: dot-pulse var(--pulse-cycle) ease-in-out 2;
+.hero .dots {
+  margin-bottom: var(--hero-gap);
 }
 
-.dots--loading .dots__dot:nth-child(1) { animation-delay: 0s; }
-.dots--loading .dots__dot:nth-child(2) { animation-delay: var(--pulse-stagger); }
-.dots--loading .dots__dot:nth-child(4) { animation-delay: calc(var(--pulse-stagger) * 2); }
-.dots--loading .dots__dot:nth-child(3) { animation-delay: calc(var(--pulse-stagger) * 3); }
-
-/* Con JS: late sin límite hasta que carga, y luego se detiene */
-.js .dots--loading .dots__dot {
-  animation-iteration-count: infinite;
+/* --- Caída + figuras --- */
+.dots--shapes .dots__dot {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  animation:
+    dot-fall var(--fall-dur) var(--fall-delay) both,
+    dot-shapes var(--shape-cycle) calc(var(--shapes-start) + var(--shape-delay)) ease-in-out infinite;
 }
 
-.js .hero.is-loaded .dots__dot {
-  animation: none;
+.dots--shapes .dots__dot:nth-child(1) { --fall-delay: 0s;    --shape-delay: 0s; }
+.dots--shapes .dots__dot:nth-child(2) { --fall-delay: 0.15s; --shape-delay: calc(var(--shape-stagger) * 1); }
+.dots--shapes .dots__dot:nth-child(4) { --fall-delay: 0.30s; --shape-delay: calc(var(--shape-stagger) * 2); }
+.dots--shapes .dots__dot:nth-child(3) { --fall-delay: 0.45s; --shape-delay: calc(var(--shape-stagger) * 3); }
+
+/* Cae desde arriba de la pantalla y da dos rebotes cortos */
+@keyframes dot-fall {
+  0%   { translate: 0 -55vh; opacity: 0; animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45); }
+  10%  { opacity: 1; }
+  55%  { translate: 0 0;      animation-timing-function: cubic-bezier(0, 0.55, 0.45, 1); }
+  72%  { translate: 0 -12px;  animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45); }
+  86%  { translate: 0 0;      animation-timing-function: cubic-bezier(0, 0.55, 0.45, 1); }
+  93%  { translate: 0 -3px;   animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45); }
+  100% { translate: 0 0;      opacity: 1; }
 }
 
-@keyframes dot-pulse {
-  0%, 60%, 100% { transform: scale(1); opacity: 1; }
-  30% { transform: scale(0.55); opacity: 0.45; }
+/* círculo → cuadrado → triángulo → rombo → círculo */
+@keyframes dot-shapes {
+  0%, 14% {
+    border-radius: 50%;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    rotate: 0deg; scale: 1;
+  }
+  22%, 36% {
+    border-radius: 0;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    rotate: 0deg; scale: 0.9;
+  }
+  44%, 58% {
+    border-radius: 0;
+    clip-path: polygon(50% 4%, 50% 4%, 100% 92%, 0 92%);
+    rotate: 0deg; scale: 1.1;
+  }
+  66%, 80% {
+    border-radius: 0;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    rotate: 45deg; scale: 0.8;
+  }
+  88%, 100% {
+    border-radius: 50%;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    rotate: 90deg; scale: 1;
+  }
+}
+
+/* --- Invitación a bajar --- */
+.hero__cue {
+  position: absolute;
+  left: 50%;
+  bottom: 28px;
+  translate: -50% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-width: var(--target-min);
+  padding: 8px;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  animation: cue-in 0.8s var(--shapes-start) both;
+}
+
+.hero__cue-line {
+  position: relative;
+  width: 1px;
+  height: 40px;
+  overflow: hidden;
+  background: var(--color-line);
+}
+
+.hero__cue-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -16px;
+  width: 1px;
+  height: 16px;
+  background: var(--color-text);
+  animation: cue-drip 2.2s cubic-bezier(0.6, 0, 0.4, 1) infinite;
+}
+
+@keyframes cue-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes cue-drip {
+  to { top: 40px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .dots--loading .dots__dot {
+  .dots--shapes .dots__dot,
+  .hero__cue,
+  .hero__cue-line::after {
     animation: none;
   }
 }

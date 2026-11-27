@@ -4,16 +4,7 @@
 
 /* --- 1. Portada: ver hero.css --- */
 
-/* --- 2. Logotipo --- */
-.brand {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 120px 24px 24px; /* poco espacio abajo: queda cerca de los clientes */
-}
-
+/* --- 2. Logotipo (va dentro de la portada) --- */
 .brand__name {
   margin: 0;
   font-size: var(--fs-logo);

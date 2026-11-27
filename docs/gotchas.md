@@ -143,3 +143,13 @@
 ### 2026-11-27 · "La primera, la cuarta…" se refiere al orden del álbum publicado
 - **Error:** se interpretó como el orden del último lote de fotos enviado y se movieron las fotos equivocadas.
 - **Regla:** cuando Raúl numere fotos, contar en el orden en que aparecen en la página publicada. Si hay duda, preguntar antes de borrar.
+
+## Animaciones
+
+### 2026-11-27 · Dos animaciones de transform en el mismo elemento se pisan
+- **Problema:** la caída usa `transform` para moverse y las figuras usan `transform` para girar; con dos animaciones a la vez, la segunda anula a la primera.
+- **Solución:** usar las propiedades individuales `translate`, `rotate` y `scale` (una por animación). Así se combinan. Ver `hero.css`.
+
+### 2026-11-27 · Un latido en loop se lee como "cargando"
+- **Retro de usuarios:** con los puntos latiendo, la gente se queda esperando y no baja.
+- **Regla:** en la portada, nada de pulsos ni spinners. Movimiento que no sea de espera (figuras) y una señal clara para bajar ("Desliza" + línea).
