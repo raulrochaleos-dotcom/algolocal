@@ -312,6 +312,7 @@
 
 .photo-row--2 { --cols: 2; }
 .photo-row--3 { --cols: 3; }
+.photo-row--4 { --cols: 4; }
 
 .photo-row__item {
   margin: 0;
