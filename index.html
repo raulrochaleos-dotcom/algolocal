@@ -43,11 +43,11 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos (orden: tokens → base → componentes → secciones → portada) ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261127e">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261127e">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261127e">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261127e">
-  <link rel="stylesheet" href="/assets/css/hero.css?v=20261127e">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261127f">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261127f">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261127f">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261127f">
+  <link rel="stylesheet" href="/assets/css/hero.css?v=20261127f">
 
   <!-- ===== Datos estructurados (schema.org, JSON-LD) ===== -->
   <script type="application/ld+json">
@@ -116,7 +116,7 @@
   }
   </script>
 
-  <script src="/assets/js/main.js?v=20261127e" defer></script>
+  <script src="/assets/js/main.js?v=20261127f" defer></script>
 </head>
 <body>
 
@@ -191,39 +191,17 @@
         </div>
       </div>
 
-      <!-- Fotografía: cada foto a pantalla completa -->
-      <div class="client__photos" role="group" aria-label="Fotografía del proyecto Maja">
-        <figure class="photo-full">
-          <picture>
-            <source type="image/webp" srcset="/assets/img/clients/maja/maja-01-despegue-1280.webp 1280w, /assets/img/clients/maja/maja-01-despegue-1920.webp 1920w, /assets/img/clients/maja/maja-01-despegue-2560.webp 2560w" sizes="100vw">
-            <img class="photo-full__img" src="/assets/img/clients/maja/maja-01-despegue-1920.jpg" alt="Globo aerostático azul y blanco de MAJA Sportswear inflado sobre un campo, con público alrededor y cielo con nubes." width="1920" height="1080" loading="lazy" decoding="async">
-          </picture>
-        </figure>
-        <figure class="photo-full">
-          <picture>
-            <source type="image/webp" srcset="/assets/img/clients/maja/maja-02-atardecer-1280.webp 1280w, /assets/img/clients/maja/maja-02-atardecer-1920.webp 1920w, /assets/img/clients/maja/maja-02-atardecer-2560.webp 2560w" sizes="100vw">
-            <img class="photo-full__img" src="/assets/img/clients/maja/maja-02-atardecer-1920.jpg" alt="Globo de MAJA Sportswear volando bajo sobre un lago al atardecer, con lanchas y público a contraluz." width="1920" height="1080" loading="lazy" decoding="async">
-          </picture>
-        </figure>
-        <figure class="photo-full">
-          <picture>
-            <source type="image/webp" srcset="/assets/img/clients/maja/maja-03-quemadores-1280.webp 1280w, /assets/img/clients/maja/maja-03-quemadores-1920.webp 1920w, /assets/img/clients/maja/maja-03-quemadores-2560.webp 2560w" sizes="100vw">
-            <img class="photo-full__img" src="/assets/img/clients/maja/maja-03-quemadores-1920.jpg" alt="Llamas de los quemadores del globo encendidas contra un cielo gris." width="1920" height="1080" loading="lazy" decoding="async">
-          </picture>
-        </figure>
-        <figure class="photo-full">
-          <picture>
-            <source type="image/webp" srcset="/assets/img/clients/maja/maja-04-vuelo-1280.webp 1280w, /assets/img/clients/maja/maja-04-vuelo-1920.webp 1920w, /assets/img/clients/maja/maja-04-vuelo-2560.webp 2560w" sizes="100vw">
-            <img class="photo-full__img" src="/assets/img/clients/maja/maja-04-vuelo-1920.jpg" alt="Globo de MAJA Sportswear visto desde abajo, en pleno vuelo, sobre cielo azul despejado." width="1920" height="1080" loading="lazy" decoding="async">
-          </picture>
-        </figure>
-        <figure class="photo-full">
-          <picture>
-            <source type="image/webp" srcset="/assets/img/clients/maja/maja-05-retrato-1280.webp 1280w, /assets/img/clients/maja/maja-05-retrato-1920.webp 1920w, /assets/img/clients/maja/maja-05-retrato-2560.webp 2560w" sizes="100vw">
-            <img class="photo-full__img" src="/assets/img/clients/maja/maja-05-retrato-1920.jpg" alt="Hombre con playera clara mirando el globo de MAJA Sportswear, entre otros globos." width="1920" height="1080" loading="lazy" decoding="async">
-          </picture>
-        </figure>
-      </div>
+      <!-- Fotografía: portada que lleva a la galería completa -->
+      <a class="photo-cover" href="/clientes/maja/fotos" aria-label="Ver las 5 fotos del proyecto Maja">
+        <picture>
+          <source type="image/webp" srcset="/assets/img/clients/maja/maja-01-despegue-1280.webp 1280w, /assets/img/clients/maja/maja-01-despegue-1920.webp 1920w, /assets/img/clients/maja/maja-01-despegue-2560.webp 2560w" sizes="100vw">
+          <img class="photo-cover__img" src="/assets/img/clients/maja/maja-01-despegue-1920.jpg" alt="Globo aerostático azul y blanco de MAJA Sportswear inflado sobre un campo, con público alrededor." width="1920" height="1072" loading="lazy" decoding="async">
+        </picture>
+        <span class="photo-cover__caption">
+          <span class="photo-cover__label">Fotografía</span>
+          <span class="photo-cover__cta">Ver las 5 fotos <span aria-hidden="true">→</span></span>
+        </span>
+      </a>
 
     </section>
   </main>

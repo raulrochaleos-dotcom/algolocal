@@ -202,3 +202,78 @@
   object-fit: cover;
   object-position: center;
 }
+
+/* --- Portada de foto que enlaza a una galería --- */
+.photo-cover {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  min-height: 420px;
+  overflow: hidden;
+  color: var(--color-bg);
+  background: var(--color-placeholder);
+}
+
+.photo-cover:hover {
+  color: var(--color-bg);
+}
+
+.photo-cover picture,
+.photo-cover__img {
+  width: 100%;
+  height: 100%;
+}
+
+.photo-cover__img {
+  object-fit: cover;
+  transition: transform 800ms var(--ease-out);
+}
+
+.photo-cover:hover .photo-cover__img {
+  transform: scale(1.02);
+}
+
+.photo-cover__caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 24px var(--gutter);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.35), transparent);
+}
+
+.photo-cover__label {
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.photo-cover__cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: calc(var(--target-min) + 12px);
+  padding: 0 16px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: var(--fs-small);
+  font-weight: 500;
+  transition: background-color var(--dur-hover) var(--ease-out), color var(--dur-hover) var(--ease-out);
+}
+
+.photo-cover:hover .photo-cover__cta,
+.photo-cover:focus-visible .photo-cover__cta {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.photo-cover:focus-visible {
+  outline: 3px solid var(--brand-blue);
+  outline-offset: -3px;
+}

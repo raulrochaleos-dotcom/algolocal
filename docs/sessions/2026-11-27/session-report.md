@@ -23,6 +23,7 @@
 15. **Logo animado de Maja:** el .mov ProRes 4444 (4096×3112, 5 s, logo blanco con transparencia, 56 MB) se recortó y se pasó a negro sobre blanco: MP4 H.264 de 50 KB y WebM VP9 de 40 KB a 1200×160, más un póster con el cuadro final. Reemplaza el texto "Maja", se reproduce una vez al entrar en pantalla y se queda en el último cuadro. La ficha del cliente y la etiqueta de los reels quedaron pegadas a la izquierda (ancho completo con margen lateral).
 16. **Views y espaciado:** debajo de cada reel va un ícono de ojo con las reproducciones (3.1M el del globo, 1.6M el del stand). Supuesto: el reel 1 es el del globo y el 2 el del stand; falta que Raúl lo confirme. Se redujo el espacio entre ALGOLOCAL y la sección de clientes (de unos 300 px a 72 px).
 17. **Reels más grandes:** de 360 px a 540 px de ancho, el máximo que permite el embed de Instagram (`--reel-w`). La sección de reels ocupa la pantalla completa, con los reels centrados verticalmente.
+18. **Galería de fotos aparte:** en el inicio queda solo una foto de portada (`.photo-cover`) con el botón "Ver las 5 fotos", que lleva a la página nueva `clientes/maja/fotos.html` (URL `/clientes/maja/fotos`). Esa página tiene SEO completo (canonical, OG, `CollectionPage` + `BreadcrumbList`), barra con el isotipo y "Volver", y estilos en `assets/css/gallery.css`. Se agregó a `sitemap.xml` y a `llms.txt`.
 
 ## Decisiones
 

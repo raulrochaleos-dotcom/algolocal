@@ -80,10 +80,7 @@
   gap: 32px;
 }
 
-.client__photos {
-  display: flex;
-  flex-direction: column;
-}
+
 
 /* --- 4. Contacto (pie) --- */
 .contact {

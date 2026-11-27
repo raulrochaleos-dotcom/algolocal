@@ -122,3 +122,8 @@
 ### 2026-11-27 · El embed de Instagram no pasa de 540 px de ancho
 - **Causa:** Instagram fija `max-width: 540px` en su embed.
 - **Solución:** ese es el máximo para los reels (`--reel-w`). Para algo más grande hay que subir los videos a Vimeo o servirlos como archivo propio.
+
+## Páginas nuevas
+
+### 2026-11-27 · URLs sin `.html`
+- **Cómo funciona:** `vercel.json` tiene `cleanUrls: true`, así que `clientes/maja/fotos.html` se sirve en `/clientes/maja/fotos`. Los enlaces y el canonical van **sin** `.html`. En local con `python3 -m http.server` hay que abrir la ruta con `.html`.
