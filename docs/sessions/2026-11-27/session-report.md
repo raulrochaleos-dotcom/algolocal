@@ -44,6 +44,7 @@
 36. **Talento al final de los créditos.** Nuevo orden: dirección, producción y edición; videografía; fotografía; talento.
 37. **Nombres en color.** En los créditos, Raúl Rocha Leos va en azul y Luigi Cardona Pérez en rojo (también en la galería), con `.credits__person--blue/--red`. Versión de assets: `?v=20261127y`.
 38. **Cambio de lugar en la galería.** `maja-09-contenedor` y `maja-06-noche` intercambiaron posición: el contenedor va ahora en el par junto a la luna, y el globo de noche abre el trío. Cada lugar conserva su `sizes`.
+39. **Corrección de colores en créditos.** Raúl se refería al punto, no a la letra. Los nombres regresan a negro y el punto se asigna por fila (`.credits__row--blue/--red/...`): Dirección (Raúl) azul, Videografía verde, Fotografía (Luigi) rojo, Talento amarillo. Versión de assets: `?v=20261127z`.
 
 ## Decisiones
 

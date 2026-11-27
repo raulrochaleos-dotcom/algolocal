@@ -403,20 +403,16 @@
   background: var(--brand-blue);
 }
 
-.credits__row:nth-child(4n+1) .credits__role::before { background: var(--brand-red); }
-.credits__row:nth-child(4n+2) .credits__role::before { background: var(--brand-green); }
-.credits__row:nth-child(4n+3) .credits__role::before { background: var(--brand-blue); }
-.credits__row:nth-child(4n+4) .credits__role::before { background: var(--brand-yellow); }
+/* Color del punto por persona (Raúl azul, Luigi rojo…) */
+.credits__row--red .credits__role::before { background: var(--brand-red); }
+.credits__row--green .credits__role::before { background: var(--brand-green); }
+.credits__row--blue .credits__role::before { background: var(--brand-blue); }
+.credits__row--yellow .credits__role::before { background: var(--brand-yellow); }
 
 .credits__names {
   margin: 0;
   font-size: var(--fs-body);
 }
-
-/* Nombre resaltado con un color de marca (solo rojo o azul: contrastan bien
-   como texto; verde y amarillo no, en letra de este tamaño) */
-.credits__person--blue { color: var(--brand-blue); }
-.credits__person--red { color: var(--brand-red); }
 
 .credits__link {
   color: var(--color-muted);
