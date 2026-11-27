@@ -15,7 +15,7 @@
 | # | Pendiente | Quién | Dónde va |
 |---|-----------|-------|----------|
 | 4 | Fecha de publicación del documental en YouTube (y título exacto) | Raúl | Para agregar `VideoObject` al JSON-LD. El documental ya está en pantalla completa (YouTube `v532ZYiGLCs`). |
-| 5 | Fotos de Maja (JPG ~2000 px, < 500 KB). **No llegaron en el mensaje del documental.** | Raúl | `assets/img/clients/maja/` + descomentar bloque "PENDIENTE — Fotografía" con `alt` reales. |
+| 5 | ¿Usar la 6.ª foto de Maja (tela del globo, 540×360 px)? Es muy chica para pantalla completa; hace falta la original en alta. | Raúl | Las otras 5 fotos ya están publicadas a pantalla completa. |
 | 6 | Decidir reels: Instagram (con marco, sin autoplay) o Vimeo (limpio, autoplay) | Raúl | Hoy van con el embed oficial de Instagram. |
 | 7 | Número de WhatsApp | Raúl | Footer + `telephone` en JSON-LD. |
 | 8 | ¿Confirmar "Festival del Globo 2026" como contexto de Maja? | Raúl | Se quitó del sitio hasta confirmar. |

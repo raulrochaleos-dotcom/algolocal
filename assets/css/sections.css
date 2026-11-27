@@ -69,17 +69,8 @@
 }
 
 .client__photos {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 24px;
-  margin-bottom: 160px;
-}
-
-.client__photos img {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
 }
 
 /* --- 4. Contacto (pie) --- */

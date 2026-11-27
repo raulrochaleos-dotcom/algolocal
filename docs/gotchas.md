@@ -97,3 +97,11 @@
 ### 2026-11-27 · YouTube e Instagram no cargan en las pruebas locales del agente
 - **Causa:** la red del entorno de pruebas está restringida.
 - **Solución:** validar el layout localmente y la reproducción ya en el sitio publicado.
+
+## Imágenes
+
+### 2026-11-27 · Fotos originales enormes (5504×3072, hasta 24 MB)
+- **Solución:** generar WebP a 1280, 1920 y 2560 (calidad 78) y un JPG de 1920 (calidad 80) con `<picture>` y `srcset`/`sizes="100vw"`. Nunca subir el original.
+
+### 2026-11-27 · Foto chica (540×360) para pantalla completa
+- **Solución:** no usarla a pantalla completa porque se ve pixeleada. Pedir la original.
