@@ -25,6 +25,7 @@
 17. **Reels más grandes:** de 360 px a 540 px de ancho, el máximo que permite el embed de Instagram (`--reel-w`). La sección de reels ocupa la pantalla completa, con los reels centrados verticalmente.
 18. **Galería de fotos aparte:** en el inicio queda solo una foto de portada (`.photo-cover`) con el botón "Ver las 5 fotos", que lleva a la página nueva `clientes/maja/fotos.html` (URL `/clientes/maja/fotos`). Esa página tiene SEO completo (canonical, OG, `CollectionPage` + `BreadcrumbList`), barra con el isotipo y "Volver", y estilos en `assets/css/gallery.css`. Se agregó a `sitemap.xml` y a `llms.txt`.
 19. **Nuevo link del documental:** se cambió el video de YouTube de `v532ZYiGLCs` a `2nsvZWmI-oM` (https://www.youtube.com/watch?v=2nsvZWmI-oM) en el embed, el `playlist` del loop y `data-youtube-id`.
+20. **Views más notorias:** la cifra pasó de 12 px a 32 px en negrita (`--fs-views`), con un ícono de ojo del mismo tamaño y la etiqueta "VIEWS" pequeña. Es una excepción aprobada a la regla de letras pequeñas.
 
 ## Decisiones
 
