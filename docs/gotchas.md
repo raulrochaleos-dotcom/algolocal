@@ -89,7 +89,7 @@
 
 ### 2026-11-27 · Loop de un solo video en el embed
 - **Causa:** según la doc de YouTube, `loop=1` solo funciona en un video único si además se pasa `playlist=ID_DEL_MISMO_VIDEO`.
-- **Solución:** la URL del documental incluye `loop=1&playlist=v532ZYiGLCs`. `modestbranding` ya no tiene efecto; no usarlo.
+- **Solución:** la URL del documental incluye `loop=1&playlist=<ID del video>`. `modestbranding` ya no tiene efecto; no usarlo.
 
 ### 2026-11-27 · Autoplay de YouTube solo funciona sin sonido
 - **Solución:** `autoplay=1&mute=1`. El botón "Ver con sonido" recarga el video con `controls=1` y sin `mute`.
