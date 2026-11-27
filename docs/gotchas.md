@@ -130,7 +130,11 @@
 
 ### 2026-11-27 · Fotos verticales en una galería a pantalla completa
 - **Problema:** una foto vertical a pantalla completa en computadora se recorta demasiado.
-- **Solución:** agruparlas en filas de 2 o 3 (`.photo-row--2`/`--3`) a la altura de la pantalla; en celular cada una ocupa la pantalla completa. Generarlas en 800/1200/1600 px con `sizes` de 50vw o 34vw.
+- **Solución:** agruparlas en filas de 2 o 3 (`.photo-row--2`/`--3`) a la altura de la pantalla. Generarlas en 800/1200/1600 px con `sizes` de 50vw (pares) o `(max-width: 640px) 50vw, 34vw` (tríos).
+
+### 2026-11-27 · Collage en celular sin tocar el HTML
+- **Cómo:** en `gallery.css` (≤ 640 px) `.gallery__photos` es un grid de 2 columnas con `grid-auto-flow: dense`, y `.photo-row` usa `display: contents` para que sus fotos entren directo al grid. Las horizontales (`.photo-full`) hacen `span 2` con `aspect-ratio: 3/2`; las verticales, `3/4`.
+- **Ojo:** `display: contents` solo dentro de `.gallery__photos` y solo en celular; en computadora `.photo-row` sigue siendo su propio grid.
 
 ### 2026-11-27 · Optimizar fotos nuevas
 - **Usar:** `python3 scripts/optimize-images.py assets/img/clients/<cliente> <foto.jpg>=<nombre>`. Imprime una línea JSON por foto con sus medidas para armar el `<picture>`.

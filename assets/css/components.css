@@ -70,9 +70,18 @@
   min-height: 900px; /* reserva espacio mientras carga Instagram (evita saltos / CLS) */
 }
 
+/* Celular: los dos reels lado a lado, cada uno a la mitad del ancho */
 @media (max-width: 640px) {
   .reel {
-    min-height: 640px;
+    flex: 1 1 0;
+    min-height: 420px;
+  }
+
+  .reel__views {
+    --fs-views: 20px;
+    gap: 6px;
+    margin-top: 12px;
+    flex-wrap: wrap;
   }
 }
 
@@ -320,18 +329,7 @@
   object-fit: cover;
 }
 
-/* En celular, cada foto vertical ocupa la pantalla completa */
-@media (max-width: 640px) {
-  .photo-row {
-    grid-template-columns: 1fr;
-    height: auto;
-  }
-
-  .photo-row__item {
-    height: 100vh;
-    height: 100svh;
-  }
-}
+/* En celular las filas se deshacen y sus fotos se acomodan en el collage (ver gallery.css) */
 
 /* Foto vertical a pantalla completa: recorte centrado en la cara */
 .photo-full--top .photo-full__img {

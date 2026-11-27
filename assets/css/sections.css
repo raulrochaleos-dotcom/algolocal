@@ -80,6 +80,19 @@
   gap: 32px;
 }
 
+@media (max-width: 640px) {
+  .client__reels {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .client__reels-wrap {
+    min-height: 0;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
 
 
 /* --- 4. Contacto (pie) --- */
