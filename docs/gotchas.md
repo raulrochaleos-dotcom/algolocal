@@ -1,0 +1,53 @@
+# Gotchas — errores encontrados y cómo evitarlos
+
+> Formato: **Síntoma** → **Causa** → **Solución**. Agrega cada error nuevo al final, con fecha.
+
+## GitHub / Git
+
+### 2026-11-27 · Push rechazado con 403 aunque GitHub ya está "conectado"
+- **Síntoma:** `remote: Claude doesn't have GitHub access to raulrochaleos-dotcom/algolocal` y `error: 403`.
+- **Causa:** conectar la cuenta en claude.ai no basta; falta instalar la **Claude GitHub App** con acceso al repo.
+- **Solución:** https://github.com/apps/claude/installations/select_target → cuenta `raulrochaleos-dotcom` → *Only select repositories → algolocal* → Install/Save.
+
+### 2026-11-27 · "push negotiation failed" al hacer push
+- **Síntoma:** aparece `warning: push negotiation failed; proceeding anyway`.
+- **Causa:** clon superficial (`--depth 1`) a través del proxy de la sesión.
+- **Solución:** ninguna; es inofensivo. Revisar que diga `main -> main`.
+
+## Dominio y hosting
+
+### 2026-11-27 · Dominio comprado "en Google"
+- **Causa:** Google Domains se vendió a Squarespace; los dominios comprados con Google Workspace quedan registrados con Squarespace, Enom o DomainDiscount24.
+- **Solución:** gestionar DNS desde Google Admin → Dominios → Configuración avanzada de DNS. **Solo agregar** registros del hosting. Nunca cambiar name servers ni borrar MX (rompe el correo `@algolocal.mx`).
+
+## Videos
+
+### 2026-11-27 · El documental pesa más de 4 GB
+- **Solución:** nunca subir videos al repo. Documental en Vimeo; en el sitio va un embed (`?background=1` necesita plan de pago de Vimeo; en el plan gratis el embed falla).
+
+### 2026-11-27 · Link de Frame.io (`f.io/...`) como fuente del documental
+- **Causa:** Frame.io es para revisión con clientes; muestra su interfaz y el link puede caducar.
+- **Solución:** pedir el link de Vimeo.
+
+### 2026-11-27 · Reels de Instagram no arrancan solos
+- **Causa:** el embed oficial de Instagram muestra su marco (usuario, likes) y requiere clic.
+- **Solución:** si se quiere autoplay limpio, descargar los reels y subirlos a Vimeo.
+
+## Diseño (lienzo de Claude)
+
+### 2026-11-27 · El lienzo de diseño no muestra videos ni miniaturas
+- **Causa:** el lienzo no permite `iframe` ni red externa; solo imágenes subidas.
+- **Solución:** pedir capturas/fotogramas de cada video para las miniaturas.
+
+### 2026-11-27 · Diseño fijo de 1440 px se veía recorrido a la izquierda
+- **Solución:** contenedor raíz con `margin: 0 auto`.
+
+### 2026-11-27 · El PNG del logo "se veía vacío"
+- **Causa:** el texto `ALGOLOCAL` del PNG es blanco sobre fondo transparente.
+- **Solución:** revisarlo sobre fondo oscuro. En el sitio se usa la versión en negro.
+
+## Investigación
+
+### 2026-11-27 · WebFetch rechaza ogp.me y llmstxt.org directo
+- **Causa:** la URL no estaba en la lista permitida de la sesión.
+- **Solución:** buscarla primero con WebSearch y luego usar el resultado.

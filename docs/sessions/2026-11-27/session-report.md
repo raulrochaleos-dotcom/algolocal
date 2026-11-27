@@ -1,0 +1,43 @@
+# Reporte de sesión — 2026-11-27
+
+- **Participantes:** Raúl Rocha Leos + Claude
+- **Plan ejecutado:** [2026-11-27-modularizacion-seo-documentacion](../../plan/2026-11-27-modularizacion-seo-documentacion.md)
+
+## Resumen
+
+1. **Diseño:** se definió una dirección hiper minimalista para algolocal.mx en el lienzo de diseño. Fondo blanco, isotipo de 4 círculos pequeño en la portada, logotipo `ALGOLOCAL` en Poppins Bold de 35 px y Maja como primer cliente.
+2. **Repositorio:** se creó `raulrochaleos-dotcom/algolocal` con el primer commit (README) y un sitio de un solo archivo (`Sitio ALGOLOCAL v1`).
+3. **Modularización:** el `index.html` de un solo archivo se separó en HTML, 4 hojas de CSS (tokens, base, componentes, secciones) y 1 archivo de JS.
+4. **SEO:** se agregaron canonical absoluto, meta robots, Open Graph completo con imagen de 1200×630, Twitter Card, JSON-LD (`Organization`, `WebSite`, `WebPage`), `robots.txt`, `sitemap.xml`, `llms.txt`, `site.webmanifest`, `404.html` e íconos.
+5. **Documentación:** se agregaron `AGENTS.md` y `CLAUDE.md` (idénticos) y la carpeta `docs/` con handoff, gotchas, sesiones, planes y referencias.
+
+## Decisiones
+
+| Decisión | Motivo |
+|----------|--------|
+| Canónico `https://algolocal.mx/` sin `www` | Más corto; se redirige `www` desde el hosting (pendiente) |
+| `Organization` y no `LocalBusiness` | Faltan dirección completa, teléfono y horario; no se inventan |
+| Instagram se carga solo al acercarse a los reels | La portada carga más rápido |
+| Fotos y documental quedan comentados en el HTML | No publicar cuadros vacíos; se activan al tener el material |
+| Se quitó "Festival del Globo 2026" | No estaba confirmado |
+| Se ocultó `/docs/` en robots.txt | No son contenido público (ver handoff #3) |
+
+## Fuentes consultadas
+
+Google Search Central (canonical, robots.txt, Organization), ogp.me, llmstxt.org v2 y la skill `Hainrixz/claude-seo-ai`. El detalle está en [`docs/reference/seo-baseline.md`](../../reference/seo-baseline.md).
+
+## Verificación
+
+- El JSON-LD se valida con `scripts/validate-jsonld.mjs` de la skill: 0 errores y 0 propiedades obligatorias faltantes. Solo sugiere dos recomendadas que no aplican: `Person.sameAs`, sin dato confirmado, y `WebSite.potentialAction`, porque el sitio no tiene buscador.
+- `sitemap.xml` es XML válido y `site.webmanifest` es JSON válido.
+- Todas las rutas locales existen. La única excepción es la foto de ejemplo dentro del bloque comentado.
+- Se probó en Chrome a 1440 px y 390 px. Los reels de Instagram no cargan en local por falta de red, lo cual es esperado.
+
+## Archivos
+
+Nuevos: `AGENTS.md`, `CLAUDE.md`, `404.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, `site.webmanifest`, `assets/css/*`, `assets/js/main.js`, `assets/img/brand/*`, `assets/img/og/og-default.png` y `docs/**`.
+Modificados: `index.html`, `README.md`.
+
+## Problemas encontrados
+
+Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar la Claude GitHub App, el dominio de Google ahora se gestiona con Squarespace, y hubo límites para insertar videos en el lienzo de diseño.
