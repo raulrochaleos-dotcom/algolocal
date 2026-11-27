@@ -12,6 +12,8 @@
 
 ## Contenido faltante
 
+- **Confirmar** qué reel es cuál: se asumió que `Df2rn4Xk076` es el del globo (3.1M) y `DftXtqaxIZs` el del stand (1.6M). Las cifras son manuales y hay que actualizarlas a mano en `index.html` (`.reel__views`).
+
 | # | Pendiente | Quién | Dónde va |
 |---|-----------|-------|----------|
 | 4 | Fecha de publicación del documental en YouTube (y título exacto) | Raúl | Para agregar `VideoObject` al JSON-LD. El documental ya está en pantalla completa (YouTube `v532ZYiGLCs`). |

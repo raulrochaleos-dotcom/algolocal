@@ -21,6 +21,7 @@
 13. **Fotos de Maja a pantalla completa:** 5 fotos optimizadas en WebP (1280/1920/2560) más un JPG de 1920 como respaldo; pasaron de 6.8 a 24 MB por foto a entre 33 y 240 KB. Van una tras otra, a pantalla completa, después del documental (`.photo-full`). No se usó la 6.ª foto (540×360) por baja resolución.
 14. **Orden y caché:** el orden ahora es reels → documental → fotos. Se corrigió la caché de CSS/JS, que hacía ver el documental chico en el sitio publicado, y se agregó `?v=` para forzar la versión nueva.
 15. **Logo animado de Maja:** el .mov ProRes 4444 (4096×3112, 5 s, logo blanco con transparencia, 56 MB) se recortó y se pasó a negro sobre blanco: MP4 H.264 de 50 KB y WebM VP9 de 40 KB a 1200×160, más un póster con el cuadro final. Reemplaza el texto "Maja", se reproduce una vez al entrar en pantalla y se queda en el último cuadro. La ficha del cliente y la etiqueta de los reels quedaron pegadas a la izquierda (ancho completo con margen lateral).
+16. **Views y espaciado:** debajo de cada reel va un ícono de ojo con las reproducciones (3.1M el del globo, 1.6M el del stand). Supuesto: el reel 1 es el del globo y el 2 el del stand; falta que Raúl lo confirme. Se redujo el espacio entre ALGOLOCAL y la sección de clientes (de unos 300 px a 72 px).
 
 ## Decisiones
 

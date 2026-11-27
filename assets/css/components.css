@@ -70,6 +70,20 @@
   min-height: 640px; /* reserva espacio mientras carga Instagram (evita saltos / CLS) */
 }
 
+.reel__views {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 12px 0 0;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.reel__icon {
+  flex: none;
+}
+
 .reel .instagram-media {
   min-width: 0 !important;
   width: 100% !important;
