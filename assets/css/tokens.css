@@ -54,7 +54,7 @@
   --fall-dur: 1.1s;        /* caída de cada punto en la portada */
   --shapes-start: 1.8s;    /* las figuras empiezan cuando ya cayeron todos */
   --shape-dur: 0.9s;       /* transición de una figura a otra */
-  --hero-gap: 72px;        /* isotipo ↔ logotipo en la portada */
+  --hero-gap: clamp(150px, 26vh, 280px); /* isotipo ↔ logotipo en la portada (mucho aire) */
 
   /* Área táctil mínima en web (WCAG 2.2 Target Size: 24 px) */
   --target-min: 24px;
