@@ -85,7 +85,7 @@
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1;
-  color: var(--color-text);
+  color: var(--brand-blue);
 }
 
 .reel__icon {
