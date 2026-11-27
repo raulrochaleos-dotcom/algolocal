@@ -1,0 +1,10 @@
+# robots.txt — algolocal.mx
+# Referencia: https://developers.google.com/search/docs/crawling-indexing/robots/create-robots-txt
+# Política: sitio público. Se permite a buscadores y a asistentes de IA
+# leer y citar el sitio. Cambiar solo con autorización (ver AGENTS.md).
+
+User-agent: *
+Allow: /
+Disallow: /docs/
+
+Sitemap: https://algolocal.mx/sitemap.xml

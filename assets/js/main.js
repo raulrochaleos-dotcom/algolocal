@@ -1,0 +1,61 @@
+/* ==========================================================================
+   main.js — Comportamiento del sitio ALGOLOCAL
+   Sin dependencias. Cada función hace una sola cosa.
+   ========================================================================== */
+
+(function () {
+  "use strict";
+
+  var INSTAGRAM_EMBED_SRC = "https://www.instagram.com/embed.js";
+
+  /**
+   * Carga el script oficial de Instagram solo cuando los reels están por
+   * entrar en pantalla. Así la portada carga ligera y rápida.
+   */
+  function lazyLoadInstagram() {
+    var reels = document.querySelectorAll(".instagram-media");
+    if (!reels.length) return;
+
+    var loaded = false;
+    function load() {
+      if (loaded) return;
+      loaded = true;
+      var script = document.createElement("script");
+      script.src = INSTAGRAM_EMBED_SRC;
+      script.async = true;
+      document.body.appendChild(script);
+    }
+
+    if (!("IntersectionObserver" in window)) {
+      load();
+      return;
+    }
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            load();
+            observer.disconnect();
+          }
+        });
+      },
+      { rootMargin: "600px 0px" }
+    );
+
+    reels.forEach(function (reel) {
+      observer.observe(reel);
+    });
+  }
+
+  /** Mantiene el año del pie de página actualizado. */
+  function updateYear() {
+    var el = document.querySelector("[data-year]");
+    if (el) el.textContent = String(new Date().getFullYear());
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    lazyLoadInstagram();
+    updateYear();
+  });
+})();

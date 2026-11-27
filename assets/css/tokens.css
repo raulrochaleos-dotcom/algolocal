@@ -1,0 +1,41 @@
+/* ==========================================================================
+   tokens.css — Variables de diseño de ALGOLOCAL
+   Única fuente de verdad para color, tipografía y espaciado.
+   Cambia un valor aquí y se actualiza en todo el sitio.
+   ========================================================================== */
+
+:root {
+  /* Marca — los 4 colores del isotipo (repartirlos parejo, sin que domine el rojo) */
+  --brand-red: #E02E25;
+  --brand-green: #33A752;
+  --brand-blue: #2D6EE0;
+  --brand-yellow: #F3B300;
+
+  /* Neutros */
+  --color-bg: #FFFFFF;
+  --color-text: #0E0E0E;
+  --color-muted: #6B6B6B;      /* contraste 5.3:1 sobre blanco (AA) */
+  --color-line: #E6E6E6;
+  --color-placeholder: #F3F3F3;
+
+  /* Tipografía */
+  --font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-label: 11px;
+  --fs-small: 12px;
+  --fs-body: 14px;
+  --fs-h3: 18px;
+  --fs-h2: 22px;
+  --fs-logo: 35px;
+
+  /* Isotipo */
+  --dot-size: 14px;
+  --dot-gap: 6px;              /* ≈ 0.41 × diámetro, proporción del logo oficial */
+  --dot-size-sm: 7px;
+  --dot-gap-sm: 3px;
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: 32px;
+  --radius: 14px;
+  --section-y: 120px;
+}

@@ -1,0 +1,17 @@
+# ALGOLOCAL
+
+> ALGOLOCAL es una productora audiovisual y de marketing con sede en León, Guanajuato, México. Produce video, contenido vertical para redes, fotografía y documentales para marcas, y acompaña la estrategia de marketing de sus clientes.
+
+- Dirección creativa y producción ejecutiva: Raúl Rocha Leos.
+- Idioma principal: español (México).
+- Contacto: raulrochaleos@algolocal.mx
+
+## Sitio
+
+- [Inicio](https://algolocal.mx/): Presentación de ALGOLOCAL y portafolio.
+- [Portafolio — Maja](https://algolocal.mx/#maja): Contenido vertical, fotografía y documental detrás de cámaras para la marca Maja.
+- [Contacto](https://algolocal.mx/#contacto): Correo e Instagram para cotizar proyectos.
+
+## Optional
+
+- [Instagram @algolocal_](https://www.instagram.com/algolocal_/): Trabajo reciente publicado en redes.
