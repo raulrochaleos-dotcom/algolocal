@@ -54,6 +54,7 @@
   --fall-dur: 1.1s;        /* caída de cada punto en la portada */
   --shapes-start: 1.8s;    /* las figuras empiezan cuando ya cayeron todos */
   --shape-dur: 0.9s;       /* transición de una figura a otra */
+  --hero-dots-lift: 34vh;  /* isotipo de la portada a ~1/3 de la altura (no bajarlo) */
   --hero-brand-bottom: 136px; /* logotipo de la portada: justo arriba de "Desliza" */
   --cue-drip: 2.2s;        /* cada gota de la línea de "Desliza" */
 
