@@ -1,0 +1,7 @@
+# Archivos internos que NO se publican en algolocal.mx
+# Referencia: https://vercel.com/docs/deployments/vercel-ignore
+docs/
+AGENTS.md
+CLAUDE.md
+README.md
+.claude/

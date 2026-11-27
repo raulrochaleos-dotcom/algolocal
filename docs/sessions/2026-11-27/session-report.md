@@ -13,6 +13,7 @@
 
 6. **Plugin `claude-seo-ai`:** instalado a nivel proyecto (`.claude/settings.json`). Ver `docs/reference/tooling-claude-seo-ai.md`.
 7. **Plugin `ui-ux-pro-max`:** se instaló a nivel proyecto y se hizo una pasada de UX: hover de 200 ms, aparición sutil al hacer scroll, áreas táctiles, espacio reservado para los reels y pruebas en 4 anchos. Ver `docs/reference/ui-ux-review.md`.
+8. **Vercel, SSR y Edge:** se agregaron `vercel.json` (preset Other, sin instalación), `.vercelignore`, `scripts/check-deploy-safety.sh` y la skill de proyecto `vercel-static-safe`. El sitio no tiene SSR ni funciones. Ver `docs/reference/vercel-ssr-edge.md`.
 
 ## Decisiones
 

@@ -6,9 +6,9 @@
 
 | # | Pendiente | Quién | Detalle |
 |---|-----------|-------|---------|
-| 1 | Elegir hosting y conectar el repo | Raúl (con guía) | Recomendado: Netlify → *Add new site → Import from GitHub → algolocal*. Publish directory: `/` (raíz). Sin comando de build. |
+| 1 | Elegir hosting y conectar el repo | Raúl (con guía) | **Vercel ya está configurado** (`vercel.json`, `.vercelignore`, verificador). En Vercel: *Add New → Project → Import* `algolocal`; respeta el `vercel.json`. (Netlify sigue siendo opción, pero sin `.vercelignore`.) |
 | 2 | Apuntar el dominio | Raúl (con guía) | En Google Admin → Dominios → Configuración avanzada de DNS: **agregar** los registros A/CNAME que indique el hosting. **No** tocar name servers ni MX. |
-| 3 | Decidir si `/docs`, `AGENTS.md` y `CLAUDE.md` se publican | Raúl + agente | Hoy el sitio se sirve desde la raíz del repo, así que esos archivos quedarían públicos. Opción: mover el sitio a una carpeta `/site` y publicar solo esa. `robots.txt` ya bloquea `/docs/`, pero eso no impide que se lean. |
+| 3 | Verificar en el primer deploy de Vercel que `/docs/`, `/AGENTS.md` y `/CLAUDE.md` den 404 | Agente | Resuelto con `.vercelignore`; falta confirmarlo en vivo. Ver `docs/reference/vercel-ssr-edge.md`. |
 
 ## Contenido faltante
 

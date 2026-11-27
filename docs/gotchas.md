@@ -63,3 +63,15 @@
 - **Síntoma:** `--design-system` propone una paleta rosa/cian y las fuentes Archivo/Space Grotesk.
 - **Causa:** la skill genera una propuesta genérica según el tipo de producto.
 - **Solución:** usarla para patrones de UX, accesibilidad y movimiento. Colores y tipografía salen siempre de `assets/css/tokens.css` (AGENTS.md §2).
+
+## Vercel / SSR / Edge
+
+### 2026-11-27 · Riesgo de "window is not defined" con GSAP
+- **Causa:** GSAP necesita el DOM. Si se ejecuta durante SSR (Next/Nuxt), truena en el servidor.
+- **Solución:** hoy no aplica, porque el sitio es estático. Si se migra a un framework, seguir `.claude/skills/vercel-static-safe/SKILL.md` (`"use client"`, `useGSAP`, registrar plugins solo en el cliente).
+
+### 2026-11-27 · Middleware en Vercel corre en Edge por defecto
+- **Solución:** no crear `middleware.*`/`proxy.*`. Usar `redirects`/`headers` de `vercel.json`. `scripts/check-deploy-safety.sh` lo bloquea.
+
+### 2026-11-27 · `.vercelignore` no debe excluir `scripts/`
+- **Causa:** el `buildCommand` de Vercel corre `scripts/check-deploy-safety.sh`; si se excluye, el build falla.
