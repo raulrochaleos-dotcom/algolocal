@@ -43,6 +43,7 @@
 35. **El isotipo no baja.** Raúl pidió que los puntos se queden donde estaban, arriba (~1/3 de la pantalla), no al centro. Se resolvió con `--hero-dots-lift: 34vh` como relleno inferior de `.hero`. Versión de assets: `?v=20261127x`.
 36. **Talento al final de los créditos.** Nuevo orden: dirección, producción y edición; videografía; fotografía; talento.
 37. **Nombres en color.** En los créditos, Raúl Rocha Leos va en azul y Luigi Cardona Pérez en rojo (también en la galería), con `.credits__person--blue/--red`. Versión de assets: `?v=20261127y`.
+38. **Cambio de lugar en la galería.** `maja-09-contenedor` y `maja-06-noche` intercambiaron posición: el contenedor va ahora en el par junto a la luna, y el globo de noche abre el trío. Cada lugar conserva su `sizes`.
 
 ## Decisiones
 
