@@ -43,11 +43,11 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos (orden: tokens → base → componentes → secciones → portada) ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261127b">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261127b">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261127b">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261127b">
-  <link rel="stylesheet" href="/assets/css/hero.css?v=20261127b">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261127c">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261127c">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261127c">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261127c">
+  <link rel="stylesheet" href="/assets/css/hero.css?v=20261127c">
 
   <!-- ===== Datos estructurados (schema.org, JSON-LD) ===== -->
   <script type="application/ld+json">
@@ -116,7 +116,7 @@
   }
   </script>
 
-  <script src="/assets/js/main.js?v=20261127b" defer></script>
+  <script src="/assets/js/main.js?v=20261127c" defer></script>
 </head>
 <body>
 
@@ -139,15 +139,25 @@
   <main>
     <!-- 3. Cliente: Maja -->
     <section class="client" id="maja" aria-labelledby="maja-title">
-      <div class="container client__intro">
+      <div class="client__intro">
         <div class="client__head reveal">
           <p class="label">01 · Cliente</p>
-          <h2 class="client__name" id="maja-title">Maja</h2>
+          <h2 class="client__name" id="maja-title">
+            <span class="visually-hidden">Maja Sportswear</span>
+            <video class="client__logo" data-play-on-view
+              width="1200" height="160"
+              muted playsinline preload="metadata"
+              poster="/assets/img/clients/maja/maja-logo.webp"
+              aria-hidden="true">
+              <source src="/assets/video/clients/maja/maja-logo.webm" type="video/webm">
+              <source src="/assets/video/clients/maja/maja-logo.mp4" type="video/mp4">
+            </video>
+          </h2>
           <p class="client__summary">Contenido vertical, fotografía y documental.</p>
         </div>
       </div>
 
-      <div class="container client__reels-wrap">
+      <div class="client__reels-wrap">
         <p class="label">Contenido vertical</p>
         <div class="client__reels reveal">
           <div class="reel">

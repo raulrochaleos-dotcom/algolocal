@@ -30,12 +30,21 @@
 }
 
 /* --- 3. Cliente (portafolio) --- */
+/* Ficha del cliente pegada a la izquierda (ancho completo, solo con margen lateral) */
 .client__intro {
-  padding-bottom: 64px;
+  padding: var(--section-y) var(--gutter) 64px;
+}
+
+.client__logo {
+  display: block;
+  width: var(--client-logo-w);
+  max-width: 100%;
+  height: auto;
+  background: var(--color-bg);
 }
 
 .client__reels-wrap {
-  padding-top: 0;
+  padding: 0 var(--gutter) var(--section-y);
 }
 
 .client__head {

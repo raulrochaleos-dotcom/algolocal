@@ -147,6 +147,34 @@
     });
   }
 
+  /**
+   * Logos animados de clientes: se reproducen una vez cuando entran en
+   * pantalla y se quedan en el último cuadro. Con movimiento reducido se
+   * muestra solo el logo final (poster).
+   */
+  function playOnView() {
+    var videos = document.querySelectorAll("video[data-play-on-view]");
+    if (!videos.length) return;
+
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || !("IntersectionObserver" in window)) return;
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          var video = entry.target;
+          var p = video.play();
+          if (p && p.catch) p.catch(function () {});
+          observer.unobserve(video);
+        });
+      },
+      { threshold: 0.6 }
+    );
+
+    videos.forEach(function (v) { observer.observe(v); });
+  }
+
   /** Mantiene el año del pie de página actualizado. */
   function updateYear() {
     var el = document.querySelector("[data-year]");
@@ -159,6 +187,7 @@
     revealOnScroll();
     lazyLoadInstagram();
     initVideoSound();
+    playOnView();
     updateYear();
   });
 })();

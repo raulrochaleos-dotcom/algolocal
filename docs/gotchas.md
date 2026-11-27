@@ -112,3 +112,9 @@
 - **Síntoma:** el documental salía en un recuadro pequeño y las fotos en columnas, con el diseño anterior.
 - **Causa:** `vercel.json` guardaba en caché todo `/assets/` durante 7 días, y el navegador siguió usando el CSS anterior.
 - **Solución:** CSS y JS con `max-age=0, must-revalidate`; solo las imágenes van con 7 días. Además, el HTML usa `?v=AAAAMMDD` en CSS y JS: **cambiar ese número cada vez que se modifiquen estilos o scripts.**
+
+## Logos animados
+
+### 2026-11-27 · Logo de cliente en .mov blanco con transparencia (ProRes 4444)
+- **Problema:** blanco sobre el fondo blanco del sitio no se ve, y Safari no reproduce WebM con alpha.
+- **Solución:** como el fondo es blanco, no hace falta transparencia. Con ffmpeg: recortar al área del logo, usar el alpha como máscara de color `#0E0E0E` sobre blanco, y exportar MP4 (H.264) y WebM (VP9) más un póster del cuadro final. Guardarlos en `assets/video/clients/<cliente>/`.

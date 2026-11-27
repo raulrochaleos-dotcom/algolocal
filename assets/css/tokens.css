@@ -33,6 +33,9 @@
   --dot-size-sm: 7px;
   --dot-gap-sm: 3px;
 
+  /* Logos de clientes (animados) */
+  --client-logo-w: 260px;
+
   /* Layout */
   --container: 1200px;
   --gutter: 32px;
