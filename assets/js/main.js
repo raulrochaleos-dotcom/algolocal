@@ -27,11 +27,23 @@
     var start = Date.now();
     var done = false;
 
+    // Se detiene al terminar el ciclo en curso del último punto, para que el
+    // latido lento no se corte a la mitad.
+    var lastDot = hero.querySelector(".dots__dot:nth-child(3)");
+
+    function stop() {
+      hero.classList.add("is-loaded");
+    }
+
     function finish() {
       if (done) return;
       done = true;
       var wait = Math.max(0, LOADER_MIN_MS - (Date.now() - start));
-      setTimeout(function () { hero.classList.add("is-loaded"); }, wait);
+      setTimeout(function () {
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (!lastDot || reduce) return stop();
+        lastDot.addEventListener("animationiteration", stop, { once: true });
+      }, wait);
     }
 
     var pageLoaded = new Promise(function (resolve) {

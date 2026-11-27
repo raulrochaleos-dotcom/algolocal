@@ -44,6 +44,8 @@
   --dur-hover: 200ms;
   --dur-reveal: 400ms;
   --reveal-shift: 12px;
+  --pulse-cycle: 2.4s;     /* latido de los puntos de la portada (lento) */
+  --pulse-stagger: 0.3s;   /* desfase entre punto y punto */
 
   /* Área táctil mínima en web (WCAG 2.2 Target Size: 24 px) */
   --target-min: 24px;

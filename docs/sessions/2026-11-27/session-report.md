@@ -16,6 +16,7 @@
 8. **Vercel, SSR y Edge:** se agregaron `vercel.json` (preset Other, sin instalación), `.vercelignore`, `scripts/check-deploy-safety.sh` y la skill de proyecto `vercel-static-safe`. El sitio no tiene SSR ni funciones. Ver `docs/reference/vercel-ssr-edge.md`.
 9. **Loader:** la portada de los 4 puntos ahora es un loader (`assets/css/loader.css` + `initLoader()` en `main.js`). Dura como mínimo 0.6 s y como máximo 2.5 s; espera a `load` y a las fuentes. Al cerrar, ALGOLOCAL ocupa la primera pantalla.
 10. **Portada con scroll natural:** se quitó el loader que se desvanecía. La portada vuelve a ser una sección normal que sube con el scroll; los puntos laten mientras carga (0.6 a 2.5 s) y luego se quedan quietos. `loader.css` pasó a ser `hero.css`.
+11. **Latido más lento:** el ciclo pasó de 1.2 s a 2.4 s, con 0.3 s de desfase entre puntos (`--pulse-cycle`, `--pulse-stagger`). Se detiene al terminar el ciclo en curso para no cortarse a la mitad; en total dura unos 3.5 a 4 s. No bloquea el scroll.
 
 ## Decisiones
 
