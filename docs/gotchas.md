@@ -135,3 +135,7 @@
 ### 2026-11-27 · Optimizar fotos nuevas
 - **Usar:** `python3 scripts/optimize-images.py assets/img/clients/<cliente> <foto.jpg>=<nombre>`. Imprime una línea JSON por foto con sus medidas para armar el `<picture>`.
 - **Alt:** describir solo lo visible. No suponer roles ("piloto") ni pertenencia ("equipo de ALGOLOCAL") sin confirmarlo.
+
+### 2026-11-27 · "La primera, la cuarta…" se refiere al orden del álbum publicado
+- **Error:** se interpretó como el orden del último lote de fotos enviado y se movieron las fotos equivocadas.
+- **Regla:** cuando Raúl numere fotos, contar en el orden en que aparecen en la página publicada. Si hay duda, preguntar antes de borrar.

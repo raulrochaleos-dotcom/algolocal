@@ -31,6 +31,7 @@
 23. **Álbum a 24 fotos:** se agregaron 13 fotos (5 horizontales a pantalla completa y 8 verticales en filas de 2 y 3). Se creó `scripts/optimize-images.py` para optimizar fotos de forma repetible (WebP en varios tamaños + JPG de respaldo, respeta EXIF, nunca agranda). Los textos alternativos solo describen lo que se ve, sin suponer roles ni nombres.
 24. **Ajuste del álbum (22 fotos):** se eliminaron `maja-12-globos-colores` y `maja-15-canasta-retrato` (la 1.ª y la 4.ª del último lote, junto con sus archivos). `maja-14-canasta` pasó al final, a pantalla completa y firmada con el logo de ALGOLOCAL (`.photo-sign`: isotipo + nombre en blanco, abajo a la izquierda). Supuesto: "primera, cuarta y tercera" se refieren al último lote de 13 fotos.
 25. **Corrección del álbum:** Raúl aclaró que había que eliminar la 5.ª foto del lote, no la 4.ª. Se eliminó `maja-16-equipo` y se restauró `maja-15-canasta-retrato`, que ahora es la portada del inicio y la primera foto del álbum (recorte centrado en la cara, `object-position: center 50%`). El álbum sigue con 22 fotos.
+26. **Corrección final del álbum:** los números eran por el orden del álbum publicado, no del último lote. Se restauraron las fotos 12, 14, 15 y 16 a sus lugares y se aplicó: eliminar la 1.ª (`maja-01-despegue`) y la 5.ª (`maja-05-retrato`), con sus archivos; la 4.ª (`maja-04-vuelo`) pasa a ser la portada del inicio y la primera del álbum (también OG y JSON-LD); la 3.ª (`maja-03-quemadores`) va al final con el logo de ALGOLOCAL. Quedan 22 fotos.
 
 ## Decisiones
 
