@@ -23,6 +23,8 @@ body {
 a {
   color: var(--color-text);
   text-decoration: none;
+  cursor: pointer;
+  transition: color var(--dur-hover) var(--ease-out);
 }
 
 a:hover {
@@ -37,6 +39,21 @@ a:focus-visible {
 img {
   max-width: 100%;
   display: block;
+}
+
+/* Aparición sutil al hacer scroll.
+   Solo se activa si hay JS (clase .js en <html>); sin JS todo se ve normal. */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(var(--reveal-shift));
+  transition:
+    opacity var(--dur-reveal) var(--ease-out),
+    transform var(--dur-reveal) var(--ease-out);
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
 }
 
 /* Texto solo para lectores de pantalla */
@@ -78,5 +95,10 @@ img {
   *::after {
     animation: none !important;
     transition: none !important;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
   }
 }

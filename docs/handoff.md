@@ -30,7 +30,9 @@
 
 ## Pendiente de autorización
 
-- Agregar a `AGENTS.md`/`CLAUDE.md` la carpeta `.claude/` en la estructura y la regla "correr `/claude-seo-ai:audit` después de cada publicación". **Requiere el sí de Raúl.**
+- Propuestas de ui-ux-pro-max que chocan con la identidad: texto de 16 px en celular, etiquetas de 12 px y menos scroll antes del portafolio. Ver `docs/reference/ui-ux-review.md`. **Requiere el sí de Raúl.**
+
+- Agregar a `AGENTS.md`/`CLAUDE.md` la carpeta `.claude/` (plugins `claude-seo-ai` y `ui-ux-pro-max`) en la estructura y la regla "correr `/claude-seo-ai:audit` después de cada publicación". **Requiere el sí de Raúl.**
 
 ## Siguiente paso sugerido
 

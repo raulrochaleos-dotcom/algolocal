@@ -6,6 +6,10 @@
 (function () {
   "use strict";
 
+  // Marca que hay JS para activar efectos progresivos (ver .js .reveal en base.css).
+  // main.js se carga con defer, antes de pintar el contenido de abajo.
+  document.documentElement.classList.add("js");
+
   var INSTAGRAM_EMBED_SRC = "https://www.instagram.com/embed.js";
 
   /**
@@ -48,6 +52,35 @@
     });
   }
 
+  /**
+   * Aparición sutil de secciones al hacer scroll.
+   * Si el usuario pidió menos movimiento, se muestra todo de inmediato.
+   */
+  function revealOnScroll() {
+    var items = document.querySelectorAll(".reveal");
+    if (!items.length) return;
+
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || !("IntersectionObserver" in window)) {
+      items.forEach(function (el) { el.classList.add("is-visible"); });
+      return;
+    }
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: "0px 0px -10% 0px" }
+    );
+
+    items.forEach(function (el) { observer.observe(el); });
+  }
+
   /** Mantiene el año del pie de página actualizado. */
   function updateYear() {
     var el = document.querySelector("[data-year]");
@@ -55,6 +88,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    revealOnScroll();
     lazyLoadInstagram();
     updateYear();
   });

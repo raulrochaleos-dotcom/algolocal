@@ -58,3 +58,8 @@
 - **Síntoma:** un plugin instalado durante una sesión en la nube no queda en la computadora de Raúl.
 - **Causa:** cada sesión corre en su propio entorno.
 - **Solución:** declararlo en `.claude/settings.json` del repo (ya hecho para `claude-seo-ai`) e instalarlo una vez localmente. Ver `docs/reference/tooling-claude-seo-ai.md`.
+
+### 2026-11-27 · ui-ux-pro-max sugiere colores y fuentes ajenos a la marca
+- **Síntoma:** `--design-system` propone una paleta rosa/cian y las fuentes Archivo/Space Grotesk.
+- **Causa:** la skill genera una propuesta genérica según el tipo de producto.
+- **Solución:** usarla para patrones de UX, accesibilidad y movimiento. Colores y tipografía salen siempre de `assets/css/tokens.css` (AGENTS.md §2).

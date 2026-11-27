@@ -128,9 +128,17 @@
   font-style: normal;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 4px;
   font-size: var(--fs-body);
   font-weight: 500;
+}
+
+.contact__links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(var(--target-min) + 8px);
+  padding: 0 8px;
 }
 
 .contact__legal {

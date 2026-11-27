@@ -67,6 +67,7 @@
 .reel {
   flex: 0 1 360px;
   min-width: 0;
+  min-height: 640px; /* reserva espacio mientras carga Instagram (evita saltos / CLS) */
 }
 
 .reel .instagram-media {

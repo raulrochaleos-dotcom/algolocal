@@ -1,12 +1,19 @@
 {
   "enabledPlugins": {
-    "claude-seo-ai@claude-seo-ai": true
+    "claude-seo-ai@claude-seo-ai": true,
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true
   },
   "extraKnownMarketplaces": {
     "claude-seo-ai": {
       "source": {
         "source": "github",
         "repo": "Hainrixz/claude-seo-ai"
+      }
+    },
+    "ui-ux-pro-max-skill": {
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
       }
     }
   }

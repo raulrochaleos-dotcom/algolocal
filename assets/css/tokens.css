@@ -38,4 +38,13 @@
   --gutter: 32px;
   --radius: 14px;
   --section-y: 120px;
+
+  /* Movimiento (sutil, según ui-ux-pro-max: hover 150-300 ms, reveal 300-400 ms) */
+  --ease-out: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --dur-hover: 200ms;
+  --dur-reveal: 400ms;
+  --reveal-shift: 12px;
+
+  /* Área táctil mínima en web (WCAG 2.2 Target Size: 24 px) */
+  --target-min: 24px;
 }

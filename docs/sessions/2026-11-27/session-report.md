@@ -12,6 +12,7 @@
 5. **Documentación:** se agregaron `AGENTS.md` y `CLAUDE.md` (idénticos) y la carpeta `docs/` con handoff, gotchas, sesiones, planes y referencias.
 
 6. **Plugin `claude-seo-ai`:** instalado a nivel proyecto (`.claude/settings.json`). Ver `docs/reference/tooling-claude-seo-ai.md`.
+7. **Plugin `ui-ux-pro-max`:** se instaló a nivel proyecto y se hizo una pasada de UX: hover de 200 ms, aparición sutil al hacer scroll, áreas táctiles, espacio reservado para los reels y pruebas en 4 anchos. Ver `docs/reference/ui-ux-review.md`.
 
 ## Decisiones
 
