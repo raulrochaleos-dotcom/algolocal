@@ -41,6 +41,7 @@
 33. **Más aire entre isotipo y logotipo.** `--hero-gap` pasó de 28 px a 72 px y luego a `clamp(150px, 26vh, 280px)` (unos 230 px en computadora y 220 px en celular). Versión de assets: `?v=20261127v`.
 34. **Logotipo justo arriba de "Desliza" y más colores de marca.** En la portada, los puntos quedan al centro y `.hero__brand` (ALGOLOCAL + descripción) va abajo, a `--hero-brand-bottom: 136px`. Colores: "01 · Cliente" en azul (`.label--blue`, en el inicio y en la galería); "Contenido vertical" con un punto verde (`.label--dot-green`); cada crédito lleva un punto (rojo, verde, azul, amarillo); la gota de "Desliza" cambia de color en cada caída. El verde y el amarillo van como punto, no como texto, porque en letra de 11 px no contrastan sobre blanco. Versión de assets: `?v=20261127w`.
 35. **El isotipo no baja.** Raúl pidió que los puntos se queden donde estaban, arriba (~1/3 de la pantalla), no al centro. Se resolvió con `--hero-dots-lift: 34vh` como relleno inferior de `.hero`. Versión de assets: `?v=20261127x`.
+36. **Talento al final de los créditos.** Nuevo orden: dirección, producción y edición; videografía; fotografía; talento.
 
 ## Decisiones
 
