@@ -291,3 +291,44 @@
   outline: 3px solid var(--brand-blue);
   outline-offset: -3px;
 }
+
+/* --- Fila de fotos verticales (2 o 3 lado a lado, alto de pantalla) --- */
+.photo-row {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr));
+  height: 100vh;
+  height: 100svh;
+  min-height: 420px;
+}
+
+.photo-row--2 { --cols: 2; }
+.photo-row--3 { --cols: 3; }
+
+.photo-row__item {
+  margin: 0;
+  overflow: hidden;
+  background: var(--color-placeholder);
+}
+
+.photo-row__item picture,
+.photo-row__item .photo-full__img {
+  width: 100%;
+  height: 100%;
+}
+
+.photo-row__item .photo-full__img {
+  object-fit: cover;
+}
+
+/* En celular, cada foto vertical ocupa la pantalla completa */
+@media (max-width: 640px) {
+  .photo-row {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .photo-row__item {
+    height: 100vh;
+    height: 100svh;
+  }
+}

@@ -127,3 +127,7 @@
 
 ### 2026-11-27 · URLs sin `.html`
 - **Cómo funciona:** `vercel.json` tiene `cleanUrls: true`, así que `clientes/maja/fotos.html` se sirve en `/clientes/maja/fotos`. Los enlaces y el canonical van **sin** `.html`. En local con `python3 -m http.server` hay que abrir la ruta con `.html`.
+
+### 2026-11-27 · Fotos verticales en una galería a pantalla completa
+- **Problema:** una foto vertical a pantalla completa en computadora se recorta demasiado.
+- **Solución:** agruparlas en filas de 2 o 3 (`.photo-row--2`/`--3`) a la altura de la pantalla; en celular cada una ocupa la pantalla completa. Generarlas en 800/1200/1600 px con `sizes` de 50vw o 34vw.
