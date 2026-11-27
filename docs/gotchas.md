@@ -118,3 +118,7 @@
 ### 2026-11-27 · Logo de cliente en .mov blanco con transparencia (ProRes 4444)
 - **Problema:** blanco sobre el fondo blanco del sitio no se ve, y Safari no reproduce WebM con alpha.
 - **Solución:** como el fondo es blanco, no hace falta transparencia. Con ffmpeg: recortar al área del logo, usar el alpha como máscara de color `#0E0E0E` sobre blanco, y exportar MP4 (H.264) y WebM (VP9) más un póster del cuadro final. Guardarlos en `assets/video/clients/<cliente>/`.
+
+### 2026-11-27 · El embed de Instagram no pasa de 540 px de ancho
+- **Causa:** Instagram fija `max-width: 540px` en su embed.
+- **Solución:** ese es el máximo para los reels (`--reel-w`). Para algo más grande hay que subir los videos a Vimeo o servirlos como archivo propio.

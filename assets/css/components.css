@@ -65,9 +65,15 @@
 
 /* Contenedor de reels de Instagram */
 .reel {
-  flex: 0 1 360px;
+  flex: 0 1 var(--reel-w);
   min-width: 0;
-  min-height: 640px; /* reserva espacio mientras carga Instagram (evita saltos / CLS) */
+  min-height: 900px; /* reserva espacio mientras carga Instagram (evita saltos / CLS) */
+}
+
+@media (max-width: 640px) {
+  .reel {
+    min-height: 640px;
+  }
 }
 
 .reel__views {
@@ -87,6 +93,7 @@
 .reel .instagram-media {
   min-width: 0 !important;
   width: 100% !important;
+  max-width: var(--reel-w) !important;
   margin: 0 !important;
   border-radius: var(--radius) !important;
 }

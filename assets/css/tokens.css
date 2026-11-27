@@ -36,6 +36,9 @@
   /* Logos de clientes (animados) */
   --client-logo-w: 260px;
 
+  /* Reels verticales: Instagram limita su embed a 540 px de ancho */
+  --reel-w: 540px;
+
   /* Layout */
   --container: 1200px;
   --gutter: 32px;
