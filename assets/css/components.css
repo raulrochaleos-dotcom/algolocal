@@ -413,6 +413,11 @@
   font-size: var(--fs-body);
 }
 
+/* Nombre resaltado con un color de marca (solo rojo o azul: contrastan bien
+   como texto; verde y amarillo no, en letra de este tamaño) */
+.credits__person--blue { color: var(--brand-blue); }
+.credits__person--red { color: var(--brand-red); }
+
 .credits__link {
   color: var(--color-muted);
   text-decoration: underline;
