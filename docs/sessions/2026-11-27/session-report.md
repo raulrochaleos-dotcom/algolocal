@@ -28,6 +28,7 @@
 20. **Views más notorias:** la cifra pasó de 12 px a 32 px en negrita (`--fs-views`), con un ícono de ojo del mismo tamaño y la etiqueta "VIEWS" pequeña. Es una excepción aprobada a la regla de letras pequeñas.
 21. **Views en azul ALGOLOCAL:** la cifra y el ícono van en `--brand-blue` (#2D6EE0), con contraste suficiente para texto grande.
 22. **Álbum ampliado a 11 fotos:** se agregaron 6 fotos (5 verticales y 1 horizontal). Las verticales van lado a lado en filas de 2 y de 3 a la altura de la pantalla (`.photo-row`); en celular, cada una a pantalla completa. La horizontal del stand va a pantalla completa. Se actualizó el conteo en el inicio, la galería, las meta descripciones y `llms.txt`.
+23. **Álbum a 24 fotos:** se agregaron 13 fotos (5 horizontales a pantalla completa y 8 verticales en filas de 2 y 3). Se creó `scripts/optimize-images.py` para optimizar fotos de forma repetible (WebP en varios tamaños + JPG de respaldo, respeta EXIF, nunca agranda). Los textos alternativos solo describen lo que se ve, sin suponer roles ni nombres.
 
 ## Decisiones
 

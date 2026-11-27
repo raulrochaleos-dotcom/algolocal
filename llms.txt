@@ -10,7 +10,7 @@
 
 - [Inicio](https://algolocal.mx/): Presentación de ALGOLOCAL y portafolio.
 - [Portafolio — Maja](https://algolocal.mx/#maja): Contenido vertical, fotografía y documental detrás de cámaras para la marca Maja.
-- [Fotografía — Maja](https://algolocal.mx/clientes/maja/fotos): Galería de 11 fotos del globo y el stand de Maja Sportswear.
+- [Fotografía — Maja](https://algolocal.mx/clientes/maja/fotos): Galería de 24 fotos del globo y el stand de Maja Sportswear.
 - [Contacto](https://algolocal.mx/#contacto): Correo e Instagram para cotizar proyectos.
 
 ## Optional
