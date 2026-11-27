@@ -395,6 +395,16 @@
   font-size: var(--fs-body);
 }
 
+.credits__link {
+  color: var(--color-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.credits__link:hover {
+  color: var(--color-text);
+}
+
 /* Variante dentro de un encabezado: sin relleno propio */
 .credits--inline {
   padding: 0;
@@ -403,7 +413,7 @@
 
 @media (min-width: 900px) {
   .credits:not(.credits--inline) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 32px;
   }
 }

@@ -34,6 +34,7 @@
 26. **Corrección final del álbum:** los números eran por el orden del álbum publicado, no del último lote. Se restauraron las fotos 12, 14, 15 y 16 a sus lugares y se aplicó: eliminar la 1.ª (`maja-01-despegue`) y la 5.ª (`maja-05-retrato`), con sus archivos; la 4.ª (`maja-04-vuelo`) pasa a ser la portada del inicio y la primera del álbum (también OG y JSON-LD); la 3.ª (`maja-03-quemadores`) va al final con el logo de ALGOLOCAL. Quedan 22 fotos.
 27. **Celular: collage y reels lado a lado.** En pantallas de hasta 640 px, la galería pasa a ser un collage de 2 columnas: las fotos horizontales ocupan el ancho completo y las verticales, la mitad. Los dos reels quedan uno al lado del otro en la misma pantalla, con los views en 20 px. La computadora no cambia. Versión de assets: `?v=20261127o`.
 28. **Créditos del proyecto Maja.** Nuevo componente `.credits` (`<dl>`) en `components.css`. En el inicio, al final de la sección Maja, van tres créditos: dirección, producción y edición (Raúl Rocha Leos); videografía (Andres Alcalá Márquez, Ismael Velázquez Frausto y Raúl Rocha Leos); fotografía (Luigi Cardona Pérez). En la galería solo va el crédito de fotografía, en el encabezado, y en el JSON-LD queda como `creator` (Person). Versión de assets: `?v=20261127p`.
+29. **Crédito de talento.** Se agregó "Talento: Jorge Ortiz · @jorgeob" como primer crédito, con enlace a su Instagram. En computadora los créditos pasan a 4 columnas. Versión de assets: `?v=20261127q`.
 
 ## Decisiones
 
