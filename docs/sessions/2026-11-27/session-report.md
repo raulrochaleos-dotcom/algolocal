@@ -46,6 +46,7 @@
 38. **Cambio de lugar en la galería.** `maja-09-contenedor` y `maja-06-noche` intercambiaron posición: el contenedor va ahora en el par junto a la luna, y el globo de noche abre el trío. Cada lugar conserva su `sizes`.
 39. **Corrección de colores en créditos.** Raúl se refería al punto, no a la letra. Los nombres regresan a negro y el punto se asigna por fila (`.credits__row--blue/--red/...`): Dirección (Raúl) azul, Videografía verde, Fotografía (Luigi) rojo, Talento amarillo. Versión de assets: `?v=20261127z`.
 40. **Sin logo en la última foto.** Se quitó la firma de ALGOLOCAL (`.photo-sign`) de `maja-03-quemadores`; la foto sigue al final. Los estilos `.photo-sign` se quedan en el CSS por si se usan después.
+41. **Isotipo en el centro exacto y más grande.** Se quitó `--hero-dots-lift`: los puntos quedan en el centro de la pantalla. Crecen de 14 a 20 px (separación de 8 px) solo en la portada (`--hero-dot-size`, `--hero-dot-gap`). AGENTS.md y CLAUDE.md todavía dicen 14 px: hay que pedir autorización para actualizarlos. Versión de assets: `?v=20261127za`.
 
 ## Decisiones
 

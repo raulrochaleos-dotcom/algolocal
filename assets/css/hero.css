@@ -20,10 +20,16 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 0 24px var(--hero-dots-lift); /* sube los puntos a ~1/3 de la pantalla */
+  padding: 0 24px;
 }
 
-/* Logotipo abajo, justo arriba de "Desliza" (los puntos quedan arriba, a ~1/3) */
+/* Isotipo de la portada: un poco más grande que el base */
+.hero .dots {
+  --dot-size: var(--hero-dot-size);
+  --dot-gap: var(--hero-dot-gap);
+}
+
+/* Logotipo abajo, justo arriba de "Desliza" (los puntos quedan en el centro exacto) */
 .hero__brand {
   position: absolute;
   left: 24px;
