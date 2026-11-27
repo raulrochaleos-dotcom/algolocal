@@ -138,52 +138,55 @@
 
   <main>
     <!-- 3. Cliente: Maja -->
-    <section class="container client" id="maja" aria-labelledby="maja-title">
-      <div class="client__head reveal">
-        <p class="label">01 · Cliente</p>
-        <h2 class="client__name" id="maja-title">Maja</h2>
-        <p class="client__summary">Contenido vertical, fotografía y documental.</p>
-      </div>
-
-      <p class="label">Contenido vertical</p>
-      <div class="client__reels reveal">
-        <div class="reel">
-          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Df2rn4Xk076/" data-instgrm-version="14">
-            <a href="https://www.instagram.com/reel/Df2rn4Xk076/">Ver reel 1 de Maja en Instagram</a>
-          </blockquote>
-        </div>
-        <div class="reel">
-          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DftXtqaxIZs/" data-instgrm-version="14">
-            <a href="https://www.instagram.com/reel/DftXtqaxIZs/">Ver reel 2 de Maja en Instagram</a>
-          </blockquote>
+    <section class="client" id="maja" aria-labelledby="maja-title">
+      <div class="container client__intro">
+        <div class="client__head reveal">
+          <p class="label">01 · Cliente</p>
+          <h2 class="client__name" id="maja-title">Maja</h2>
+          <p class="client__summary">Contenido vertical, fotografía y documental.</p>
         </div>
       </div>
 
-      <!--
-        PENDIENTE — Fotografía (ver docs/handoff.md).
-        Al recibir las fotos: guardarlas en /assets/img/clients/maja/ y descomentar.
-
-      <p class="label">Fotografía</p>
-      <div class="client__photos">
-        <img src="/assets/img/clients/maja/maja-01.jpg" alt="DESCRIBIR FOTO" width="800" height="1000" loading="lazy">
-      </div>
-      -->
-
-      <!--
-        PENDIENTE — Documental en Vimeo (ver docs/handoff.md).
-        Reemplazar VIMEO_ID y descomentar. Agregar también un VideoObject al JSON-LD.
-
-      <div class="client__bts-head">
-        <div>
-          <p class="label">Detrás de cámaras</p>
-          <h3 class="client__bts-title">Nuestro lado del proyecto</h3>
+      <!-- Documental detrás de cámaras: pantalla completa, autoplay sin sonido -->
+      <div class="media-full" data-video-full data-youtube-id="v532ZYiGLCs">
+        <iframe class="media-full__frame"
+          src="https://www.youtube-nocookie.com/embed/v532ZYiGLCs?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=v532ZYiGLCs&amp;controls=0&amp;playsinline=1&amp;rel=0&amp;disablekb=1"
+          title="Documental detrás de cámaras — Maja, por ALGOLOCAL"
+          allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+          allowfullscreen
+          referrerpolicy="strict-origin-when-cross-origin"
+          tabindex="-1"></iframe>
+        <div class="media-full__caption">
+          <p class="media-full__label">Detrás de cámaras · Nuestro lado del proyecto</p>
+          <button class="media-full__sound" type="button" data-video-sound>Ver con sonido</button>
         </div>
-        <p class="client__bts-text">Un documental del equipo ALGOLOCAL durante la producción con Maja.</p>
       </div>
-      <div class="media-16x9">
-        <iframe src="https://player.vimeo.com/video/VIMEO_ID?background=1" title="Documental detrás de cámaras — Maja" allow="autoplay; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+      <div class="container client__body">
+        <p class="label">Contenido vertical</p>
+        <div class="client__reels reveal">
+          <div class="reel">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Df2rn4Xk076/" data-instgrm-version="14">
+              <a href="https://www.instagram.com/reel/Df2rn4Xk076/">Ver reel 1 de Maja en Instagram</a>
+            </blockquote>
+          </div>
+          <div class="reel">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DftXtqaxIZs/" data-instgrm-version="14">
+              <a href="https://www.instagram.com/reel/DftXtqaxIZs/">Ver reel 2 de Maja en Instagram</a>
+            </blockquote>
+          </div>
+        </div>
+
+        <!--
+          PENDIENTE — Fotografía (ver docs/handoff.md).
+          Al recibir las fotos: guardarlas en /assets/img/clients/maja/ y descomentar.
+
+        <p class="label">Fotografía</p>
+        <div class="client__photos">
+          <img src="/assets/img/clients/maja/maja-01.jpg" alt="DESCRIBIR FOTO" width="800" height="1000" loading="lazy">
+        </div>
+        -->
       </div>
-      -->
     </section>
   </main>
 

@@ -30,10 +30,17 @@
 }
 
 /* --- 3. Cliente (portafolio) --- */
+.client__intro {
+  padding-bottom: 64px;
+}
+
+.client__body {
+  padding-top: 120px;
+}
+
 .client__head {
   border-top: 1px solid var(--color-line);
   padding-top: 28px;
-  margin-bottom: 80px;
 }
 
 .client__head .label {
@@ -73,32 +80,6 @@
   aspect-ratio: 4 / 5;
   object-fit: cover;
   border-radius: var(--radius);
-}
-
-.client__bts-head {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: end;
-  gap: 24px;
-  margin-bottom: 32px;
-}
-
-.client__bts-head .label {
-  margin-bottom: 16px;
-}
-
-.client__bts-title {
-  margin: 0;
-  font-size: var(--fs-h3);
-  font-weight: 600;
-}
-
-.client__bts-text {
-  margin: 0;
-  font-size: var(--fs-body);
-  color: var(--color-muted);
-  max-width: 380px;
 }
 
 /* --- 4. Contacto (pie) --- */

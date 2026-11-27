@@ -84,3 +84,16 @@
 ### 2026-11-27 · Un loader nunca debe depender solo de JS
 - **Riesgo:** si `main.js` falla, la pantalla blanca se queda para siempre.
 - **Solución:** respaldo con animación CSS que lo oculta a los 3 s (`--loader-fallback`). El bloqueo de scroll solo aplica con la clase `.js`.
+
+## YouTube
+
+### 2026-11-27 · Loop de un solo video en el embed
+- **Causa:** según la doc de YouTube, `loop=1` solo funciona en un video único si además se pasa `playlist=ID_DEL_MISMO_VIDEO`.
+- **Solución:** la URL del documental incluye `loop=1&playlist=v532ZYiGLCs`. `modestbranding` ya no tiene efecto; no usarlo.
+
+### 2026-11-27 · Autoplay de YouTube solo funciona sin sonido
+- **Solución:** `autoplay=1&mute=1`. El botón "Ver con sonido" recarga el video con `controls=1` y sin `mute`.
+
+### 2026-11-27 · YouTube e Instagram no cargan en las pruebas locales del agente
+- **Causa:** la red del entorno de pruebas está restringida.
+- **Solución:** validar el layout localmente y la reproducción ya en el sitio publicado.

@@ -125,6 +125,28 @@
     items.forEach(function (el) { observer.observe(el); });
   }
 
+  /**
+   * Documental a pantalla completa: al pulsar "Ver con sonido" se recarga el
+   * video de YouTube con sonido y controles, completo (sin recorte).
+   */
+  function initVideoSound() {
+    var boxes = document.querySelectorAll("[data-video-full]");
+    boxes.forEach(function (box) {
+      var button = box.querySelector("[data-video-sound]");
+      var frame = box.querySelector("iframe");
+      var id = box.getAttribute("data-youtube-id");
+      if (!button || !frame || !id) return;
+
+      button.addEventListener("click", function () {
+        frame.src = "https://www.youtube-nocookie.com/embed/" + id +
+          "?autoplay=1&controls=1&playsinline=1&rel=0";
+        frame.removeAttribute("tabindex");
+        box.classList.add("is-sound");
+        frame.focus();
+      });
+    });
+  }
+
   /** Mantiene el año del pie de página actualizado. */
   function updateYear() {
     var el = document.querySelector("[data-year]");
@@ -136,6 +158,7 @@
   document.addEventListener("DOMContentLoaded", function () {
     revealOnScroll();
     lazyLoadInstagram();
+    initVideoSound();
     updateYear();
   });
 })();
