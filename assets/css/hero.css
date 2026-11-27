@@ -1,11 +1,13 @@
 /* ==========================================================================
    hero.css — Portada: isotipo + logotipo
-   Los cuatro puntos caen y rebotan en su lugar (una sola vez). Después se
-   transforman, uno tras otro, en figuras geométricas: círculo → cuadrado →
-   triángulo → rombo → círculo. El logotipo ALGOLOCAL no se anima: siempre
-   sólido. Abajo, una línea que baja invita a hacer scroll.
+   Los cuatro puntos caen y rebotan en su lugar (una sola vez). Después,
+   main.js (heroShapes) cambia de figura un punto a la vez, al azar: punto y
+   figura distintos cada vez (círculo, cuadrado, triángulo, rombo). Aquí solo
+   viven las figuras y la transición entre ellas.
+   El logotipo ALGOLOCAL no se anima: siempre sólido. Abajo, una línea que
+   baja invita a hacer scroll.
    Caída y figuras usan propiedades distintas (translate / rotate, scale,
-   border-radius, clip-path) para poder correr juntas sin pisarse.
+   border-radius, clip-path) para no pisarse.
    ========================================================================== */
 
 .hero {
@@ -25,18 +27,21 @@
   margin-bottom: var(--hero-gap);
 }
 
-/* --- Caída + figuras --- */
+/* --- Caída --- */
 .dots--shapes .dots__dot {
   clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
-  animation:
-    dot-fall var(--fall-dur) var(--fall-delay) both,
-    dot-shapes var(--shape-cycle) calc(var(--shapes-start) + var(--shape-delay)) ease-in-out infinite;
+  transition:
+    border-radius var(--shape-dur) var(--ease-out),
+    clip-path var(--shape-dur) var(--ease-out),
+    rotate var(--shape-dur) var(--ease-out),
+    scale var(--shape-dur) var(--ease-out);
+  animation: dot-fall var(--fall-dur) var(--fall-delay) both;
 }
 
-.dots--shapes .dots__dot:nth-child(1) { --fall-delay: 0s;    --shape-delay: 0s; }
-.dots--shapes .dots__dot:nth-child(2) { --fall-delay: 0.15s; --shape-delay: calc(var(--shape-stagger) * 1); }
-.dots--shapes .dots__dot:nth-child(4) { --fall-delay: 0.30s; --shape-delay: calc(var(--shape-stagger) * 2); }
-.dots--shapes .dots__dot:nth-child(3) { --fall-delay: 0.45s; --shape-delay: calc(var(--shape-stagger) * 3); }
+.dots--shapes .dots__dot:nth-child(1) { --fall-delay: 0s; }
+.dots--shapes .dots__dot:nth-child(2) { --fall-delay: 0.15s; }
+.dots--shapes .dots__dot:nth-child(4) { --fall-delay: 0.30s; }
+.dots--shapes .dots__dot:nth-child(3) { --fall-delay: 0.45s; }
 
 /* Cae desde arriba de la pantalla y da dos rebotes cortos */
 @keyframes dot-fall {
@@ -49,33 +54,22 @@
   100% { translate: 0 0;      opacity: 1; }
 }
 
-/* círculo → cuadrado → triángulo → rombo → círculo */
-@keyframes dot-shapes {
-  0%, 14% {
-    border-radius: 50%;
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
-    rotate: 0deg; scale: 1;
-  }
-  22%, 36% {
-    border-radius: 0;
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
-    rotate: 0deg; scale: 0.9;
-  }
-  44%, 58% {
-    border-radius: 0;
-    clip-path: polygon(50% 4%, 50% 4%, 100% 92%, 0 92%);
-    rotate: 0deg; scale: 1.1;
-  }
-  66%, 80% {
-    border-radius: 0;
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
-    rotate: 45deg; scale: 0.8;
-  }
-  88%, 100% {
-    border-radius: 50%;
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
-    rotate: 90deg; scale: 1;
-  }
+/* --- Figuras (las pone main.js con data-shape) --- */
+.dots--shapes .dots__dot[data-shape="square"] {
+  border-radius: 0;
+  scale: 0.9;
+}
+
+.dots--shapes .dots__dot[data-shape="triangle"] {
+  border-radius: 0;
+  clip-path: polygon(50% 4%, 50% 4%, 100% 92%, 0 92%);
+  scale: 1.1;
+}
+
+.dots--shapes .dots__dot[data-shape="diamond"] {
+  border-radius: 0;
+  rotate: 45deg;
+  scale: 0.8;
 }
 
 /* --- Invitación a bajar --- */

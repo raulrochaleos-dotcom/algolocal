@@ -10,7 +10,50 @@
   // main.js se carga con defer, antes de pintar el contenido de abajo.
   document.documentElement.classList.add("js");
 
+  var SHAPES = ["circle", "square", "triangle", "diamond"];
+  var SHAPES_START_MS = 1800;  // cuando ya cayeron los cuatro puntos (= --shapes-start)
+  var SHAPES_EVERY_MS = 1300;  // un cambio de figura cada tanto
+
   var INSTAGRAM_EMBED_SRC = "https://www.instagram.com/embed.js";
+
+  /**
+   * Portada: un punto a la vez cambia de figura, al azar. Nunca repite el
+   * mismo punto dos veces seguidas ni le pone la figura que ya tiene.
+   * Se pausa si la portada no está en pantalla o la pestaña está oculta.
+   */
+  function heroShapes() {
+    var dots = document.querySelectorAll(".dots--shapes .dots__dot");
+    if (!dots.length) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    var last = -1;
+    var visible = true;
+
+    function pick(max, avoid) {
+      var n;
+      do { n = Math.floor(Math.random() * max); } while (n === avoid);
+      return n;
+    }
+
+    function step() {
+      if (!visible || document.hidden) return;
+      var i = pick(dots.length, last);
+      var current = SHAPES.indexOf(dots[i].getAttribute("data-shape") || "circle");
+      dots[i].setAttribute("data-shape", SHAPES[pick(SHAPES.length, current)]);
+      last = i;
+    }
+
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[0].isIntersecting;
+      }).observe(dots[0].parentNode);
+    }
+
+    setTimeout(function () {
+      step();
+      setInterval(step, SHAPES_EVERY_MS);
+    }, SHAPES_START_MS);
+  }
 
   /**
    * Carga el script oficial de Instagram solo cuando los reels están por
@@ -138,6 +181,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    heroShapes();
     revealOnScroll();
     lazyLoadInstagram();
     initVideoSound();
