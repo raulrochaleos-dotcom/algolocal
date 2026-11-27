@@ -43,11 +43,11 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261127o">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261127o">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261127o">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261127o">
-  <link rel="stylesheet" href="/assets/css/gallery.css?v=20261127o">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261127p">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261127p">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261127p">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261127p">
+  <link rel="stylesheet" href="/assets/css/gallery.css?v=20261127p">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -63,11 +63,13 @@
         "inLanguage": "es-MX",
         "isPartOf": { "@id": "https://algolocal.mx/#website" },
         "author": { "@id": "https://algolocal.mx/#organization" },
+        "creator": { "@type": "Person", "name": "Luigi Cardona Pérez" },
         "primaryImageOfPage": {
           "@type": "ImageObject",
           "url": "https://algolocal.mx/assets/img/clients/maja/maja-04-vuelo-1920.jpg",
           "width": 1920,
-          "height": 1080
+          "height": 1080,
+          "creator": { "@type": "Person", "name": "Luigi Cardona Pérez" }
         },
         "breadcrumb": { "@id": "https://algolocal.mx/clientes/maja/fotos#breadcrumb" }
       },
@@ -84,7 +86,7 @@
   }
   </script>
 
-  <script src="/assets/js/main.js?v=20261127o" defer></script>
+  <script src="/assets/js/main.js?v=20261127p" defer></script>
 </head>
 <body>
 
@@ -107,6 +109,12 @@
       <img class="client__logo" src="/assets/img/clients/maja/maja-logo.webp" alt="" width="1200" height="160">
     </h1>
     <p class="gallery-head__summary">22 fotos · el globo de Maja en tierra, en vuelo, de día y de noche; el stand, el equipo y el festival.</p>
+    <dl class="credits credits--inline">
+      <div class="credits__row">
+        <dt class="credits__role">Fotografía</dt>
+        <dd class="credits__names">Luigi Cardona Pérez</dd>
+      </div>
+    </dl>
   </header>
 
   <main class="gallery__photos">

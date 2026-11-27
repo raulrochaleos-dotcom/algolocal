@@ -43,3 +43,5 @@
 ## Siguiente paso sugerido
 
 Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
+
+- **Raúl:** confirmar si "Andres Alcalá Márquez" lleva acento (Andrés). En el sitio quedó escrito sin acento, tal como se envió.
