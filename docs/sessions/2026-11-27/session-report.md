@@ -11,6 +11,8 @@
 4. **SEO:** se agregaron canonical absoluto, meta robots, Open Graph completo con imagen de 1200×630, Twitter Card, JSON-LD (`Organization`, `WebSite`, `WebPage`), `robots.txt`, `sitemap.xml`, `llms.txt`, `site.webmanifest`, `404.html` e íconos.
 5. **Documentación:** se agregaron `AGENTS.md` y `CLAUDE.md` (idénticos) y la carpeta `docs/` con handoff, gotchas, sesiones, planes y referencias.
 
+6. **Plugin `claude-seo-ai`:** instalado a nivel proyecto (`.claude/settings.json`). Ver `docs/reference/tooling-claude-seo-ai.md`.
+
 ## Decisiones
 
 | Decisión | Motivo |

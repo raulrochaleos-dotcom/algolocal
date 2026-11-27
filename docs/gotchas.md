@@ -51,3 +51,10 @@
 ### 2026-11-27 · WebFetch rechaza ogp.me y llmstxt.org directo
 - **Causa:** la URL no estaba en la lista permitida de la sesión.
 - **Solución:** buscarla primero con WebSearch y luego usar el resultado.
+
+## Herramientas
+
+### 2026-11-27 · Plugin instalado en la nube no persiste
+- **Síntoma:** un plugin instalado durante una sesión en la nube no queda en la computadora de Raúl.
+- **Causa:** cada sesión corre en su propio entorno.
+- **Solución:** declararlo en `.claude/settings.json` del repo (ya hecho para `claude-seo-ai`) e instalarlo una vez localmente. Ver `docs/reference/tooling-claude-seo-ai.md`.

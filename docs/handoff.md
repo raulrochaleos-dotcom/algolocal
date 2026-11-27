@@ -28,6 +28,10 @@
 - Validar en Rich Results Test y en el depurador de Facebook una vez publicado.
 - Responsivo fino para celular (revisión visual con Raúl).
 
+## Pendiente de autorización
+
+- Agregar a `AGENTS.md`/`CLAUDE.md` la carpeta `.claude/` en la estructura y la regla "correr `/claude-seo-ai:audit` después de cada publicación". **Requiere el sí de Raúl.**
+
 ## Siguiente paso sugerido
 
 Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
