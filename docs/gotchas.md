@@ -105,3 +105,10 @@
 
 ### 2026-11-27 · Foto chica (540×360) para pantalla completa
 - **Solución:** no usarla a pantalla completa porque se ve pixeleada. Pedir la original.
+
+## Caché
+
+### 2026-11-27 · El sitio publicado se veía con CSS viejo (video chiquito, fotos en fila)
+- **Síntoma:** el documental salía en un recuadro pequeño y las fotos en columnas, con el diseño anterior.
+- **Causa:** `vercel.json` guardaba en caché todo `/assets/` durante 7 días, y el navegador siguió usando el CSS anterior.
+- **Solución:** CSS y JS con `max-age=0, must-revalidate`; solo las imágenes van con 7 días. Además, el HTML usa `?v=AAAAMMDD` en CSS y JS: **cambiar ese número cada vez que se modifiquen estilos o scripts.**

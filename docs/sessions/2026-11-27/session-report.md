@@ -19,6 +19,7 @@
 11. **Latido más lento:** el ciclo pasó de 1.2 s a 2.4 s, con 0.3 s de desfase entre puntos (`--pulse-cycle`, `--pulse-stagger`). Se detiene al terminar el ciclo en curso para no cortarse a la mitad; en total dura unos 3.5 a 4 s. No bloquea el scroll.
 12. **Documental a pantalla completa:** el documental de YouTube (`v532ZYiGLCs`) ocupa todo el ancho y alto de la pantalla, en autoplay sin sonido y en loop. El botón "Ver con sonido" lo muestra completo con controles. Va entre la ficha de Maja y los reels. Se eliminaron los estilos `client__bts-*`, que ya no se usaban.
 13. **Fotos de Maja a pantalla completa:** 5 fotos optimizadas en WebP (1280/1920/2560) más un JPG de 1920 como respaldo; pasaron de 6.8 a 24 MB por foto a entre 33 y 240 KB. Van una tras otra, a pantalla completa, después del documental (`.photo-full`). No se usó la 6.ª foto (540×360) por baja resolución.
+14. **Orden y caché:** el orden ahora es reels → documental → fotos. Se corrigió la caché de CSS/JS, que hacía ver el documental chico en el sitio publicado, y se agregó `?v=` para forzar la versión nueva.
 
 ## Decisiones
 

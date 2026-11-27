@@ -34,6 +34,10 @@
 
 - Agregar a `AGENTS.md`/`CLAUDE.md` la `assets/css/hero.css` (los puntos de la portada laten mientras carga), la carpeta `.claude/` (plugins `claude-seo-ai` y `ui-ux-pro-max`) en la estructura y la regla "correr `/claude-seo-ai:audit` después de cada publicación". **Requiere el sí de Raúl.**
 
+## Regla nueva
+
+- Al cambiar CSS o JS, actualizar `?v=` en `index.html` y `404.html` (ver gotchas → Caché). Propuesta para agregarlo a AGENTS.md: requiere autorización.
+
 ## Siguiente paso sugerido
 
 Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
