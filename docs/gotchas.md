@@ -75,3 +75,9 @@
 
 ### 2026-11-27 · `.vercelignore` no debe excluir `scripts/`
 - **Causa:** el `buildCommand` de Vercel corre `scripts/check-deploy-safety.sh`; si se excluye, el build falla.
+
+## Loader
+
+### 2026-11-27 · Un loader nunca debe depender solo de JS
+- **Riesgo:** si `main.js` falla, la pantalla blanca se queda para siempre.
+- **Solución:** respaldo con animación CSS que lo oculta a los 3 s (`--loader-fallback`). El bloqueo de scroll solo aplica con la clase `.js`.

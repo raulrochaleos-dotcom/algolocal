@@ -10,7 +10,44 @@
   // main.js se carga con defer, antes de pintar el contenido de abajo.
   document.documentElement.classList.add("js");
 
+  var LOADER_MIN_MS = 600;   // evita parpadeo si todo carga al instante
+  var LOADER_MAX_MS = 2500;  // nunca dura más que esto
+
   var INSTAGRAM_EMBED_SRC = "https://www.instagram.com/embed.js";
+
+  /**
+   * Loader: espera a que la página y las fuentes carguen, con un mínimo para
+   * que no parpadee y un máximo para que nunca haga esperar de más.
+   */
+  function initLoader() {
+    var loader = document.getElementById("loader");
+    if (!loader) return;
+
+    var root = document.documentElement;
+    var start = Date.now();
+    var closed = false;
+    root.classList.add("is-loading");
+
+    function close() {
+      if (closed) return;
+      closed = true;
+      var wait = Math.max(0, LOADER_MIN_MS - (Date.now() - start));
+      setTimeout(function () {
+        loader.classList.add("is-done");
+        loader.setAttribute("aria-hidden", "true");
+        root.classList.remove("is-loading");
+      }, wait);
+    }
+
+    var pageLoaded = new Promise(function (resolve) {
+      if (document.readyState === "complete") resolve();
+      else window.addEventListener("load", resolve, { once: true });
+    });
+    var fontsLoaded = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+
+    Promise.all([pageLoaded, fontsLoaded]).then(close, close);
+    setTimeout(close, LOADER_MAX_MS);
+  }
 
   /**
    * Carga el script oficial de Instagram solo cuando los reels están por
@@ -86,6 +123,8 @@
     var el = document.querySelector("[data-year]");
     if (el) el.textContent = String(new Date().getFullYear());
   }
+
+  initLoader();
 
   document.addEventListener("DOMContentLoaded", function () {
     revealOnScroll();

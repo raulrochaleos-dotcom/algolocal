@@ -45,6 +45,10 @@
   --dur-reveal: 400ms;
   --reveal-shift: 12px;
 
+  /* Loader: respaldo solo-CSS por si el JS falla (el JS lo cierra antes, máx. 2.5 s) */
+  --loader-fallback: 3s;
+  --loader-fade: 400ms;
+
   /* Área táctil mínima en web (WCAG 2.2 Target Size: 24 px) */
   --target-min: 24px;
 }

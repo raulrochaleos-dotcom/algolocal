@@ -14,6 +14,7 @@
 6. **Plugin `claude-seo-ai`:** instalado a nivel proyecto (`.claude/settings.json`). Ver `docs/reference/tooling-claude-seo-ai.md`.
 7. **Plugin `ui-ux-pro-max`:** se instaló a nivel proyecto y se hizo una pasada de UX: hover de 200 ms, aparición sutil al hacer scroll, áreas táctiles, espacio reservado para los reels y pruebas en 4 anchos. Ver `docs/reference/ui-ux-review.md`.
 8. **Vercel, SSR y Edge:** se agregaron `vercel.json` (preset Other, sin instalación), `.vercelignore`, `scripts/check-deploy-safety.sh` y la skill de proyecto `vercel-static-safe`. El sitio no tiene SSR ni funciones. Ver `docs/reference/vercel-ssr-edge.md`.
+9. **Loader:** la portada de los 4 puntos ahora es un loader (`assets/css/loader.css` + `initLoader()` en `main.js`). Dura como mínimo 0.6 s y como máximo 2.5 s; espera a `load` y a las fuentes. Al cerrar, ALGOLOCAL ocupa la primera pantalla.
 
 ## Decisiones
 
