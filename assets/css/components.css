@@ -242,6 +242,7 @@
 
 .photo-cover__img {
   object-fit: cover;
+  object-position: center 50%; /* retrato vertical: la cara queda centrada al recortar */
   transition: transform 800ms var(--ease-out);
 }
 
@@ -331,6 +332,11 @@
     height: 100vh;
     height: 100svh;
   }
+}
+
+/* Foto vertical a pantalla completa: recorte centrado en la cara */
+.photo-full--top .photo-full__img {
+  object-position: center 50%;
 }
 
 /* --- Foto firmada con el logo de ALGOLOCAL (esquina inferior izquierda) --- */
