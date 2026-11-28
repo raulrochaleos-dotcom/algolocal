@@ -270,8 +270,35 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  /* Computadora: la foto flota y el texto sigue la silueta (shape-outside
+     con el PNG sin fondo), corrida un poco a la derecha */
   .about {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 64px;
+    display: flow-root;
+    padding-left: var(--about-shift);
+  }
+
+  /* La que flota es la imagen misma: así el contorno (shape-outside) toma
+     el tamaño de la foto en pantalla y no el del archivo */
+  .about__photo,
+  .about__photo picture {
+    display: contents;
+  }
+
+  .about__photo img {
+    float: left;
+    width: var(--about-photo-w);
+    shape-outside: url("/assets/img/team/raul-rocha-leos-sin-fondo-900.png");
+    shape-image-threshold: 0.4;
+    shape-margin: var(--about-shape-gap);
+  }
+
+  .about__text {
+    padding-top: var(--about-text-top);
+    padding-right: var(--about-text-right);
+  }
+
+  /* Sin ancho máximo: el ancho lo marca la silueta (y padding-right) */
+  .about__text .about__bio {
+    max-width: none;
   }
 }

@@ -197,3 +197,7 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Higgsfield:** las versiones con bigote y sonrisa (Seedream 5.5 y Nano Banana Pro) no se pueden descargar desde el entorno porque el proxy bloquea los dominios de Higgsfield. Si Raúl elige una, la tiene que mandar.
     - Versión de assets: `?v=20261128k`.
 75. **Ajustes en /nosotros.** La descripción baja a 14 px y va en negro. Solo el nombre y el cargo quedan en azul. La franja azul queda pegada justo al final de la foto. Versión de assets: `?v=20261128l`.
+76. **/nosotros: el texto sigue la silueta de Raúl.** En computadora la foto va corrida 10vw a la derecha y el texto rodea el contorno con `shape-outside` sobre el PNG sin fondo (`shape-margin: 28px`).
+    - **Detalle técnico:** la imagen tiene que ser la que flota (`figure` y `picture` con `display: contents`). Si flota el `figure`, Chrome no aplica el contorno y el texto queda en línea recta.
+    - **Celular:** sin cambio, el texto va arriba y la foto abajo.
+    - Versión de assets: `?v=20261128n`.

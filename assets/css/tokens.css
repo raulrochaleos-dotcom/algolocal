@@ -35,7 +35,12 @@
   --font-display-case: "Bebas Neue", "Poppins", sans-serif; /* titulares de caso, inspirados en el deck */
   --fs-menu: clamp(44px, 8vw, 112px);       /* palabras del menú a pantalla completa */
   --menu-dur: 0.35s;
-  --band-h: 24px;                           /* franja azul divisoria */                         /* aparición del menú */
+  --band-h: 24px;
+  --about-shift: 10vw;      /* foto de Raúl corrida a la derecha */
+  --about-photo-w: 440px;
+  --about-shape-gap: 28px;  /* aire entre la silueta y el texto */
+  --about-text-top: 120px;  /* el texto empieza a la altura de la cara */
+  --about-text-right: 30vw; /* el texto no se estira hasta la orilla derecha */                           /* franja azul divisoria */                         /* aparición del menú */
   --fs-giant: 14.6vw;                        /* "DOCUMENTAL" de borde a borde */
   --fs-views: 32px;   /* reproducciones de los reels: deben destacar */
 

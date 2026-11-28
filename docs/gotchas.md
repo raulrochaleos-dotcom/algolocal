@@ -186,3 +186,7 @@
 ### 2026-11-27 · Reemplazar una imagen con el mismo nombre no se ve en el sitio
 - **Causa:** las imágenes se guardan en caché 7 días (`vercel.json`).
 - **Regla:** al cambiar una foto, guardarla con un nombre nuevo y actualizar el HTML.
+
+### 2026-11-27 · shape-outside no hacía nada (texto en línea recta)
+- **Causa:** el elemento que flotaba era el `<figure>` que contiene al `<picture>`, y Chrome terminaba usando el rectángulo.
+- **Solución:** hacer flotar la `<img>` misma (`figure` y `picture` con `display: contents`) y poner ahí `shape-outside: url(PNG con transparencia)`.
