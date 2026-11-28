@@ -579,14 +579,18 @@
   }
 
   /* Andrés: su foto queda en el centro exacto de la página */
+  /* Andrés y su texto se centran juntos, como bloque (igual que Raúl):
+     columna de texto de ≈400 px + su foto, con el mismo margen a cada lado */
   .about--andres {
-    padding-right: calc(50% - var(--about-photo-w) * 0.44); /* 0.44: compensa el margen transparente de la izquierda */
+    --andres-text-w: 400px;
+    padding-left: max(var(--gutter), calc((100% - var(--andres-text-w) - var(--about-photo-w)) / 2));
+    padding-right: max(var(--gutter), calc((100% - var(--andres-text-w) - var(--about-photo-w)) / 2));
   }
 
   /* El texto se recarga a la derecha: cada renglón termina pegado al
      contorno de Andrés (espejo de Raúl, cuyo texto arranca en su curva) */
   .about--andres .about__text {
-    padding-left: 6vw;
+    padding-left: 0;
     text-align: right;
   }
 
