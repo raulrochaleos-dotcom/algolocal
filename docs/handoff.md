@@ -12,7 +12,7 @@
 
 ## Contenido faltante
 
-- **Reels de Maja:** muestran reproducciones (ojo) y likes (corazón), puestos a mano. Al 28/11/2026: el del globo `Df2rn4Xk076` (en la app se ve el fuego del globo) tiene 3.1M y 2,003 likes; el del stand `DftXtqaxIZs` (sale Jorge) tiene 1.6M y 1,591 likes. El embed de Instagram muestra otras cifras (875 y 983), quizá desactualizadas; valen las de la app. Hay que actualizarlos a mano en `index.html` (`.reel__views`).
+- **Reels de Maja:** solo muestran reproducciones, puestas a mano: 3.1M en el del globo (`Df2rn4Xk076`) y 1.6M en el del stand (`DftXtqaxIZs`). Raúl pidió quitar los likes. Hay que actualizarlas a mano en `index.html` (`.reel__views`).
 
 | # | Pendiente | Quién | Dónde va |
 |---|-----------|-------|----------|

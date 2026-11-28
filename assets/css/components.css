@@ -106,12 +106,6 @@
   color: var(--brand-blue);
 }
 
-/* Likes: debajo de las reproducciones, más chicos */
-.reel__views.reel__views--likes {
-  --fs-views: 18px;
-  margin-top: 10px;
-}
-
 .reel__icon {
   flex: none;
   width: var(--fs-views);
