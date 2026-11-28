@@ -253,3 +253,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Se pueden agarrar y aventar con el mouse o el dedo; luego frenan suave a su velocidad de crucero. Un toque sin arrastrar abre el servicio.
     - El nombre del servicio va dentro del círculo, en blanco. Flotando ya no cambian de figura.
     - Versión de assets: `?v=20261129j`.
+103. **/servicios: arreglo para el navegador de Instagram.** Se agregó el respaldo `vh` para `svh`, la medición robusta con ResizeObserver y el ocultar los círculos hasta `.is-ready` (ver gotchas). También se quitaron los números de los círculos: solo dicen el nombre del servicio. Versión de assets: `?v=20261129k`.

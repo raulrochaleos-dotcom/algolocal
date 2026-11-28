@@ -419,7 +419,11 @@
   position: relative;
   display: block;
   width: 100%;
-  /* Que los cuatro quepan en la primera pantalla */
+  /* Que los cuatro quepan en la primera pantalla.
+     Primero con vh: navegadores dentro de apps (Instagram) no conocen svh
+     y sin esta línea el espacio quedaba en 0 px */
+  min-height: 400px;
+  height: clamp(400px, calc(100vh - 330px), 640px);
   height: clamp(400px, calc(100svh - 330px), 640px);
   margin-top: 24px;
   touch-action: pan-y;
@@ -443,6 +447,9 @@
 }
 
 .js .svc-map[data-svc-float] .svc-map__item.is-grabbed { cursor: grabbing; }
+
+/* No se muestran hasta que la física los acomoda */
+.js .svc-map[data-svc-float]:not(.is-ready) .svc-map__item { visibility: hidden; }
 
 .js .svc-map[data-svc-float] .svc-map__dot {
   position: absolute;

@@ -372,19 +372,26 @@
         grab: null, start: starts[i % starts.length] };
     });
 
-    function measure(first) {
+    var placed = false;
+    function measure() {
       W = box.clientWidth;
       H = box.clientHeight;
+      var r = (items[0] && items[0].offsetWidth / 2) || 0;
+      // Si el espacio todavía no tiene tamaño (CSS sin cargar), esperar
+      if (!r || W < 2 * r || H < 2 * r) return false;
       bodies.forEach(function (b) {
         b.r = b.el.offsetWidth / 2;
         b.m = b.r * b.r;
-        if (first) {
-          b.x = b.r + b.start[0] * Math.max(0, W - 2 * b.r);
-          b.y = b.r + b.start[1] * Math.max(0, H - 2 * b.r);
+        if (!placed) {
+          b.x = b.r + b.start[0] * (W - 2 * b.r);
+          b.y = b.r + b.start[1] * (H - 2 * b.r);
         }
         b.x = Math.min(Math.max(b.r, b.x), W - b.r);
         b.y = Math.min(Math.max(b.r, b.y), H - b.r);
       });
+      placed = true;
+      box.classList.add("is-ready");
+      return true;
     }
 
     function paint() {
@@ -447,9 +454,12 @@
       bodies.forEach(function (b) { if (!b.grab) settle(b, dt); });
     }
 
-    measure(true);
-    paint();
-    window.addEventListener("resize", function () { measure(false); paint(); });
+    var ready = measure();
+    if (ready) paint();
+    function remeasure() { ready = measure() || ready; if (ready) paint(); }
+    window.addEventListener("resize", remeasure);
+    window.addEventListener("load", remeasure);
+    if ("ResizeObserver" in window) new ResizeObserver(remeasure).observe(box);
     if (reduce) return;
 
     // Agarrar y aventar
@@ -504,7 +514,7 @@
     function loop(t) {
       var dt = last ? Math.min((t - last) / 1000, 1 / 30) : 0;
       last = t;
-      if (visible && !document.hidden) {
+      if (ready && visible && !document.hidden) {
         // Sub-pasos: a alta velocidad no se atraviesan
         var sub = 4;
         for (var i = 0; i < sub; i++) step(dt / sub);

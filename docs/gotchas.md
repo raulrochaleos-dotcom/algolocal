@@ -199,3 +199,8 @@
 ## Colorear una foto sin cambiar el rostro
 - **Síntoma:** la colorización con IA (Nano Banana) retoca rasgos y expresión.
 - **Solución:** colorear en LAB conservando la L original y pintando a/b con máscaras suaves por zona (piel, cabello, labios). Así la cara queda idéntica.
+
+## `svh` no existe en el navegador de Instagram
+- **Síntoma:** en /servicios, abierto desde Instagram, los círculos salían amontonados arriba, encima del título y del menú.
+- **Causa:** el navegador interno de Instagram no entiende `100svh`. Toda la declaración `height` se descartaba y el espacio medía 0 px, así que la física acomodaba los círculos fuera de su espacio.
+- **Solución:** poner antes una línea con `vh` como respaldo y un `min-height`. Además, el JS no arranca hasta que el espacio tenga tamaño (`measure()` regresa false) y vuelve a medir con ResizeObserver y en `load`. Los círculos están ocultos hasta `.is-ready`.
