@@ -184,3 +184,8 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 69. **Corrección:** Raúl se refería al botón, no al menú abierto. El menú abierto regresa a blanco con letras negras alineadas a la izquierda. El botón "Menú" / "Cerrar" va arriba al centro, azul ALGOLOCAL con letras blancas. Versión de assets: `?v=20261128g`.
 70. **En el inicio, el botón "Menú" aparece con el mismo difuminado que ALGOLOCAL:** empieza a los 1.2 s y dura 3 s. Va en hero.css, que solo carga el inicio. En las demás páginas el botón aparece normal. Versión de assets: `?v=20261128h`.
 71. **El botón "Menú" se va al bajar la página y regresa al subir.** Clase `.is-away` desde `initMenu()`: se desliza hacia arriba y se desvanece. Versión de assets: `?v=20261128i`.
+72. **/nosotros con la foto y la presentación de Raúl.**
+    - **Foto:** fondo blanco, en `assets/img/team/` en 600, 900 y 1200 px.
+    - **Texto:** en su voz, tomado de sus historias de Instagram ("me dedico a conectar", ver, escuchar y contar historias, "personas que luchan por sus sueños") y del tono de la marca (directo y cálido). No se incluyó la mención a Dios.
+    - **Opciones:** se le dieron 3 opciones de tono para elegir.
+    - Versión de assets: `?v=20261128j`.

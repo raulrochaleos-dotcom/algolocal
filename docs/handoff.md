@@ -64,7 +64,7 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Agente:** responsivo de los 3 reels en celular (quedó pendiente por instrucción).
 
 ## Subpáginas y menú
-- **Raúl:** mandar para `/nosotros` una foto tuya (vertical) y 2 o 3 líneas de presentación. Hoy dice PENDIENTE.
+- **Raúl:** elegir el texto final de `/nosotros` (hoy está la opción A).
 - **Raúl (decidir):** ¿pasamos `/clientes/…` a `/proyectos/…`? Las direcciones viejas se redirigen solas.
 - **Raúl (revisar):** los textos de `/servicios`. Se escribieron solo con lo que ya está en los casos; ajústalos a tu gusto.
 - **Agente:** al crear una página nueva, usar `scripts/new-page.py`, correr `scripts/sync-partials.py` y sumarla a `sitemap.xml` y `llms.txt`.

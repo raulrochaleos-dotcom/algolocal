@@ -154,12 +154,21 @@
 }
 
 .about__photo {
-  display: flex;
-  align-items: flex-end;
-  aspect-ratio: 4 / 5;
+  margin: 0;
   max-width: 480px;
-  padding: 20px;
-  background: var(--color-placeholder);
+}
+
+.about__photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.about__bio {
+  margin: 0 0 14px;
+  max-width: 46ch;
+  font-size: var(--fs-lead);
+  line-height: 1.6;
 }
 
 .about__name {

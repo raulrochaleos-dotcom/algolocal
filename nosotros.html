@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261128i">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261128i">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261128i">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261128i">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261128i">
-  <link rel="stylesheet" href="/assets/css/pages.css?v=20261128i">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261128j">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261128j">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261128j">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261128j">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261128j">
+  <link rel="stylesheet" href="/assets/css/pages.css?v=20261128j">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -94,7 +94,7 @@
 }
   </script>
 
-  <script src="/assets/js/main.js?v=20261128i" defer></script>
+  <script src="/assets/js/main.js?v=20261128j" defer></script>
 </head>
 <body>
 
@@ -137,14 +137,19 @@
     </header>
 
     <section class="about" aria-labelledby="direccion-title">
-      <!-- PENDIENTE: foto de Raúl -->
-      <div class="about__photo"><p class="page-pending">PENDIENTE · foto de Raúl</p></div>
+      <figure class="about__photo">
+        <picture>
+          <source type="image/webp" srcset="/assets/img/team/raul-rocha-leos-600.webp 600w, /assets/img/team/raul-rocha-leos-900.webp 900w, /assets/img/team/raul-rocha-leos-1200.webp 1200w" sizes="(min-width: 900px) 480px, 100vw">
+          <img src="/assets/img/team/raul-rocha-leos-900.jpg" alt="Raúl Rocha Leos, con lentes y abrigo negro, sobre fondo blanco." width="900" height="1117" decoding="async">
+        </picture>
+      </figure>
       <div class="about__text">
         <p class="label">Dirección</p>
         <h2 class="about__name" id="direccion-title">Raúl Rocha Leos</h2>
         <p class="about__role">Director creativo y productor ejecutivo</p>
-        <!-- PENDIENTE: presentación de Raúl (2–3 líneas) -->
-        <p class="page-pending">PENDIENTE · presentación</p>
+        <p class="about__bio">Muchas veces, cuando me preguntan a qué me dedico, me congelo. La respuesta corta: me dedico a conectar.</p>
+        <p class="about__bio">Veo a las personas, las escucho y cuento sus historias. Con cámara, con estrategia y con el equipo que haga falta, para que lleguen a donde tienen que llegar.</p>
+        <p class="about__bio">Y no puedo estar más feliz de compartir estos momentos con personas que luchan por sus sueños.</p>
       </div>
     </section>
 
