@@ -278,3 +278,7 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - La descripción queda como PENDIENTE.
     - Se corrigió el ancho de Andrés en celular (factor 0.757) para que los tres midan lo mismo de alto.
     - Versión de assets: `?v=20261129s`.
+110. **Luigi más chico y centrado.** Mide ≈85 % del alto de Raúl: 521 px en computadora y 348 px en celular. Queda en el centro exacto de la página en todos los tamaños.
+    - Computadora: `padding-left: calc(50% - w * 0.44)`.
+    - Celular: `translateX(6%)` más `margin-inline: auto`.
+    - Versión de assets: `?v=20261129t`.

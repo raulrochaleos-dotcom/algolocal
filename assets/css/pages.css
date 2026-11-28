@@ -129,6 +129,14 @@
     padding-left: 6%;
   }
 
+  .about--luigi .about__photo {
+    padding-left: 0;
+  }
+
+  .about--luigi .about__photo img {
+    transform: translateX(6%);
+  }
+
   /* El margen transparente está a la izquierda: se recorre 6 % de su
      ancho a la izquierda para que la persona quede centrada */
   .about--right .about__photo {
@@ -220,13 +228,15 @@
 }
 
 /* Luigi: su foto es más alta que la de Raúl; con este ancho miden lo mismo (≈612 px) */
+/* Luigi: un poco más chico que Raúl (≈85 % de alto) y centrado en la página */
 .about--luigi {
   --about-shape: url("/assets/img/team/luigi-cardona-perez-silueta-900.png");
-  --about-photo-w: 461px;
+  --about-photo-w: 392px;
 }
 
 .about--luigi .about__photo {
-  max-width: calc(min(480px, 100%) * 0.936);
+  max-width: calc(min(480px, 100%) * 0.748);
+  margin-inline: auto;
 }
 
 /* Contorno de cada silueta para que el texto la rodee (computadora) */
@@ -575,6 +585,16 @@
   .about--right .about__text {
     padding-right: 0;
     padding-left: var(--about-text-right);
+  }
+
+  /* Luigi: su foto queda en el centro exacto de la página (el margen
+     transparente está a la derecha: la persona ocupa el 88 % izquierdo) */
+  .about--luigi {
+    padding-left: calc(50% - var(--about-photo-w) * 0.44);
+  }
+
+  .about--luigi .about__text {
+    padding-right: 6vw;
   }
 
   /* Andrés: su foto queda en el centro exacto de la página */
