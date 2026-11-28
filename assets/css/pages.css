@@ -157,10 +157,20 @@
   align-self: end;
 }
 
-/* Celular: texto arriba y foto abajo, para que la foto toque la franja */
+/* Celular: primero la foto (centrada) y después el texto */
 @media (max-width: 899px) {
+  .about {
+    overflow-x: clip;
+  }
+
   .about__photo {
-    order: 2;
+    margin: 0 auto;
+    /* compensa el margen transparente de la derecha para que se vea centrada */
+    translate: 6% 0;
+  }
+
+  .page-band {
+    margin-top: var(--section-y);
   }
 }
 
