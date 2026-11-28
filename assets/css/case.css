@@ -127,6 +127,39 @@
   margin-top: 16px;
 }
 
+/* --- 2. Historia: texto + retrato --- */
+.case-story {
+  display: grid;
+  gap: 48px;
+  align-items: center;
+}
+
+.case-story__media,
+.case-strip__item {
+  margin: 0;
+  overflow: hidden;
+  background: var(--color-placeholder);
+}
+
+.case-story__media img,
+.case-strip__item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* --- Tira de fotos (fotografía previa al mundial) --- */
+.case-strip {
+  display: grid;
+  gap: 4px;
+  margin-top: 64px;
+}
+
+.case-strip__item {
+  aspect-ratio: 3 / 2;
+}
+
 /* --- 3. Documental (bloque principal) --- */
 .case-doc {
   color: var(--color-bg);
@@ -337,6 +370,15 @@
   .case-work {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 40px;
+  }
+
+  .case-story {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 64px;
+  }
+
+  .case-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

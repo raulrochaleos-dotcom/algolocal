@@ -51,3 +51,4 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Opcional (Raúl):** subir el tráiler a YouTube. Hoy va como MP4 de 720p y 13 MB dentro del sitio; con YouTube se vería en mejor calidad y el repo quedaría más ligero.
 - **Raúl:** mandar los logos de Mega Rey, WAYFAR, Suelas Aplasa, PL Grupo Comercial y Proclip, de preferencia en SVG o PNG con fondo transparente. El agente los pasa a una sola tinta (negro).
 - **Agente:** cuando lleguen los logos, cambiar los nombres de texto por las imágenes en una sola tinta.
+- **Raúl:** confirmar el título de Diego. El deck de patrocinio dice "Tricampeón nacional (Duplas Pro y Solos Pro)" y el brief del caso dice "bicampeón nacional en duplas". En la página quedó lo del brief.

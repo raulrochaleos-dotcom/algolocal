@@ -65,6 +65,11 @@
     - **Publicación:** la página pasa a `index, follow` y se agregó a `sitemap.xml` y `llms.txt`, con `VideoObject` como tráiler en el JSON-LD.
     - **Pendiente:** solo faltan los logos de los patrocinadores.
     - Versión de assets: `?v=20261127zd`.
+45. **Fotos del deck de patrocinio en el caso.** Del PDF "DIEGO ROCAS ANTILLÓN" (Canva, mayo 2026) se tomaron:
+    - El retrato en el gimnasio, en "La historia", con un layout de texto e imagen.
+    - Tres fotos de entrenamiento como tira bajo "Contenido previo al mundial".
+    - El dato "Strawberry Arena" en el bloque de Estocolmo.
+    No se usaron las tarifas, el dato de espectadores, los mockups de uniforme (traen marcas que no son patrocinadores confirmados) ni el teléfono. El PDF dice "Tricampeón nacional" y el brief dice "bicampeón nacional en duplas": se dejó lo del brief y se le preguntó a Raúl. El PDF no trae logos de los patrocinadores. Versión de assets: `?v=20261127ze`.
 
 ## Decisiones
 
