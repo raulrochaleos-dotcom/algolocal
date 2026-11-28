@@ -414,6 +414,15 @@
   font-size: var(--fs-body);
 }
 
+/* Varias personas en un mismo crédito: una por línea */
+.credits__person {
+  display: block;
+}
+
+.credits__person + .credits__person {
+  margin-top: 4px;
+}
+
 .credits__link {
   color: var(--color-muted);
   text-decoration: underline;

@@ -44,5 +44,5 @@
 
 Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 
-- **Raúl:** confirmar si "Andres Alcalá Márquez" lleva acento (Andrés). En el sitio quedó escrito sin acento, tal como se envió.
 - **Raúl (autorizar):** AGENTS.md y CLAUDE.md dicen que el isotipo de la portada mide 14 px. Ahora mide 20 px y el logotipo vive en la portada. Hay que actualizarlos.
+
