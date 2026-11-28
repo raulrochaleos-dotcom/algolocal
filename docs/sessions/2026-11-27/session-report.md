@@ -203,3 +203,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Versión de assets: `?v=20261128n`.
 77. **/nosotros: foto más al centro y texto sin encimarse en el brazo.** El PNG nuevo (`raul-rocha-leos-silueta-*`) lleva un 12 % de margen transparente a la derecha. Así el `shape-margin` (40 px) tiene espacio dentro de la caja de la imagen y el texto se separa del brazo; antes el contorno se cortaba en la orilla de la foto y el texto tocaba el brazo. La foto se corre `--about-shift: 20vw`. Versión de assets: `?v=20261128o`.
 78. **/nosotros en celular: primero la foto (centrada) y después el texto.** La franja queda debajo del texto, con aire. Versión de assets: `?v=20261128p`.
+79. **/nosotros en celular: la franja azul va justo debajo de la foto y después el texto** (`.page-band--mobile` dentro de `.about`). En computadora sigue `.page-band--desktop`, pegada al final de la foto. Versión de assets: `?v=20261128q`.

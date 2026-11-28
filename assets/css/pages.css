@@ -157,20 +157,30 @@
   align-self: end;
 }
 
-/* Celular: primero la foto (centrada) y después el texto */
+/* Celular: foto (centrada), franja azul pegada abajo de la foto y luego el texto */
 @media (max-width: 899px) {
   .about {
-    overflow-x: clip;
+    gap: 0;
   }
 
   .about__photo {
     margin: 0 auto;
     /* compensa el margen transparente de la derecha para que se vea centrada */
-    translate: 6% 0;
+    padding-left: 6%;
   }
 
-  .page-band {
-    margin-top: var(--section-y);
+  .about__text {
+    padding-top: 40px;
+  }
+
+  .page-band--desktop {
+    display: none;
+  }
+}
+
+@media (min-width: 900px) {
+  .page-band--mobile {
+    display: none;
   }
 }
 
