@@ -356,3 +356,7 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Está en la portada del caso, en la tarjeta del inicio, en /proyectos (`tarjeta-1600`) y en la imagen OG (`og-regalando-sonrisas.jpg`).
     - Se intentó redibujarlo con colores planos, pero se descartó porque deformaba el logo.
     - Versión de assets: `?v=20261130n`.
+136. **Inicio: Toño y Regalando Sonrisas muestran su contenido, no solo el logo** (`.client-feature`). Arriba va una línea con el logo chico y "Ver el caso"; debajo, el video.
+    - Toño: clip de 12 s en loop, sin sonido y en autoplay (`inicio-loop.mp4`, 1.3 MB, sin subtítulos).
+    - Regalando Sonrisas: el video de YouTube embebido con autoplay, sin sonido y en loop.
+    - Versión de assets: `?v=20261130o`.
