@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261129r">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261129r">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261129r">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261129r">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261129r">
-  <link rel="stylesheet" href="/assets/css/pages.css?v=20261129r">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261129s">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261129s">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261129s">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261129s">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261129s">
+  <link rel="stylesheet" href="/assets/css/pages.css?v=20261129s">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -94,7 +94,7 @@
 }
   </script>
 
-  <script src="/assets/js/main.js?v=20261129r" defer></script>
+  <script src="/assets/js/main.js?v=20261129s" defer></script>
 </head>
 <body>
 
@@ -179,6 +179,26 @@
 
     <!-- Franja amarilla: cierra a Andrés -->
     <div class="page-band page-band--desktop page-band--yellow" aria-hidden="true"></div>
+
+    <!-- Luigi Cardona Pérez (rojo): como Raúl, foto a la izquierda -->
+    <section class="about about--red about--luigi" aria-labelledby="luigi-title">
+      <figure class="about__photo">
+        <picture>
+          <source type="image/webp" srcset="/assets/img/team/luigi-cardona-perez-silueta-600.webp 600w, /assets/img/team/luigi-cardona-perez-silueta-900.webp 900w, /assets/img/team/luigi-cardona-perez-silueta-1200.webp 1200w" sizes="(min-width: 900px) 480px, 100vw">
+          <img src="/assets/img/team/luigi-cardona-perez-silueta-900.png" alt="Luigi Cardona Pérez, con chamarra de piel café, mirando hacia un lado." width="900" height="1195" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <div class="page-band page-band--mobile" aria-hidden="true"></div>
+      <div class="about__text">
+        <p class="label">Fotografía</p>
+        <h2 class="about__name" id="luigi-title">Luigi Cardona Pérez</h2>
+        <p class="about__role">Fotógrafo</p>
+        <p class="about__bio about__bio--pending">PENDIENTE: descripción de Luigi.</p>
+      </div>
+    </section>
+
+    <!-- Franja roja: cierra a Luigi -->
+    <div class="page-band page-band--desktop page-band--red" aria-hidden="true"></div>
 
     <section class="about-team" aria-labelledby="equipo-title">
       <p class="label">Equipo</p>

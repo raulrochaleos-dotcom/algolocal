@@ -203,6 +203,32 @@
   background: var(--brand-yellow);
 }
 
+/* Luigi: nombre y cargo en rojo, su franja también */
+.about--red .about__name,
+.about--red .about__role {
+  color: var(--brand-red);
+}
+
+.about--red .page-band.page-band--mobile,
+.page-band.page-band--red {
+  background: var(--brand-red);
+}
+
+.about__bio--pending {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+/* Luigi: su foto es más alta que la de Raúl; con este ancho miden lo mismo (≈612 px) */
+.about--luigi {
+  --about-shape: url("/assets/img/team/luigi-cardona-perez-silueta-900.png");
+  --about-photo-w: 461px;
+}
+
+.about--luigi .about__photo {
+  max-width: calc(min(480px, 100%) * 0.936);
+}
+
 /* Contorno de cada silueta para que el texto la rodee (computadora) */
 .about--raul { --about-shape: url("/assets/img/team/raul-rocha-leos-silueta-900.png"); }
 .about--andres {
@@ -213,7 +239,7 @@
 
 /* Celular: mismo alto que la de Raúl */
 .about--andres .about__photo {
-  max-width: calc(min(480px, 100%) * 0.805);
+  max-width: calc(min(480px, 100%) * 0.757);
   margin-inline: auto;
 }
 

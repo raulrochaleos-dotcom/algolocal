@@ -271,3 +271,10 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - La portada cabe completa en la primera pantalla: mide `100svh - 80px`, el alto de la barra superior.
     - La foto arranca al 32 % y se funde con el negro.
     - Versión de assets: `?v=20261129r`.
+109. **/nosotros: Luigi Cardona Pérez, con el rojo.**
+    - Se le quitó el fondo con rembg isnet, se recortó la franja de Instagram de abajo y se limpió el halo azul del cabello.
+    - Su bloque va como el de Raúl: foto a la izquierda y el texto rodea la silueta. Nombre, cargo ("Fotógrafo") y franja en rojo.
+    - Mide 612 px de alto, igual que Raúl (`--about-photo-w: 461px`).
+    - La descripción queda como PENDIENTE.
+    - Se corrigió el ancho de Andrés en celular (factor 0.757) para que los tres midan lo mismo de alto.
+    - Versión de assets: `?v=20261129s`.
