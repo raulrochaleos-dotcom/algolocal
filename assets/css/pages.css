@@ -154,21 +154,34 @@
 }
 
 .about__photo {
+  align-self: end;
+}
+
+/* Celular: texto arriba y foto abajo, para que la foto toque la franja */
+@media (max-width: 899px) {
+  .about__photo {
+    order: 2;
+  }
+}
+
+.about__photo {
   margin: 0;
   max-width: 480px;
 }
 
 .about__photo img {
   display: block;
+  vertical-align: bottom;
   width: 100%;
   height: auto;
 }
 
 .about__bio {
-  margin: 0 0 14px;
+  margin: 0 0 12px;
   max-width: 46ch;
-  font-size: var(--fs-lead);
-  line-height: 1.6;
+  font-size: var(--fs-body);
+  line-height: 1.7;
+  color: var(--color-text);
 }
 
 .about__name {
@@ -183,17 +196,17 @@
   color: var(--color-muted);
 }
 
-/* Texto de la persona en azul ALGOLOCAL */
-.about--blue .about__text,
-.about--blue .about__role,
-.about--blue .label {
+/* Solo el nombre y el cargo en azul ALGOLOCAL; la descripción en negro */
+.about--blue .about__name,
+.about--blue .about__role {
   color: var(--brand-blue);
 }
 
-/* Franja azul de borde a borde para dividir secciones */
+/* Franja azul de borde a borde para dividir secciones.
+   En /nosotros va pegada al final de la foto (sin espacio arriba). */
 .page-band {
   height: var(--band-h);
-  margin: var(--section-y) calc(var(--gutter) * -1) 0;
+  margin: 0 calc(var(--gutter) * -1);
   background: var(--brand-blue);
 }
 

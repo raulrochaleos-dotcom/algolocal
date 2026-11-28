@@ -196,3 +196,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Franja:** `.page-band` es una franja azul de borde a borde (`--band-h: 24px`) antes del equipo, que después se llenará con Luigi, Andrés y Mayo.
     - **Higgsfield:** las versiones con bigote y sonrisa (Seedream 5.5 y Nano Banana Pro) no se pueden descargar desde el entorno porque el proxy bloquea los dominios de Higgsfield. Si Raúl elige una, la tiene que mandar.
     - Versión de assets: `?v=20261128k`.
+75. **Ajustes en /nosotros.** La descripción baja a 14 px y va en negro. Solo el nombre y el cargo quedan en azul. La franja azul queda pegada justo al final de la foto. Versión de assets: `?v=20261128l`.
