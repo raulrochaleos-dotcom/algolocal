@@ -115,3 +115,7 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Tiempos:** `--paint-*` en tokens.css y `SHAPES_START_MS` en main.js.
     - Versión de assets: `?v=20261127zn`.
 51. **Se descarta el efecto de pintura** (no le gustó a Raúl). Se vuelve al difuminado simple: ALGOLOCAL pasa de opacidad 0 a 1 en 3 s, `ease-in-out`, en negro, desde 1.2 s. La descripción hace lo mismo desde 2.2 s. "Desliza" y las figuras empiezan a los 5 s. Versión de assets: `?v=20261127zo`.
+52. **Figuras por rondas y el evento bajo "DOCUMENTAL".**
+    - **Figuras:** `heroShapes()` ahora cambia los 4 puntos por rondas. En cada ronda cada punto cambia una vez, en un orden al azar (Fisher–Yates), y la ronda nueva no empieza con el último punto de la anterior. Así ningún punto repite hasta que cambiaron todos.
+    - **Portada del caso en el inicio:** debajo de "DOCUMENTAL" se agregó "Mundial de HYROX 2026 · Estocolmo" con la bandera de Suecia en SVG (no emoji: en Windows sale como letras).
+    - Versión de assets: `?v=20261127zp`.

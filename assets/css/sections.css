@@ -203,6 +203,23 @@
   white-space: nowrap;
 }
 
+/* Debajo de "DOCUMENTAL": el evento y la bandera de Suecia */
+.case-cover__event {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: var(--fs-cover-event);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.case-cover__flag {
+  flex: none;
+  display: block;
+  width: auto;
+  height: 0.8em;
+}
+
 @media (max-width: 640px) {
   .case-cover__title--giant {
     font-size: 14vw; /* en celular el margen lateral pesa más */

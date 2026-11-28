@@ -17,8 +17,10 @@
   var INSTAGRAM_EMBED_SRC = "https://www.instagram.com/embed.js";
 
   /**
-   * Portada: un punto a la vez cambia de figura, al azar. Nunca repite el
-   * mismo punto dos veces seguidas ni le pone la figura que ya tiene.
+   * Portada: un punto a la vez cambia de figura. Cambian por rondas: en cada
+   * ronda los 4 puntos cambian una vez, en un orden al azar, así ninguno se
+   * repite hasta que hayan cambiado todos (y la ronda nueva no empieza con el
+   * último de la anterior). La figura también es al azar, distinta a la actual.
    * Se pausa si la portada no está en pantalla o la pestaña está oculta.
    */
   function heroShapes() {
@@ -26,6 +28,7 @@
     if (!dots.length) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+    var queue = [];
     var last = -1;
     var visible = true;
 
@@ -35,9 +38,22 @@
       return n;
     }
 
+    // Orden al azar de los 4 puntos (Fisher–Yates)
+    function newRound() {
+      var order = [];
+      for (var k = 0; k < dots.length; k++) order.push(k);
+      for (var j = order.length - 1; j > 0; j--) {
+        var r = Math.floor(Math.random() * (j + 1));
+        var tmp = order[j]; order[j] = order[r]; order[r] = tmp;
+      }
+      if (order[0] === last) order.push(order.shift());
+      return order;
+    }
+
     function step() {
       if (!visible || document.hidden) return;
-      var i = pick(dots.length, last);
+      if (!queue.length) queue = newRound();
+      var i = queue.shift();
       var current = SHAPES.indexOf(dots[i].getAttribute("data-shape") || "circle");
       dots[i].setAttribute("data-shape", SHAPES[pick(SHAPES.length, current)]);
       last = i;
