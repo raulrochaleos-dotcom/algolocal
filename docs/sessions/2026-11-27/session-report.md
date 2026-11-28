@@ -165,3 +165,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 63. **Caso Diego: otra foto para "DURANTE".** La anterior (cara en la máquina de remo) no le gustó a Raúl. Ahora va un cuadro del tráiler (16 s) con el atleta de gorra roja empujando el trineo. El archivo tiene nombre nuevo (`fase-durante-trineo-*`) para que el caché de 7 días de las imágenes no muestre la vieja.
 64. **Tríptico: palabras abajo.** "PRE COMPETENCIA", "DURANTE" y "POST COMPETENCIA" pasan a la parte de abajo de cada foto para no tapar las caras. Versión de assets: `?v=20261128b`.
 65. **Tríptico: POST en blanco y negro.** Con `.case-phase--bw` (filtro gris), solo "DURANTE" queda a color. Versión de assets: `?v=20261128c`.
+66. **Tríptico completo en blanco y negro.** "DURANTE" también lleva `.case-phase--bw`. Versión de assets: `?v=20261128d`.

@@ -378,7 +378,7 @@
   opacity: 0.8;
 }
 
-/* Foto en blanco y negro (solo "DURANTE" queda a color) */
+/* Foto en blanco y negro (hoy las tres del tríptico) */
 .case-phase--bw .case-phase__media img {
   filter: grayscale(1);
 }
