@@ -67,22 +67,8 @@
   transition: clip-path var(--svc-morph) var(--ease-out), border-radius var(--svc-morph) var(--ease-out);
 }
 
-/* Cada círculo se vuelve su figura por turnos, para que se entienda solo */
-.svc-map__dot {
-  animation: svc-morph var(--svc-cycle) var(--ease-out) infinite;
-}
-.svc-map__item--green .svc-map__dot { animation-delay: calc(var(--svc-cycle) / 4); }
-.svc-map__item--blue .svc-map__dot { animation-delay: calc(var(--svc-cycle) / 2); }
-.svc-map__item--yellow .svc-map__dot { animation-delay: calc(var(--svc-cycle) * 3 / 4); }
-
-@keyframes svc-morph {
-  0%, 6%, 30%, 100% { border-radius: 50%; clip-path: var(--shape-circle); }
-  12%, 24% { border-radius: 0; clip-path: var(--shape); }
-}
-
 .svc-map__item:hover .svc-map__dot,
 .svc-map__item:focus-visible .svc-map__dot {
-  animation: none;
   border-radius: 0;
   clip-path: var(--shape);
 }
@@ -419,6 +405,123 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .svc-map__dot,
   .svc__rec::before { animation: none; }
+}
+
+/* ==========================================================================
+   Con JS: los círculos flotan por la página y cada servicio se abre encima
+   (sin JS todo se ve en una sola página, con anclas)
+   ========================================================================== */
+
+/* El espacio donde flotan */
+.js .svc-map[data-svc-float] {
+  --svc-dot: clamp(84px, 11vw, 160px);
+  position: relative;
+  display: block;
+  width: 100%;
+  /* Que los cuatro quepan en la primera pantalla */
+  height: clamp(380px, calc(100svh - 330px), 640px);
+  margin-top: 24px;
+}
+
+.js .svc-map[data-svc-float] .svc-map__item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  will-change: transform;
+  cursor: pointer;
+}
+
+.js .svc-map[data-svc-float] .svc-map__item:hover .svc-map__dot {
+  transform: scale(1.06);
+}
+
+.js .svc-map[data-svc-float] .svc-map__dot {
+  transition: clip-path var(--svc-morph) var(--ease-out),
+    border-radius var(--svc-morph) var(--ease-out),
+    transform var(--dur-hover) var(--ease-out);
+}
+
+.js .svc-hero {
+  min-height: 0;
+  padding-top: 96px;
+  padding-bottom: 72px;
+}
+
+.js .svc-hero__hint { margin-top: 16px; }
+
+/* Cada servicio es un panel que se abre desde el círculo */
+.js .svc[data-svc-panel] {
+  display: none;
+}
+
+.js .svc[data-svc-panel].is-open {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: grid;
+  align-content: start;
+  margin: 0;
+  padding: 96px var(--gutter) 72px;
+  border: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--color-bg);
+  clip-path: circle(0 at var(--ox, 50%) var(--oy, 50%));
+  transition: clip-path 0.7s var(--ease-out);
+}
+
+.js .svc[data-svc-panel].is-revealed {
+  clip-path: circle(150vmax at var(--ox, 50%) var(--oy, 50%));
+}
+
+.has-svc-open {
+  overflow: hidden;
+}
+
+.svc__close {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  z-index: 1;
+  translate: -50% 0;
+  min-height: var(--target-min);
+  padding: 4px 16px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--q-ink, var(--color-bg));
+  background: var(--c);
+  cursor: pointer;
+}
+
+.svc--yellow .svc__close { color: var(--color-text); }
+
+.svc__quote {
+  display: flex;
+  width: fit-content;
+  margin-top: 20px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--color-bg);
+  background: var(--c);
+  text-decoration: none;
+}
+
+.svc--yellow .svc__quote { color: var(--color-text); }
+
+@media (min-width: 900px) {
+  .js .svc[data-svc-panel].is-open {
+    grid-template-columns: 5fr 7fr;
+    gap: 80px;
+    padding: 120px max(var(--gutter), calc((100vw - var(--container)) / 2)) 96px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .svc[data-svc-panel].is-open { transition: none; }
 }

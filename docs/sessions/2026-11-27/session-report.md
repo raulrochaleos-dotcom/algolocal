@@ -245,3 +245,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Se borró `servicios-propuesta.html` y quedó una redirección 301 de /servicios-propuesta a /servicios en `vercel.json`.
     - Se quitaron de `pages.css` los estilos viejos `.service*` y se actualizó llms.txt.
     - Versión de assets: `?v=20261129g`.
+101. **/servicios: los cuatro círculos flotan y cada uno abre su servicio** como panel a pantalla completa que crece desde el círculo. Se agregaron `floatingCircles()` y `servicePanels()` en main.js y el botón "Cotiza este servicio" en cada panel. Se quitó el cambio automático de figuras; queda el cambio al pasar el cursor. Versión de assets: `?v=20261129i`.

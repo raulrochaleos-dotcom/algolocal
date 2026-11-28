@@ -30,3 +30,12 @@ El isotipo (rojo, verde, azul y amarillo) se vuelve el mapa de servicios. Cada c
 - Fondo blanco, letras chicas y lo grande es el trabajo.
 - Sin precios, sin condiciones comerciales y sin métricas inventadas.
 - Se publica primero como vista previa en `/servicios-propuesta`: `noindex`, fuera del sitemap y del menú. Si Raúl la aprueba, reemplaza a `/servicios`.
+
+## Ajuste (28/11): círculos flotando
+Pedido de Raúl: "4 círculos flotando en el espacio de la página… que cuando le piques ya te abra lo que es el servicio".
+
+- Los círculos flotan despacio: rebotan en las orillas y entre ellos, y se detienen bajo el cursor (`floatingCircles`).
+- Al tocar uno, su servicio se abre encima, creciendo desde el círculo con `clip-path: circle()` (`servicePanels`).
+- Se cierra con "Cerrar", Esc o el botón de atrás del celular (pushState). `/servicios#documental` abre ese servicio directo.
+- Cada panel trae "Cotiza este servicio", que abre la encuesta con el servicio ya marcado.
+- Sin JS, todo se ve en la misma página con anclas.

@@ -43,13 +43,13 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261129g">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261129g">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261129g">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261129g">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261129g">
-  <link rel="stylesheet" href="/assets/css/pages.css?v=20261129g">
-  <link rel="stylesheet" href="/assets/css/services.css?v=20261129g">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261129i">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261129i">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261129i">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261129i">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261129i">
+  <link rel="stylesheet" href="/assets/css/pages.css?v=20261129i">
+  <link rel="stylesheet" href="/assets/css/services.css?v=20261129i">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -95,7 +95,7 @@
 }
   </script>
 
-  <script src="/assets/js/main.js?v=20261129g" defer></script>
+  <script src="/assets/js/main.js?v=20261129i" defer></script>
 </head>
 <body>
 
@@ -135,7 +135,7 @@
     <header class="svc-hero">
       <p class="label label--dot label--dot-green">Servicios</p>
       <h1 class="svc-hero__title">Cuatro círculos.<br>Cuatro formas de contar lo que haces.</h1>
-      <nav class="svc-map" aria-label="Servicios">
+      <nav class="svc-map" aria-label="Servicios" data-svc-float>
         <a class="svc-map__item svc-map__item--red" href="#estrategia">
           <span class="svc-map__dot" aria-hidden="true"></span>
           <span class="svc-map__name">01 · Estrategia de marketing</span>
@@ -157,7 +157,7 @@
     </header>
 
     <!-- 2.1 Estrategia de marketing (principal) -->
-    <section class="svc svc--red" id="estrategia" aria-labelledby="svc-1">
+    <section class="svc svc--red" id="estrategia" data-svc-panel aria-labelledby="svc-1">
       <div class="svc__text reveal">
         <p class="svc__num"><span class="svc__shape svc__shape--diamond" aria-hidden="true"></span>01 · Estrategia de marketing</p>
         <h2 class="svc__question" id="svc-1">¿Tu marca tiene algo que decir, pero no sabe cómo?</h2>
@@ -171,6 +171,7 @@
           <li>Dirección creativa de principio a fin</li>
         </ul>
         <a class="svc__case" href="/clientes/diego-rocas-antillon">Caso: México en el Mundial <span aria-hidden="true">→</span></a>
+        <a class="svc__quote" href="/contacto?servicio=Estrategia%20de%20marketing">Cotiza este servicio <span aria-hidden="true">→</span></a>
       </div>
       <figure class="svc__media svc__media--board reveal">
         <img src="/assets/img/clients/diego-rocas-antillon/hagamos-historia-1240.webp" alt="Diego Rocas Antillón sentado en el gimnasio, entre máquinas de entrenamiento." width="1240" height="827" loading="lazy" decoding="async">
@@ -185,7 +186,7 @@
     </section>
 
     <!-- 2.2 Producción audiovisual y fotografía -->
-    <section class="svc svc--green svc--flip" id="produccion" aria-labelledby="svc-2">
+    <section class="svc svc--green svc--flip" id="produccion" data-svc-panel aria-labelledby="svc-2">
       <div class="svc__text reveal">
         <p class="svc__num"><span class="svc__shape svc__shape--square" aria-hidden="true"></span>02 · Producción audiovisual y fotografía</p>
         <h2 class="svc__question" id="svc-2">¿Quieres que tu marca se vea como se siente?</h2>
@@ -199,6 +200,7 @@
           <li>Edición y postproducción</li>
         </ul>
         <a class="svc__case" href="/clientes/maja/fotos">Caso: Maja Sportswear <span aria-hidden="true">→</span></a>
+        <a class="svc__quote" href="/contacto?servicio=Producci%C3%B3n%20audiovisual">Cotiza este servicio <span aria-hidden="true">→</span></a>
       </div>
       <div class="svc__media svc__media--stack reveal">
         <img class="svc__img-main" src="/assets/img/clients/maja/maja-04-vuelo-1280.webp" alt="Globo de MAJA Sportswear visto desde abajo, en pleno vuelo, sobre cielo azul." width="1280" height="720" loading="lazy" decoding="async">
@@ -207,7 +209,7 @@
     </section>
 
     <!-- 2.3 Documental -->
-    <section class="svc svc--blue" id="documental" aria-labelledby="svc-3">
+    <section class="svc svc--blue" id="documental" data-svc-panel aria-labelledby="svc-3">
       <div class="svc__text reveal">
         <p class="svc__num"><span class="svc__shape svc__shape--play" aria-hidden="true"></span>03 · Documental</p>
         <h2 class="svc__question" id="svc-3">¿Hay una historia detrás de lo que haces?</h2>
@@ -221,6 +223,7 @@
           <li>Documental completo o serie</li>
         </ul>
         <a class="svc__case" href="/clientes/diego-rocas-antillon">Caso: Diego Rocas Antillón en Estocolmo <span aria-hidden="true">→</span></a>
+        <a class="svc__quote" href="/contacto?servicio=Documental">Cotiza este servicio <span aria-hidden="true">→</span></a>
       </div>
       <div class="svc__media svc__media--film reveal">
         <video data-play-on-view muted loop playsinline preload="none" width="960" height="540"
@@ -232,7 +235,7 @@
     </section>
 
     <!-- 2.4 Contenido para redes -->
-    <section class="svc svc--yellow svc--flip" id="redes" aria-labelledby="svc-4">
+    <section class="svc svc--yellow svc--flip" id="redes" data-svc-panel aria-labelledby="svc-4">
       <div class="svc__text reveal">
         <p class="svc__num"><span class="svc__shape svc__shape--hexagon" aria-hidden="true"></span>04 · Contenido para redes</p>
         <h2 class="svc__question" id="svc-4">¿Publicas solo por publicar?</h2>
@@ -246,6 +249,7 @@
           <li>Entregas semanales o mensuales</li>
         </ul>
         <a class="svc__case" href="/#maja">Caso: los reels de Maja <span aria-hidden="true">→</span></a>
+        <a class="svc__quote" href="/contacto?servicio=Contenido%20para%20redes">Cotiza este servicio <span aria-hidden="true">→</span></a>
       </div>
       <div class="svc__media svc__media--phones reveal">
         <img src="/assets/img/clients/maja/maja-10-retrato-stand-800.webp" alt="Retrato en el stand de MAJA Sportswear." width="800" height="1200" loading="lazy" decoding="async">
