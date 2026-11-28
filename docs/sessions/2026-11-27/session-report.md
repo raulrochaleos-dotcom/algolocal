@@ -160,3 +160,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Celular:** responsivo pendiente por instrucción. Por ahora los 3 reels van uno debajo de otro para no salirse de la pantalla.
     - **llms.txt:** se agregó Moana.
     - Versión de assets: `?v=20261128a`.
+61. **Moana va después de Diego.** Orden: 01 Maja, 02 Diego Rocas Antillón, 03 Moana.
