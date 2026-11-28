@@ -310,3 +310,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **`.inline-cta` a media página:** después de los reels de Maja ("¿Quieres contenido así para tu marca?") y después del tráiler de Diego ("¿Tienes una historia que contar?"). Las dos abren la encuesta con su servicio ya marcado.
     - **`.brief__next` en el mensaje final de /contacto:** ligas a proyectos y al equipo.
     - Versión de assets: `?v=20261130e`.
+124. "Mira nuestros proyectos" cambió a "Ve nuestros proyectos" (en /nosotros y en el mensaje final de /contacto).
