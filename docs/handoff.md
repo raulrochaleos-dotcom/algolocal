@@ -12,7 +12,7 @@
 
 ## Contenido faltante
 
-- **Reels de Maja:** muestran likes con corazón, puestos a mano. Al 28/11/2026: 2,003 en el del globo (`Df2rn4Xk076`) y 1,591 en el del stand (`DftXtqaxIZs`). Hay que actualizarlos a mano en `index.html` (`.reel__views`). Falta confirmar que cada ID corresponde a ese reel.
+- **Reels de Maja:** muestran reproducciones (ojo) y likes (corazón), puestos a mano. Al 28/11/2026: globo `Df2rn4Xk076` con 3.1M y 875 likes; stand `DftXtqaxIZs` con 1.6M y 983 likes. Raúl confirmó que van en el reel correcto. Hay que actualizarlos a mano en `index.html` (`.reel__views`).
 
 | # | Pendiente | Quién | Dónde va |
 |---|-----------|-------|----------|
