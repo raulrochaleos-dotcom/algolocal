@@ -58,9 +58,12 @@
   --dur-reveal: 400ms;
   --reveal-shift: 12px;
   --fall-dur: 1.1s;        /* caída de cada punto en la portada */
-  --brand-in-start: 1.7s;  /* ALGOLOCAL aparece cuando ya cayeron los puntos */
-  --brand-in-dur: 1.6s;    /* aparición lenta del logotipo */
-  --shapes-start: 3.4s;    /* "Desliza" y las figuras, al final de la entrada */
+  --paint-start: 1.2s;      /* ALGOLOCAL empieza a pintarse cuando tocan piso los puntos */
+  --paint-dur: 3s;          /* difuminado lento del logotipo */
+  --paint-fade-start: 4.4s; /* el color se va… */
+  --paint-fade-dur: 1.8s;   /* …y termina en negro */
+  --tagline-dur: 1.5s;      /* la descripción aparece con el negro */
+  --shapes-start: 6s;       /* "Desliza" y las figuras, al final de la entrada */
   --shape-dur: 0.9s;       /* transición de una figura a otra */
   --hero-dot-size: 20px;   /* isotipo de la portada (centrado exacto) */
   --hero-dot-gap: 8px;     /* ≈ 0.41 × diámetro */

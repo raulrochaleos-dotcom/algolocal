@@ -38,20 +38,62 @@
   bottom: var(--hero-brand-bottom);
 }
 
-/* Entrada: todo empieza en blanco; caen los puntos y luego, poco a poco,
-   aparece ALGOLOCAL y después la descripción */
-.hero__brand .brand__name {
-  animation: brand-in var(--brand-in-dur) var(--brand-in-start) var(--ease-out) both;
+/* Entrada: la pantalla empieza en blanco y caen los puntos. Cuando tocan
+   piso, ALGOLOCAL se "pinta": se descubre desde el centro hacia los lados
+   con los 4 colores de marca y un difuminado lento (3 s); después el color
+   se va y termina en negro sólido. La descripción aparece al final. */
+.brand__name--paint {
+  position: relative;
+  display: inline-block; /* la caja mide lo que la palabra: los 4 colores caen parejo */
+  animation: paint-reveal var(--paint-dur) var(--paint-start) cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+/* Capa de color encima del texto negro: misma palabra, rellena con los
+   4 colores repartidos parejo; se desvanece y deja ver el negro */
+.brand__name--paint::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  color: transparent;
+  background: linear-gradient(90deg,
+    var(--brand-red) 0%, var(--brand-red) 18%,
+    var(--brand-green) 32%, var(--brand-green) 43%,
+    var(--brand-blue) 57%, var(--brand-blue) 68%,
+    var(--brand-yellow) 82%, var(--brand-yellow) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: paint-to-black var(--paint-fade-dur) var(--paint-fade-start) ease-in-out both;
+  pointer-events: none;
 }
 
 .hero__brand .brand__tagline {
-  animation: brand-in var(--brand-in-dur) calc(var(--brand-in-start) + 0.5s) var(--ease-out) both;
+  animation: brand-in var(--tagline-dur) var(--paint-fade-start) var(--ease-out) both;
+}
+
+/* Se descubre del centro hacia los lados, de borroso a nítido */
+@keyframes paint-reveal {
+  from {
+    opacity: 0;
+    filter: blur(14px);
+    clip-path: inset(-20% 50% -20% 50%);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    clip-path: inset(-20% -2% -20% -2%);
+  }
+}
+
+@keyframes paint-to-black {
+  from { opacity: 1; }
+  to { opacity: 0; }
 }
 
 @keyframes brand-in {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: none; }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
+
 
 /* --- Caída --- */
 .dots--shapes .dots__dot {
@@ -157,10 +199,15 @@
 
 @media (prefers-reduced-motion: reduce) {
   .dots--shapes .dots__dot,
-  .hero__brand .brand__name,
+  .brand__name--paint,
+  .brand__name--paint::after,
   .hero__brand .brand__tagline,
   .hero__cue,
   .hero__cue-line::after {
     animation: none;
+  }
+
+  .brand__name--paint::after {
+    opacity: 0;
   }
 }

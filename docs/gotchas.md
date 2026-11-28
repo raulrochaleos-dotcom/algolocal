@@ -161,3 +161,7 @@
   - **Loop de fondo:** sin audio, 540p y 720p, de unos 3 a 6 MB.
   - **Carga:** el tráiler con sonido usa `preload="none"`, así que solo se descarga si le dan play.
   - **Si pesa más de unos 15 MB:** mejor YouTube.
+
+### 2026-11-27 · Degradado con background-clip: text solo muestra 2 colores
+- **Causa:** el h1 es de bloque y ocupa todo el ancho, así que el degradado se reparte en toda la pantalla y la palabra centrada solo toma la parte de en medio.
+- **Solución:** `display: inline-block` en el texto, para que la caja mida lo que mide la palabra.
