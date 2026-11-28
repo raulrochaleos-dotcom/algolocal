@@ -190,3 +190,8 @@
 ### 2026-11-27 · shape-outside no hacía nada (texto en línea recta)
 - **Causa:** el elemento que flotaba era el `<figure>` que contiene al `<picture>`, y Chrome terminaba usando el rectángulo.
 - **Solución:** hacer flotar la `<img>` misma (`figure` y `picture` con `display: contents`) y poner ahí `shape-outside: url(PNG con transparencia)`.
+
+## Higgsfield: no se puede subir desde el sandbox
+- **Síntoma:** el `curl PUT` a upload.higgsfield.ai regresa `000`.
+- **Causa:** el proxy del sandbox bloquea ese host.
+- **Solución:** usar `media_upload_widget` (Raúl vuelve a elegir el archivo). Los resultados tampoco se pueden descargar desde el sandbox: Raúl los descarga y los manda.

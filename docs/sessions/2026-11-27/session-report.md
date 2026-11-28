@@ -224,3 +224,7 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - "Cómo trabajamos", en 4 pasos.
     - Cierre "¿Cuál es tu círculo?": cada círculo abre /contacto con el servicio ya marcado (`?servicio=`, con `preselectService` en main.js).
     - Versión de assets: `?v=20261128w`.
+90. **/nosotros: Andrés Alcalá Márquez, con el amarillo.** Su bloque es el espejo del de Raúl: foto a la derecha y el texto rodea la silueta por la izquierda. Su nombre y su cargo van en amarillo y lleva franja amarilla. Va con su propia descripción.
+    - Foto: por ahora en blanco y negro (`andres-alcala-marquez-silueta-bn-*`), sin fondo y con 12 % de margen transparente a la izquierda.
+    - CSS: el contorno de cada silueta va en `--about-shape` (`.about--raul`, `.about--andres`), el espejo en `.about--right` y la franja en `.page-band--yellow`.
+    - Versión de assets: `?v=20261128x`.

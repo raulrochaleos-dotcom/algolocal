@@ -169,6 +169,11 @@
     padding-left: 6%;
   }
 
+  .about--right .about__photo {
+    padding-left: 0;
+    padding-right: 6%;
+  }
+
   .about__text {
     padding-top: 40px;
   }
@@ -221,6 +226,21 @@
 .about--blue .about__role {
   color: var(--brand-blue);
 }
+
+/* Andrés: nombre y cargo en amarillo, su franja también */
+.about--yellow .about__name,
+.about--yellow .about__role {
+  color: var(--brand-yellow);
+}
+
+.about--yellow .page-band.page-band--mobile,
+.page-band.page-band--yellow {
+  background: var(--brand-yellow);
+}
+
+/* Contorno de cada silueta para que el texto la rodee (computadora) */
+.about--raul { --about-shape: url("/assets/img/team/raul-rocha-leos-silueta-900.png"); }
+.about--andres { --about-shape: url("/assets/img/team/andres-alcala-marquez-silueta-bn-900.png"); }
 
 /* Franja azul de borde a borde para dividir secciones.
    En /nosotros va pegada al final de la foto (sin espacio arriba). */
@@ -497,7 +517,7 @@
   .about__photo img {
     float: left;
     width: var(--about-photo-w);
-    shape-outside: url("/assets/img/team/raul-rocha-leos-silueta-900.png");
+    shape-outside: var(--about-shape);
     shape-image-threshold: 0.4;
     shape-margin: var(--about-shape-gap);
   }
@@ -507,8 +527,28 @@
     padding-right: var(--about-text-right);
   }
 
+  /* Espejo (Andrés): la foto flota a la derecha y el texto la rodea por la izquierda */
+  .about--right {
+    padding-left: 0;
+    padding-right: var(--about-shift);
+  }
+
+  .about--right .about__photo img {
+    float: right;
+  }
+
+  .about--right .about__text {
+    padding-right: 0;
+    padding-left: var(--about-text-right);
+  }
+
   /* Sin ancho máximo: el ancho lo marca la silueta (y padding-right) */
   .about__text .about__bio {
     max-width: none;
   }
+}
+
+/* Aire entre una franja y la siguiente persona del equipo */
+.page-band + .about {
+  margin-top: var(--section-y);
 }
