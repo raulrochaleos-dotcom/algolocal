@@ -4,7 +4,8 @@
    main.js (heroShapes) cambia de figura un punto a la vez, al azar: punto y
    figura distintos cada vez (círculo, cuadrado, triángulo, rombo). Aquí solo
    viven las figuras y la transición entre ellas.
-   El logotipo ALGOLOCAL no se anima: siempre sólido, abajo, justo arriba de
+   Entrada: la pantalla empieza en blanco, caen los puntos y luego aparece
+   ALGOLOCAL poco a poco (sólido, sin más animación), abajo, justo arriba de
    "Desliza". La línea de "Desliza" baja con una gota que cambia de color.
    Caída y figuras usan propiedades distintas (translate / rotate, scale,
    border-radius, clip-path) para no pisarse.
@@ -35,6 +36,21 @@
   left: 24px;
   right: 24px;
   bottom: var(--hero-brand-bottom);
+}
+
+/* Entrada: todo empieza en blanco; caen los puntos y luego, poco a poco,
+   aparece ALGOLOCAL y después la descripción */
+.hero__brand .brand__name {
+  animation: brand-in var(--brand-in-dur) var(--brand-in-start) var(--ease-out) both;
+}
+
+.hero__brand .brand__tagline {
+  animation: brand-in var(--brand-in-dur) calc(var(--brand-in-start) + 0.5s) var(--ease-out) both;
+}
+
+@keyframes brand-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
 }
 
 /* --- Caída --- */
@@ -141,6 +157,8 @@
 
 @media (prefers-reduced-motion: reduce) {
   .dots--shapes .dots__dot,
+  .hero__brand .brand__name,
+  .hero__brand .brand__tagline,
   .hero__cue,
   .hero__cue-line::after {
     animation: none;
