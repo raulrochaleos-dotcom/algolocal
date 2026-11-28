@@ -806,3 +806,20 @@
 .q-mark--green { color: var(--brand-green); }
 .q-mark--blue { color: var(--brand-blue); }
 .q-mark--yellow { color: var(--brand-yellow); }
+
+/* El reto y la idea lado a lado (computadora) */
+.case-duo {
+  display: grid;
+  gap: 48px;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+.case-duo__col .case-section__title { max-width: 16ch; }
+
+@media (min-width: 900px) {
+  .case-duo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 80px;
+  }
+}

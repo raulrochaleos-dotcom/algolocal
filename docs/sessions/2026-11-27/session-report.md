@@ -342,3 +342,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - En la pregunta del reto, ¿ va en rojo y ? en azul (`.q-mark--*`).
     - Se quitó el clip en loop, que duplicaba el video: ahora solo está el video con sonido, dentro de "La idea", y se eliminó la sección "El video".
     - Versión de assets: `?v=20261130i`.
+132. **Caso de Toño:** "El reto" y "La idea" van lado a lado en computadora (`.case-duo`, dos columnas) y una debajo de otra en celular. El video con sonido queda debajo, en su banda oscura. Solo el ? final va en azul. Versión de assets: `?v=20261130j`.
