@@ -1,8 +1,9 @@
 /* ==========================================================================
    menu.css — Menú a pantalla completa (partials/menu.html)
-   Botón "Menú" fijo arriba a la derecha. Al abrir: pantalla 100 % blanca con
-   4 palabras grandes; cada una lleva el punto de un color de marca
-   (rojo, verde, azul, amarillo: uno por sección, parejo).
+   Botón "Menú" fijo arriba a la derecha. Al abrir: pantalla azul ALGOLOCAL
+   con 4 palabras grandes en blanco, centradas; cada una lleva el punto de un
+   color de marca (rojo, verde, azul, amarillo: uno por sección, parejo). El
+   punto azul lleva un aro blanco para verse sobre el fondo azul.
    ========================================================================== */
 
 .menu-toggle {
@@ -44,10 +45,13 @@
   z-index: 50;
   display: flex;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
   gap: 48px;
   padding: 96px var(--gutter) 48px;
-  background: var(--color-bg);
+  text-align: center;
+  color: var(--color-bg);
+  background: var(--brand-blue);
   opacity: 0;
   transition: opacity var(--menu-dur) var(--ease-out);
 }
@@ -63,6 +67,7 @@
 .site-menu__nav {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 4px;
 }
 
@@ -70,12 +75,11 @@
   display: inline-flex;
   align-items: center;
   gap: 0.3em;
-  align-self: flex-start;
   font-size: var(--fs-menu);
   font-weight: 600;
   line-height: 1.05;
   letter-spacing: -0.03em;
-  color: var(--color-text);
+  color: var(--color-bg);
 }
 
 .site-menu__link::before {
@@ -89,7 +93,7 @@
 }
 
 .site-menu__link:hover {
-  color: var(--color-text);
+  color: var(--color-bg);
 }
 
 .site-menu__link:hover::before,
@@ -100,13 +104,31 @@
 .site-menu__link--red { --link-dot: var(--brand-red); }
 .site-menu__link--green { --link-dot: var(--brand-green); }
 .site-menu__link--blue { --link-dot: var(--brand-blue); }
+
+/* El punto azul sobre fondo azul: aro blanco para que se vea */
+.site-menu__link--blue::before {
+  box-shadow: 0 0 0 2px var(--color-bg);
+}
 .site-menu__link--yellow { --link-dot: var(--brand-yellow); }
 
 .site-menu__foot {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 8px 32px;
   font-size: var(--fs-small);
+}
+
+.site-menu__foot a,
+.site-menu__foot a:hover {
+  color: var(--color-bg);
+}
+
+/* Con el menú abierto, "Cerrar" se ve sobre el azul */
+.menu-toggle[aria-expanded="true"] {
+  border-color: var(--color-bg);
+  color: var(--color-bg);
+  background: transparent;
 }
 
 /* Con el menú abierto, la página de atrás no se mueve */
