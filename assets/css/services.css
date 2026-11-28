@@ -415,31 +415,58 @@
 
 /* El espacio donde flotan */
 .js .svc-map[data-svc-float] {
-  --svc-dot: clamp(84px, 11vw, 160px);
+  --svc-dot: clamp(112px, 13vw, 176px);
   position: relative;
   display: block;
   width: 100%;
   /* Que los cuatro quepan en la primera pantalla */
-  height: clamp(380px, calc(100svh - 330px), 640px);
+  height: clamp(400px, calc(100svh - 330px), 640px);
   margin-top: 24px;
+  touch-action: pan-y;
 }
 
+/* Cada círculo es un cuerpo: el nombre del servicio va adentro, en blanco */
 .js .svc-map[data-svc-float] .svc-map__item {
   position: absolute;
   top: 0;
   left: 0;
+  display: grid;
+  place-items: center;
+  width: var(--svc-dot);
+  height: var(--svc-dot);
   will-change: transform;
-  cursor: pointer;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.js .svc-map[data-svc-float] .svc-map__item:hover .svc-map__dot {
-  transform: scale(1.06);
-}
+.js .svc-map[data-svc-float] .svc-map__item.is-grabbed { cursor: grabbing; }
 
 .js .svc-map[data-svc-float] .svc-map__dot {
+  position: absolute;
+  inset: 0;
+  width: auto;
   transition: clip-path var(--svc-morph) var(--ease-out),
     border-radius var(--svc-morph) var(--ease-out),
     transform var(--dur-hover) var(--ease-out);
+}
+
+.js .svc-map[data-svc-float] .svc-map__item.is-grabbed .svc-map__dot {
+  transform: scale(1.06);
+}
+
+.js .svc-map[data-svc-float] .svc-map__name {
+  position: relative;
+  max-width: 78%;
+  font-size: clamp(11px, 0.95vw, 13px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.2px;
+  color: #FFFFFF;
+  text-align: center;
+  pointer-events: none;
 }
 
 .js .svc-hero {
@@ -524,4 +551,17 @@
 
 @media (prefers-reduced-motion: reduce) {
   .js .svc[data-svc-panel].is-open { transition: none; }
+}
+
+/* Flotando son cuerpos redondos: no cambian de figura (el nombre va adentro) */
+.js .svc-map[data-svc-float] .svc-map__item:hover .svc-map__dot,
+.js .svc-map[data-svc-float] .svc-map__item:focus-visible .svc-map__dot {
+  border-radius: 50%;
+  clip-path: var(--shape-circle);
+}
+
+.js .svc-map[data-svc-float] .svc-map__item:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 4px;
+  border-radius: 50%;
 }

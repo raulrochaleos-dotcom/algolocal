@@ -347,76 +347,104 @@
     });
   }
 
-  /** /servicios: los cuatro círculos flotan despacio por su espacio y rebotan
-      en las orillas y entre ellos. Se detienen al pasarles el cursor. */
+  /** /servicios: física de los cuatro círculos.
+      - Flotan sin gravedad, como en el espacio; cada uno tiene masa (según su área).
+      - Rebotan en las paredes y entre ellos con choques elásticos: la dirección
+        de salida depende del ángulo y la velocidad del golpe.
+      - Se pueden agarrar y aventar (con el mouse o el dedo). Un toque sin
+        arrastrar abre el servicio.
+      - Después de un aventón frenan poco a poco hasta su velocidad de crucero. */
   function floatingCircles() {
     var box = document.querySelector("[data-svc-float]");
     if (!box) return;
     var items = Array.prototype.slice.call(box.querySelectorAll(".svc-map__item"));
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    var W, H;
-    var SPEED = 26; // px por segundo
-    var starts = [[0.12, 0.04], [0.82, 0.18], [0.22, 0.92], [0.9, 0.78]];
+    var CRUISE = 34;      // px/s: velocidad a la que flotan
+    var MAX = 1400;       // px/s: tope al aventarlos
+    var DRAG = 0.9;       // qué tan rápido regresan a la velocidad de crucero
+    var RESTITUTION = 1;  // 1 = choque perfectamente elástico
+    var W = 0, H = 0;
+    var starts = [[0.2, 0.25], [0.78, 0.3], [0.3, 0.78], [0.72, 0.75]];
 
     var bodies = items.map(function (el, i) {
       var a = Math.random() * Math.PI * 2;
-      return { el: el, x: 0, y: 0, vx: Math.cos(a) * SPEED, vy: Math.sin(a) * SPEED,
-        w: 0, h: 0, r: 0, held: false, start: starts[i % starts.length] };
+      return { el: el, x: 0, y: 0, r: 0, m: 1, vx: Math.cos(a) * CRUISE, vy: Math.sin(a) * CRUISE,
+        grab: null, start: starts[i % starts.length] };
     });
 
     function measure(first) {
       W = box.clientWidth;
       H = box.clientHeight;
       bodies.forEach(function (b) {
-        b.w = b.el.offsetWidth;
-        b.h = b.el.offsetHeight;
-        b.r = b.el.querySelector(".svc-map__dot").offsetWidth / 2;
+        b.r = b.el.offsetWidth / 2;
+        b.m = b.r * b.r;
         if (first) {
-          b.x = b.start[0] * Math.max(0, W - b.w);
-          b.y = b.start[1] * Math.max(0, H - b.h);
+          b.x = b.r + b.start[0] * Math.max(0, W - 2 * b.r);
+          b.y = b.r + b.start[1] * Math.max(0, H - 2 * b.r);
         }
-        b.x = Math.min(Math.max(0, b.x), Math.max(0, W - b.w));
-        b.y = Math.min(Math.max(0, b.y), Math.max(0, H - b.h));
+        b.x = Math.min(Math.max(b.r, b.x), W - b.r);
+        b.y = Math.min(Math.max(b.r, b.y), H - b.r);
       });
     }
 
     function paint() {
       bodies.forEach(function (b) {
-        b.el.style.transform = "translate(" + b.x.toFixed(1) + "px," + b.y.toFixed(1) + "px)";
+        b.el.style.transform = "translate(" + (b.x - b.r).toFixed(1) + "px," + (b.y - b.r).toFixed(1) + "px)";
       });
     }
 
+    function walls(b) {
+      if (b.x < b.r) { b.x = b.r; b.vx = Math.abs(b.vx) * RESTITUTION; }
+      if (b.x > W - b.r) { b.x = W - b.r; b.vx = -Math.abs(b.vx) * RESTITUTION; }
+      if (b.y < b.r) { b.y = b.r; b.vy = Math.abs(b.vy) * RESTITUTION; }
+      if (b.y > H - b.r) { b.y = H - b.r; b.vy = -Math.abs(b.vy) * RESTITUTION; }
+    }
+
+    // Choque elástico entre dos círculos (conserva momento y energía)
     function collide(a, b) {
-      // Centros de los círculos (no de la etiqueta)
-      var ax = a.x + a.w / 2, ay = a.y + a.r, bx = b.x + b.w / 2, by = b.y + b.r;
-      var dx = bx - ax, dy = by - ay, dist = Math.hypot(dx, dy), min = a.r + b.r + 48; // aire para que no se encimen las etiquetas
+      var dx = b.x - a.x, dy = b.y - a.y;
+      var dist = Math.hypot(dx, dy), min = a.r + b.r;
       if (!dist || dist >= min) return;
-      var nx = dx / dist, ny = dy / dist, push = (min - dist) / 2;
-      a.x -= nx * push; a.y -= ny * push; b.x += nx * push; b.y += ny * push;
-      var rel = (a.vx - b.vx) * nx + (a.vy - b.vy) * ny;
-      if (rel > 0) {
-        a.vx -= rel * nx; a.vy -= rel * ny; b.vx += rel * nx; b.vy += rel * ny;
-      }
+      var nx = dx / dist, ny = dy / dist;
+      // Uno agarrado se comporta como masa infinita: empuja sin moverse
+      var ima = a.grab ? 0 : 1 / a.m, imb = b.grab ? 0 : 1 / b.m;
+      if (!ima && !imb) return;
+      var overlap = min - dist;
+      a.x -= nx * overlap * ima / (ima + imb);
+      a.y -= ny * overlap * ima / (ima + imb);
+      b.x += nx * overlap * imb / (ima + imb);
+      b.y += ny * overlap * imb / (ima + imb);
+      var rel = (b.vx - a.vx) * nx + (b.vy - a.vy) * ny;
+      if (rel >= 0) return; // ya se están separando
+      var j = -(1 + RESTITUTION) * rel / (ima + imb);
+      a.vx -= j * ima * nx; a.vy -= j * ima * ny;
+      b.vx += j * imb * nx; b.vy += j * imb * ny;
+    }
+
+    // Frena (o empuja) suave hacia la velocidad de crucero, sin cambiar la dirección
+    function settle(b, dt) {
+      var v = Math.hypot(b.vx, b.vy);
+      if (!v) { var a = Math.random() * Math.PI * 2; b.vx = Math.cos(a); b.vy = Math.sin(a); v = 1; }
+      var target = v + (CRUISE - v) * Math.min(1, DRAG * dt);
+      target = Math.min(target, MAX);
+      b.vx = b.vx / v * target;
+      b.vy = b.vy / v * target;
     }
 
     function step(dt) {
       bodies.forEach(function (b) {
-        if (b.held) return;
+        if (b.grab) return;
         b.x += b.vx * dt;
         b.y += b.vy * dt;
-        if (b.x < 0) { b.x = 0; b.vx = Math.abs(b.vx); }
-        if (b.x > W - b.w) { b.x = W - b.w; b.vx = -Math.abs(b.vx); }
-        if (b.y < 0) { b.y = 0; b.vy = Math.abs(b.vy); }
-        if (b.y > H - b.h) { b.y = H - b.h; b.vy = -Math.abs(b.vy); }
+        walls(b);
       });
-      for (var i = 0; i < bodies.length; i++) {
-        for (var j = i + 1; j < bodies.length; j++) collide(bodies[i], bodies[j]);
+      for (var k = 0; k < 2; k++) { // dos pasadas: más estable con choques múltiples
+        for (var i = 0; i < bodies.length; i++) {
+          for (var j = i + 1; j < bodies.length; j++) collide(bodies[i], bodies[j]);
+        }
+        bodies.forEach(function (b) { if (!b.grab) walls(b); });
       }
-      // Velocidad constante: que floten, sin acelerarse con los choques
-      bodies.forEach(function (b) {
-        var v = Math.hypot(b.vx, b.vy) || 1;
-        b.vx = b.vx / v * SPEED; b.vy = b.vy / v * SPEED;
-      });
+      bodies.forEach(function (b) { if (!b.grab) settle(b, dt); });
     }
 
     measure(true);
@@ -424,9 +452,47 @@
     window.addEventListener("resize", function () { measure(false); paint(); });
     if (reduce) return;
 
+    // Agarrar y aventar
     bodies.forEach(function (b) {
-      b.el.addEventListener("pointerenter", function () { b.held = true; });
-      b.el.addEventListener("pointerleave", function () { b.held = false; });
+      b.el.addEventListener("pointerdown", function (e) {
+        if (e.button !== 0) return;
+        var rect = box.getBoundingClientRect();
+        b.grab = { id: e.pointerId, ox: e.clientX - rect.left - b.x, oy: e.clientY - rect.top - b.y,
+          sx: e.clientX, sy: e.clientY, moved: false, hist: [] };
+        b.vx = 0; b.vy = 0;
+        b.el.setPointerCapture(e.pointerId);
+        b.el.classList.add("is-grabbed");
+      });
+      b.el.addEventListener("pointermove", function (e) {
+        var g = b.grab;
+        if (!g || g.id !== e.pointerId) return;
+        var rect = box.getBoundingClientRect();
+        if (Math.hypot(e.clientX - g.sx, e.clientY - g.sy) > 6) g.moved = true;
+        b.x = Math.min(Math.max(b.r, e.clientX - rect.left - g.ox), W - b.r);
+        b.y = Math.min(Math.max(b.r, e.clientY - rect.top - g.oy), H - b.r);
+        g.hist.push({ x: b.x, y: b.y, t: performance.now() });
+        if (g.hist.length > 6) g.hist.shift();
+      });
+      function release(e) {
+        var g = b.grab;
+        if (!g || g.id !== e.pointerId) return;
+        b.grab = null;
+        b.el.classList.remove("is-grabbed");
+        b.el.dataset.dragged = g.moved ? "1" : "";
+        var h = g.hist, n = h.length;
+        if (g.moved && n > 1) {
+          var dt = Math.max((h[n - 1].t - h[0].t) / 1000, 0.016);
+          b.vx = (h[n - 1].x - h[0].x) / dt;
+          b.vy = (h[n - 1].y - h[0].y) / dt;
+        } else {
+          var a = Math.random() * Math.PI * 2;
+          b.vx = Math.cos(a) * CRUISE; b.vy = Math.sin(a) * CRUISE;
+        }
+      }
+      b.el.addEventListener("pointerup", release);
+      b.el.addEventListener("pointercancel", release);
+      // Evita que el navegador arrastre el link como imagen
+      b.el.addEventListener("dragstart", function (e) { e.preventDefault(); });
     });
 
     var visible = true, last = 0;
@@ -436,9 +502,14 @@
       }).observe(box);
     }
     function loop(t) {
-      var dt = last ? Math.min((t - last) / 1000, 0.05) : 0;
+      var dt = last ? Math.min((t - last) / 1000, 1 / 30) : 0;
       last = t;
-      if (visible && !document.hidden) { step(dt); paint(); }
+      if (visible && !document.hidden) {
+        // Sub-pasos: a alta velocidad no se atraviesan
+        var sub = 4;
+        for (var i = 0; i < sub; i++) step(dt / sub);
+        paint();
+      }
       requestAnimationFrame(loop);
     }
     requestAnimationFrame(loop);
@@ -500,7 +571,8 @@
         var panel = document.getElementById(link.getAttribute("href").slice(1));
         if (!panel) return;
         e.preventDefault();
-        var dot = link.querySelector(".svc-map__dot").getBoundingClientRect();
+        if (link.dataset.dragged) { link.dataset.dragged = ""; return; } // fue un aventón, no un toque
+        var dot = link.getBoundingClientRect();
         open(panel, dot.left + dot.width / 2, dot.top + dot.height / 2, true);
       });
     });

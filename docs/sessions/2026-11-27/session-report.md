@@ -246,3 +246,10 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Se quitaron de `pages.css` los estilos viejos `.service*` y se actualizó llms.txt.
     - Versión de assets: `?v=20261129g`.
 101. **/servicios: los cuatro círculos flotan y cada uno abre su servicio** como panel a pantalla completa que crece desde el círculo. Se agregaron `floatingCircles()` y `servicePanels()` en main.js y el botón "Cotiza este servicio" en cada panel. Se quitó el cambio automático de figuras; queda el cambio al pasar el cursor. Versión de assets: `?v=20261129i`.
+102. **/servicios con física real.**
+    - Los círculos son cuerpos con masa según su área y flotan sin gravedad.
+    - Los choques entre ellos son elásticos: conservan momento y energía, y la dirección de salida depende del ángulo del golpe. Contra las paredes rebotan como espejo.
+    - Hay 4 sub-pasos por cuadro para que no se atraviesen.
+    - Se pueden agarrar y aventar con el mouse o el dedo; luego frenan suave a su velocidad de crucero. Un toque sin arrastrar abre el servicio.
+    - El nombre del servicio va dentro del círculo, en blanco. Flotando ya no cambian de figura.
+    - Versión de assets: `?v=20261129j`.
