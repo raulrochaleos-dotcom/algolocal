@@ -264,6 +264,16 @@
       toggle.focus();
     }
 
+    // Al bajar, el botón se va; al subir (o arriba del todo), regresa
+    var lastY = window.scrollY;
+    window.addEventListener("scroll", function () {
+      var y = window.scrollY;
+      if (menu.hidden && Math.abs(y - lastY) > 4) {
+        toggle.classList.toggle("is-away", y > lastY && y > 40);
+      }
+      lastY = y;
+    }, { passive: true });
+
     toggle.addEventListener("click", function () {
       if (menu.hidden) { open(); } else { close(); }
     });

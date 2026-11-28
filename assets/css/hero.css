@@ -53,7 +53,9 @@
 /* El botón "Menú" aparece con el mismo difuminado y al mismo tiempo que
    ALGOLOCAL (hero.css solo se carga en el inicio) */
 .menu-toggle {
-  animation: brand-in var(--brand-in-dur) var(--brand-in-start) ease-in-out both;
+  /* "backwards": al terminar suelta la opacidad, para que el botón pueda
+     desvanecerse al bajar la página (.is-away en menu.css) */
+  animation: brand-in var(--brand-in-dur) var(--brand-in-start) ease-in-out backwards;
 }
 
 @keyframes brand-in {

@@ -25,6 +25,17 @@
   cursor: pointer;
 }
 
+/* Se va hacia arriba al bajar la página (main.js → initMenu) */
+.menu-toggle.is-away {
+  opacity: 0;
+  translate: -50% -80px;
+  pointer-events: none;
+}
+
+.menu-toggle {
+  transition: opacity var(--menu-dur) var(--ease-out), translate var(--menu-dur) var(--ease-out);
+}
+
 .menu-toggle:focus-visible {
   outline: 2px solid var(--brand-blue);
   outline-offset: 3px;
