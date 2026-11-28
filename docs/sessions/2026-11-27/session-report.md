@@ -218,3 +218,9 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 86. **Preguntas de la encuesta con signos ¿?** Quedan así: "1. ¿A qué se dedica tu empresa?", "2. ¿Qué servicio necesitas?", "3. ¿Cuántas personas trabajan ahí?" y "4. ¿Cuánto factura al año? (MXN)".
 87. **El correo de contacto pasa a `contacto@algolocal.mx`** y reemplaza a raulrochaleos@ en todo el sitio: menú (partial), pies de página, CTAs, 404, JSON-LD (email y contactPoint), llms.txt, el formulario (`TO` en main.js) y la plantilla `scripts/new-page.py`. Versión de assets: `?v=20261128v`.
 88. **Texto de ayuda de la pregunta 1 con signos ¿?** Queda como "¿Qué hacen, a quién le venden y qué te gustaría lograr?".
+89. **Propuesta de Servicios: "Cuatro círculos, cuatro servicios"** (plan en `docs/plan/2026-11-27-servicios-propuesta.md`). Vista previa en `/servicios-propuesta`, con `noindex` y fuera del sitemap. Lleva su propio CSS en `assets/css/services.css`. La página tiene:
+    - Portada: el isotipo en 2×2 como mapa. Los círculos se transforman por turnos en su figura: rombo para Estrategia, cuadro para Producción, play para Documental y hexágono para Redes.
+    - Una sección por servicio: pregunta, respuesta, "Qué incluye" (sacado de las fases de la propuesta Elabs), trabajo real y liga al caso.
+    - "Cómo trabajamos", en 4 pasos.
+    - Cierre "¿Cuál es tu círculo?": cada círculo abre /contacto con el servicio ya marcado (`?servicio=`, con `preselectService` en main.js).
+    - Versión de assets: `?v=20261128w`.

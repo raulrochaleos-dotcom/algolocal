@@ -294,6 +294,7 @@
     if (!form) return;
     var error = form.querySelector("[data-form-error]");
     var TO = "contacto@algolocal.mx";
+    preselectService(form);
 
     form.addEventListener("input", function () {
       syncRequireOne(form);
@@ -325,6 +326,15 @@
       window.location.href = "mailto:" + TO +
         "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(body);
+    });
+  }
+
+  /** /contacto?servicio=…: deja marcado ese servicio en la encuesta. */
+  function preselectService(form) {
+    var wanted = new URLSearchParams(window.location.search).get("servicio");
+    if (!wanted) return;
+    form.querySelectorAll('input[name="servicios"]').forEach(function (box) {
+      if (box.value === wanted) box.checked = true;
     });
   }
 
