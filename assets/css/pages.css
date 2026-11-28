@@ -254,6 +254,7 @@
 /* Celular: mismo alto que la de Raúl */
 .about--andres .about__photo {
   max-width: calc(min(480px, 100%) * 0.805);
+  margin-inline: auto;
 }
 
 /* Franja azul de borde a borde para dividir secciones.
