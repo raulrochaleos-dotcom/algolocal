@@ -378,11 +378,12 @@
   opacity: 0.8;
 }
 
+/* La palabra va abajo para no tapar las caras */
 .case-phase__word {
   position: absolute;
   left: 20px;
   right: 20px;
-  top: 20px;
+  bottom: 20px;
   margin: 0;
   font-size: clamp(56px, 5.4vw, 92px);
   color: var(--color-bg);
