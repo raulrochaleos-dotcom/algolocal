@@ -39,6 +39,8 @@
 
   /* Logos de clientes (animados) */
   --client-logo-w: 260px;
+  --client-logo-w-home: 460px; /* logo del cliente en el inicio (centrado) */
+  --fs-client-label: 15px;     /* "01 · Cliente" en el inicio */
 
   /* Reels verticales: Instagram limita su embed a 540 px de ancho */
   --reel-w: 540px;

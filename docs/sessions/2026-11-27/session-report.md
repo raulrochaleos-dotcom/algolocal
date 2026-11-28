@@ -107,3 +107,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **JSON-LD:** se agregó `editor` (Leo Olvera).
     - **CSS:** el punto de cada rol queda alineado con la primera línea.
     - Versión de assets: `?v=20261127zf`.
+47. **Maja en el inicio.** El logotipo animado de Maja va centrado y más grande: 460 px en lugar de 260 (`--client-logo-w-home`). "01 · Cliente" sube de 11 a 15 px (`--fs-client-label`) y sigue a la izquierda. Se quitó la línea entre la portada y el primer cliente (`.client:first-child .client__head`). Versión de assets: `?v=20261127zh`.

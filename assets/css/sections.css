@@ -49,6 +49,19 @@
 
 .client__head .label {
   margin-bottom: 20px;
+  font-size: var(--fs-client-label);
+}
+
+/* El primer cliente va pegado a la portada: sin línea de separación */
+.client:first-child .client__head {
+  border-top: 0;
+  padding-top: 0;
+}
+
+/* Logotipo del cliente (video) al centro y más grande en el inicio */
+.client__name .client__logo {
+  width: var(--client-logo-w-home);
+  margin: 0 auto;
 }
 
 .client__name {
