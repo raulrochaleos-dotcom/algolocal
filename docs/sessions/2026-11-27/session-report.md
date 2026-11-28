@@ -336,3 +336,9 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - El video completo usa el logo como imagen previa.
     - La tarjeta de /proyectos y la imagen OG muestran el logo sobre blanco.
     - Versión de assets: `?v=20261130h`.
+131. **Caso de Toño, segunda ronda.**
+    - Menos espacio muerto: portada sin alto mínimo y secciones `.case-section--tight` de 56 px. La página bajó de 5,685 px a 3,337 px.
+    - La etiqueta dice "Marketing político · San Francisco del Rincón, Gto.", y también se agregó "Marketing político" en /proyectos y en llms.txt.
+    - En la pregunta del reto, ¿ va en rojo y ? en azul (`.q-mark--*`).
+    - Se quitó el clip en loop, que duplicaba el video: ahora solo está el video con sonido, dentro de "La idea", y se eliminó la sección "El video".
+    - Versión de assets: `?v=20261130i`.

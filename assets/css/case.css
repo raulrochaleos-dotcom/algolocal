@@ -761,9 +761,7 @@
   align-items: center;
   justify-content: center;
   gap: 20px;
-  min-height: 80vh;
-  min-height: 80svh;
-  padding: 120px var(--gutter) 64px;
+  padding: 140px var(--gutter) 72px;
   text-align: center;
 }
 
@@ -794,3 +792,17 @@
   border-radius: var(--radius);
   background: var(--color-line);
 }
+
+/* Secciones con menos aire (casos cortos como el de Toño) */
+.case-section--tight {
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+.case-logo-hero + .case-section--tight { padding-top: 24px; }
+
+/* Signos de interrogación en colores de la marca */
+.q-mark--red { color: var(--brand-red); }
+.q-mark--green { color: var(--brand-green); }
+.q-mark--blue { color: var(--brand-blue); }
+.q-mark--yellow { color: var(--brand-yellow); }
