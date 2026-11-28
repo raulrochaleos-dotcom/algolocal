@@ -203,6 +203,38 @@
   white-space: nowrap;
 }
 
+/* El bloque es un enlace: no se pone gris al pasar el cursor */
+.case-cover:hover {
+  color: var(--color-bg);
+}
+
+/* Foco de colores bajo el cursor (main.js → colorSpotlight).
+   Capa de arriba: blanco con un hueco donde está el cursor; capa de abajo:
+   los 4 colores de marca acomodados como el isotipo alrededor del cursor. */
+@property --spot {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+.case-cover__title--giant[data-spotlight] {
+  --mx: -999px;
+  --my: -999px;
+  color: transparent;
+  background:
+    radial-gradient(circle at var(--mx) var(--my), transparent var(--spot), var(--color-bg) calc(var(--spot) + 70px)),
+    conic-gradient(from 0deg at var(--mx) var(--my),
+      var(--brand-green) 0 25%, var(--brand-yellow) 0 50%,
+      var(--brand-blue) 0 75%, var(--brand-red) 0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  transition: --spot 0.35s var(--ease-out);
+}
+
+.case-cover__title--giant[data-spotlight].is-lit {
+  --spot: var(--spot-size);
+}
+
 /* Debajo de "DOCUMENTAL": el evento y la bandera de Suecia */
 .case-cover__event {
   display: inline-flex;

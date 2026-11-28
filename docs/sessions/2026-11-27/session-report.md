@@ -120,3 +120,11 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Portada del caso en el inicio:** debajo de "DOCUMENTAL" se agregó "Mundial de HYROX 2026 · Estocolmo" con la bandera de Suecia en SVG (no emoji: en Windows sale como letras).
     - Versión de assets: `?v=20261127zp`.
 53. **Las figuras empiezan al caer los puntos.** `SHAPES_START_MS` pasa a 1600 ms, sin esperar a ALGOLOCAL. "Desliza" sigue a los 5 s con su propio token, `--cue-start`. Versión de assets: `?v=20261127zq`.
+54. **Más variedad en las figuras, evento más grande y foco de colores.**
+    - **Figuras:** `freshShape()` elige entre las figuras que no tiene ningún otro punto, así las 4 tienden a ser distintas. Si no queda ninguna libre, cualquiera menos la actual.
+    - **Evento:** "Mundial de HYROX 2026 · Estocolmo" sube a `clamp(22px, 4.6vw, 72px)`.
+    - **"DOCUMENTAL":** ya no se pone gris al pasar el cursor (el `a:hover` global lo pintaba con `--color-muted`). Ahora, por donde pasa el cursor, las letras se pintan con los 4 colores acomodados como el isotipo. Cómo está hecho:
+      - `colorSpotlight()` en main.js; solo funciona con mouse (`hover: hover`).
+      - Dos capas de fondo con `background-clip: text`.
+      - `@property --spot` para que el foco crezca y se encoja suave.
+    - Versión de assets: `?v=20261127zr`.    - **Ajuste:** con 4 figuras para 4 puntos, cualquier cambio repetía una figura. Se sumaron pentágono y hexágono (6 en total) para que siempre haya figuras libres. Todas las figuras usan polígonos de 6 puntos en el mismo orden para que `clip-path` se transforme suave.

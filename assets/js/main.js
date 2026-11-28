@@ -10,7 +10,7 @@
   // main.js se carga con defer, antes de pintar el contenido de abajo.
   document.documentElement.classList.add("js");
 
-  var SHAPES = ["circle", "square", "triangle", "diamond"];
+  var SHAPES = ["circle", "square", "triangle", "diamond", "pentagon", "hexagon"];
   var SHAPES_START_MS = 1600;  // en cuanto caen los cuatro puntos (sin esperar al logotipo)
   var SHAPES_EVERY_MS = 1300;  // un cambio de figura cada tanto
 
@@ -20,7 +20,8 @@
    * Portada: un punto a la vez cambia de figura. Cambian por rondas: en cada
    * ronda los 4 puntos cambian una vez, en un orden al azar, así ninguno se
    * repite hasta que hayan cambiado todos (y la ronda nueva no empieza con el
-   * último de la anterior). La figura también es al azar, distinta a la actual.
+   * último de la anterior). La figura es al azar, pero se elige entre las que
+   * no tiene ningún otro punto, para que las 4 se vean lo más variadas posible.
    * Se pausa si la portada no está en pantalla o la pestaña está oculta.
    */
   function heroShapes() {
@@ -32,10 +33,19 @@
     var last = -1;
     var visible = true;
 
-    function pick(max, avoid) {
-      var n;
-      do { n = Math.floor(Math.random() * max); } while (n === avoid);
-      return n;
+    function shapeOf(dot) {
+      return dot.getAttribute("data-shape") || "circle";
+    }
+
+    // Figura nueva para el punto i: de preferencia una que no tenga ningún
+    // otro punto (así las 4 quedan distintas); nunca la que ya tiene.
+    function freshShape(i) {
+      var used = [];
+      for (var k = 0; k < dots.length; k++) used.push(shapeOf(dots[k]));
+      var mine = used[i];
+      var free = SHAPES.filter(function (sh) { return used.indexOf(sh) === -1; });
+      var pool = free.length ? free : SHAPES.filter(function (sh) { return sh !== mine; });
+      return pool[Math.floor(Math.random() * pool.length)];
     }
 
     // Orden al azar de los 4 puntos (Fisher–Yates)
@@ -54,8 +64,7 @@
       if (!visible || document.hidden) return;
       if (!queue.length) queue = newRound();
       var i = queue.shift();
-      var current = SHAPES.indexOf(dots[i].getAttribute("data-shape") || "circle");
-      dots[i].setAttribute("data-shape", SHAPES[pick(SHAPES.length, current)]);
+      dots[i].setAttribute("data-shape", freshShape(i));
       last = i;
     }
 
@@ -202,6 +211,27 @@
     });
   }
 
+  /**
+   * "DOCUMENTAL" gigante: por donde pasa el cursor, las letras se pintan con
+   * los 4 colores de ALGOLOCAL (como el isotipo). Solo con mouse.
+   */
+  function colorSpotlight() {
+    var els = document.querySelectorAll("[data-spotlight]");
+    if (!els.length || !window.matchMedia("(hover: hover)").matches) return;
+
+    els.forEach(function (el) {
+      el.addEventListener("pointermove", function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        el.style.setProperty("--my", (e.clientY - r.top) + "px");
+        el.classList.add("is-lit");
+      });
+      el.addEventListener("pointerleave", function () {
+        el.classList.remove("is-lit");
+      });
+    });
+  }
+
   /** Mantiene el año del pie de página actualizado. */
   function updateYear() {
     var el = document.querySelector("[data-year]");
@@ -211,6 +241,7 @@
   document.addEventListener("DOMContentLoaded", function () {
     heroShapes();
     respectReducedMotion();
+    colorSpotlight();
     revealOnScroll();
     lazyLoadInstagram();
     initVideoSound();
