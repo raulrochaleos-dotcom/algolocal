@@ -53,7 +53,8 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Raúl:** confirmar el título de Diego. El deck de patrocinio dice "Tricampeón nacional (Duplas Pro y Solos Pro)" y el brief del caso dice "bicampeón nacional en duplas". En la página quedó lo del brief.
 - **Raúl:** mandar los nombres completos de quienes aparecen solo con su @ en los créditos del caso Diego (clohdezgoo, gabriacbdo, thehiperion, sofiagtzreyes, usavich_macias, cesarpacheco.g, coachyorch) y el apellido completo de Leo Olvera, si se quiere.
 
-## Cliente Moana · Costa Rica (#moana, 03 · Cliente, después de Diego)
+## Cliente Moana · Costa Rica — QUITADO DEL SITIO POR AHORA
+- Para volver a ponerlo: copiar la sección `<!-- 5. Cliente: Moana -->` del commit `0a222c6` (`git show 0a222c6:index.html`), justo después de Diego. Los estilos siguen en el CSS.
 - **Raúl:** pasar la descripción elegida y el "Día X · excursión" de cada reel. Hoy dice PENDIENTE en el sitio.
 - **Raúl (decidir):** autoplay de los reels. Instagram no lo permite. Hay 3 opciones:
   - **A:** seguir con Instagram, sin autoplay (así están hoy Maja y Moana).

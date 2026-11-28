@@ -161,3 +161,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **llms.txt:** se agregó Moana.
     - Versión de assets: `?v=20261128a`.
 61. **Moana va después de Diego.** Orden: 01 Maja, 02 Diego Rocas Antillón, 03 Moana.
+62. **Moana se quita del sitio por ahora** (lo pidió Raúl). Se borraron la sección de `index.html` y su línea en `llms.txt`. Los estilos (`.client__reels--3`, `.reel__caption`, `.client__handle`, `--reel-w-3`) se quedan para cuando regrese. El marcado completo está en el commit `0a222c6` y se recupera con `git show 0a222c6:index.html`.
