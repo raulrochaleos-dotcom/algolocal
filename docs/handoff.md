@@ -69,3 +69,5 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Agente:** al crear una página nueva, usar `scripts/new-page.py`, correr `scripts/sync-partials.py` y sumarla a `sitemap.xml` y `llms.txt`.
 - **Raúl (autorizar):** sumar a AGENTS.md y CLAUDE.md las carpetas `partials/`, `assets/css/menu.css` y `assets/css/pages.css`, y los dos scripts.
 - **Raúl (decidir):** la encuesta de /contacto hoy abre el correo de quien la llena. Si quieres que llegue sola, sin abrir el correo, hay que conectar un servicio de formularios (por ejemplo, Formspree, con plan gratis). Te explico paso a paso cuando lo decidas.
+
+- **Raúl:** confirmar que `contacto@algolocal.mx` existe en Google Workspace y recibe correo (como buzón, alias o grupo). La encuesta de /contacto y todos los links del sitio ya apuntan ahí.

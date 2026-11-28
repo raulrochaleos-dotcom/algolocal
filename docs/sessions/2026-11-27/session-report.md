@@ -216,3 +216,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 84. **Encuesta, pregunta 2.** La opción "Proyecto completo" se cambió por "Estrategia de marketing", porque la anterior era ambigua.
 85. **"Estrategia de marketing" pasa al primer lugar** entre las opciones de servicio, como la opción principal.
 86. **Preguntas de la encuesta con signos ¿?** Quedan así: "1. ¿A qué se dedica tu empresa?", "2. ¿Qué servicio necesitas?", "3. ¿Cuántas personas trabajan ahí?" y "4. ¿Cuánto factura al año? (MXN)".
+87. **El correo de contacto pasa a `contacto@algolocal.mx`** y reemplaza a raulrochaleos@ en todo el sitio: menú (partial), pies de página, CTAs, 404, JSON-LD (email y contactPoint), llms.txt, el formulario (`TO` en main.js) y la plantilla `scripts/new-page.py`. Versión de assets: `?v=20261128v`.

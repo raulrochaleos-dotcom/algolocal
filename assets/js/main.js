@@ -293,7 +293,7 @@
     var form = document.querySelector("[data-contact-form]");
     if (!form) return;
     var error = form.querySelector("[data-form-error]");
-    var TO = "raulrochaleos@algolocal.mx";
+    var TO = "contacto@algolocal.mx";
 
     form.addEventListener("input", function () {
       syncRequireOne(form);

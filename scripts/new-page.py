@@ -30,7 +30,7 @@ FOOTER = """
     </div>
     <h2 class="contact__title">¿Hacemos algo juntos?</h2>
     <address class="contact__links">
-      <a href="mailto:raulrochaleos@algolocal.mx">raulrochaleos@algolocal.mx</a>
+      <a href="mailto:contacto@algolocal.mx">contacto@algolocal.mx</a>
       <a href="https://www.instagram.com/algolocal_/" target="_blank" rel="noopener">Instagram · @algolocal_</a>
     </address>
     <small class="contact__legal">© <span data-year>2026</span> ALGOLOCAL · León, Guanajuato, México</small>
