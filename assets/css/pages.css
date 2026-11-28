@@ -169,9 +169,14 @@
     padding-left: 6%;
   }
 
+  /* El margen transparente está a la izquierda: se recorre 6 % de su
+     ancho a la izquierda para que la persona quede centrada */
   .about--right .about__photo {
     padding-left: 0;
-    padding-right: 6%;
+  }
+
+  .about--right .about__photo img {
+    transform: translateX(-6%);
   }
 
   .about__text {
