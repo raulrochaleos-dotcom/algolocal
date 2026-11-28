@@ -386,7 +386,7 @@
 
 .credits__role {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
   font-size: var(--fs-label);
   letter-spacing: 2px;
@@ -397,6 +397,7 @@
 .credits__role::before {
   content: "";
   flex: none;
+  margin-top: 0.35em; /* alineado con la primera línea aunque el rol ocupe dos */
   width: var(--dot-size-sm);
   height: var(--dot-size-sm);
   border-radius: 50%;

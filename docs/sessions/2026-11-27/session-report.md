@@ -101,3 +101,9 @@ Modificados: `index.html`, `README.md`.
 ## Problemas encontrados
 
 Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar la Claude GitHub App, el dominio de Google ahora se gestiona con Squarespace, y hubo límites para insertar videos en el lienzo de diseño.
+46. **Créditos completos del caso México en el Mundial.** Hay 15 filas (`.credits--grid`, una rejilla que se acomoda sola).
+    - **Por instrucción de Raúl:** dirección y producción, Raúl; cámara y edición, Leo Olvera; dirección y supervisión de edición, Raúl e Ismael Velázquez Frausto ("Mayo").
+    - **Del post de Instagram:** el resto del equipo. Quien no tiene nombre confirmado aparece con su @ y enlace a Instagram.
+    - **JSON-LD:** se agregó `editor` (Leo Olvera).
+    - **CSS:** el punto de cada rol queda alineado con la primera línea.
+    - Versión de assets: `?v=20261127zf`.

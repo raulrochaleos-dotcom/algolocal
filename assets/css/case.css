@@ -357,6 +357,12 @@
   grid-template-columns: 1fr;
 }
 
+/* Muchos créditos: rejilla que se acomoda sola (1 columna en celular, 3–4 en computadora) */
+.case-section .credits--grid {
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 32px 40px;
+}
+
 /* --- Computadora --- */
 @media (min-width: 900px) {
   .case-hero {

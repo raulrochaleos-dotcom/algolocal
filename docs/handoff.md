@@ -52,3 +52,4 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Raúl:** mandar los logos de Mega Rey, WAYFAR, Suelas Aplasa, PL Grupo Comercial y Proclip, de preferencia en SVG o PNG con fondo transparente. El agente los pasa a una sola tinta (negro).
 - **Agente:** cuando lleguen los logos, cambiar los nombres de texto por las imágenes en una sola tinta.
 - **Raúl:** confirmar el título de Diego. El deck de patrocinio dice "Tricampeón nacional (Duplas Pro y Solos Pro)" y el brief del caso dice "bicampeón nacional en duplas". En la página quedó lo del brief.
+- **Raúl:** mandar los nombres completos de quienes aparecen solo con su @ en los créditos del caso Diego (clohdezgoo, gabriacbdo, thehiperion, sofiagtzreyes, usavich_macias, cesarpacheco.g, coachyorch) y el apellido completo de Leo Olvera, si se quiere.
