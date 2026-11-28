@@ -128,3 +128,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
       - Dos capas de fondo con `background-clip: text`.
       - `@property --spot` para que el foco crezca y se encoja suave.
     - Versión de assets: `?v=20261127zr`.    - **Ajuste:** con 4 figuras para 4 puntos, cualquier cambio repetía una figura. Se sumaron pentágono y hexágono (6 en total) para que siempre haya figuras libres. Todas las figuras usan polígonos de 6 puntos en el mismo orden para que `clip-path` se transforme suave.
+55. **Ajustes de la portada del caso.** "Mundial de HYROX 2026 · Estocolmo" queda centrado. El foco bajo el cursor en "DOCUMENTAL" pasa a un solo color: rojo ALGOLOCAL (`--spot-color`). Versión de assets: `?v=20261127zt`.

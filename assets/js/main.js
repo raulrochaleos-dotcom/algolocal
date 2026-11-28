@@ -212,8 +212,8 @@
   }
 
   /**
-   * "DOCUMENTAL" gigante: por donde pasa el cursor, las letras se pintan con
-   * los 4 colores de ALGOLOCAL (como el isotipo). Solo con mouse.
+   * "DOCUMENTAL" gigante: por donde pasa el cursor, las letras se pintan de
+   * rojo ALGOLOCAL. Solo con mouse.
    */
   function colorSpotlight() {
     var els = document.querySelectorAll("[data-spotlight]");

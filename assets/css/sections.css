@@ -208,9 +208,9 @@
   color: var(--color-bg);
 }
 
-/* Foco de colores bajo el cursor (main.js → colorSpotlight).
+/* Foco de color bajo el cursor (main.js → colorSpotlight).
    Capa de arriba: blanco con un hueco donde está el cursor; capa de abajo:
-   los 4 colores de marca acomodados como el isotipo alrededor del cursor. */
+   rojo ALGOLOCAL. Así solo se pinta de rojo justo por donde pasa el cursor. */
 @property --spot {
   syntax: "<length>";
   inherits: false;
@@ -223,9 +223,7 @@
   color: transparent;
   background:
     radial-gradient(circle at var(--mx) var(--my), transparent var(--spot), var(--color-bg) calc(var(--spot) + 70px)),
-    conic-gradient(from 0deg at var(--mx) var(--my),
-      var(--brand-green) 0 25%, var(--brand-yellow) 0 50%,
-      var(--brand-blue) 0 75%, var(--brand-red) 0 100%);
+    linear-gradient(var(--spot-color), var(--spot-color));
   -webkit-background-clip: text;
   background-clip: text;
   transition: --spot 0.35s var(--ease-out);
@@ -237,6 +235,7 @@
 
 /* Debajo de "DOCUMENTAL": el evento y la bandera de Suecia */
 .case-cover__event {
+  align-self: center; /* centrado en la pantalla */
   display: inline-flex;
   align-items: center;
   gap: 12px;
