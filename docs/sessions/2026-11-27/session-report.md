@@ -317,3 +317,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Cuadrícula editorial (`.case-bts`): una foto ancha 21:9 y luego dos de 3:2, que se repiten; en celular, una columna.
     - En los alt no se nombra a nadie que no aparezca en la claqueta.
     - Versión de assets: `?v=20261130f`.
+126. **Créditos de Diego:** se agregó a Gaby (@gabriacbdo) como cámara 2 en la fila "Cámara", y su nombre también aparece en "Video de entrevistas". Su nombre completo queda pendiente.
