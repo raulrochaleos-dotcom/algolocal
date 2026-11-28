@@ -319,3 +319,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Versión de assets: `?v=20261130f`.
 126. **Créditos de Diego:** se agregó a Gaby (@gabriacbdo) como cámara 2 en la fila "Cámara", y su nombre también aparece en "Video de entrevistas". Su nombre completo queda pendiente.
 127. /servicios: "Qué incluye" ahora es "¿Qué incluye?" en los 4 servicios.
+128. **Caso Diego: "Detrás de cámara" pasó al final, justo antes de los créditos.** Así primero se ve lo que hicimos (documental, proyecto completo, patrocinadores y Proclip) y después cómo lo hicimos.
