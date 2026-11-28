@@ -476,3 +476,14 @@
   font-weight: 600;
   border-bottom: 2px solid var(--brand-green);
 }
+
+.logo-cover--yellow:hover { border-color: var(--brand-yellow); }
+.logo-cover--yellow .logo-cover__cta { border-bottom-color: var(--brand-yellow); }
+
+/* Mientras llega el logotipo del cliente: su nombre en texto */
+.logo-cover__wordmark {
+  font-size: clamp(32px, 6vw, 72px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}

@@ -344,3 +344,9 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Versión de assets: `?v=20261130i`.
 132. **Caso de Toño:** "El reto" y "La idea" van lado a lado en computadora (`.case-duo`, dos columnas) y una debajo de otra en celular. El video con sonido queda debajo, en su banda oscura. Solo el ? final va en azul. Versión de assets: `?v=20261130j`.
 133. **Inicio: se agregó "03 · Cliente · Toño Navarro"** (etiqueta verde), después de Diego. Va como tarjeta blanca con el logotipo (`.logo-cover`), con "Marketing político · San Francisco del Rincón, Gto.", "Toda una vida en 1:30" y "Ver el caso". Regla de Raúl: todos los proyectos van en la página principal, en orden, uno debajo del otro. Versión de assets: `?v=20261130k`.
+134. **Nuevo caso: Regalando Sonrisas** (`/clientes/regalando-sonrisas`), como responsabilidad social.
+    - ALGOLOCAL dona su servicio desde 2023 y 2026 es su cuarta edición. Los textos salen de lo que contó Raúl.
+    - La página tiene: portada, "¿Qué es Regalando Sonrisas?" junto a "Nuestra parte", el video de YouTube (embed youtube-nocookie, lazy) y "De la cartita al regalo" en 4 pasos.
+    - Se agregó en el inicio (04 · Cliente, amarillo), en /proyectos (04), en el sitemap y en llms.txt. "Siguiente proyecto": Toño lleva a Regalando Sonrisas y esta a Maja.
+    - **PENDIENTE: el logotipo.** Por ahora el nombre va en texto en la portada, en la tarjeta del inicio y en /proyectos. La imagen OG es la genérica.
+    - Versión de assets: `?v=20261130l`.

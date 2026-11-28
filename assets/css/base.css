@@ -94,6 +94,10 @@ img {
   color: var(--brand-green);
 }
 
+.label--yellow {
+  color: #B88700; /* amarillo de marca oscurecido para que se lea sobre blanco */
+}
+
 .label--red {
   color: var(--brand-red);
 }

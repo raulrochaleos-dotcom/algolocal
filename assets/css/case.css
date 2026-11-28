@@ -823,3 +823,25 @@
     gap: 80px;
   }
 }
+
+.case-logo-hero__title--text {
+  width: auto;
+  font-size: clamp(40px, 8vw, 96px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+/* Video de YouTube a 16:9 */
+.case-doc__screen--embed iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  border-radius: var(--radius);
+}
+
+@media (min-width: 900px) {
+  .case-work--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
