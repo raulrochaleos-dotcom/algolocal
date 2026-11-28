@@ -33,6 +33,8 @@
   --spot-color: var(--brand-red); /* color del foco bajo el cursor en "DOCUMENTAL" */
   --spot-size: 90px;       /* foco de colores bajo el cursor en "DOCUMENTAL" */
   --font-display-case: "Bebas Neue", "Poppins", sans-serif; /* titulares de caso, inspirados en el deck */
+  --fs-menu: clamp(44px, 8vw, 112px);       /* palabras del menú a pantalla completa */
+  --menu-dur: 0.35s;                         /* aparición del menú */
   --fs-giant: 14.6vw;                        /* "DOCUMENTAL" de borde a borde */
   --fs-views: 32px;   /* reproducciones de los reels: deben destacar */
 

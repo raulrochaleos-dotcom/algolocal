@@ -166,3 +166,17 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 64. **Tríptico: palabras abajo.** "PRE COMPETENCIA", "DURANTE" y "POST COMPETENCIA" pasan a la parte de abajo de cada foto para no tapar las caras. Versión de assets: `?v=20261128b`.
 65. **Tríptico: POST en blanco y negro.** Con `.case-phase--bw` (filtro gris), solo "DURANTE" queda a color. Versión de assets: `?v=20261128c`.
 66. **Tríptico completo en blanco y negro.** "DURANTE" también lleva `.case-phase--bw`. Versión de assets: `?v=20261128d`.
+67. **Menú a pantalla completa (opción B) y 4 subpáginas.** El plan está en `docs/plan/2026-11-27-subpaginas-y-menu.md`.
+    - **Menú:** botón "Menú" fijo arriba a la derecha. Abre una pantalla blanca con Proyectos (rojo), Servicios (verde), Nosotros (azul) y Contacto (amarillo), más el correo y el Instagram. Se cierra con "Cerrar", con Esc o al elegir una opción, y marca la página actual con `aria-current`.
+      - Archivos: `partials/menu.html`, `assets/css/menu.css` e `initMenu()` en main.js.
+      - `scripts/sync-partials.py` copia el menú a todas las páginas, entre marcadores `<!-- partial:menu -->`.
+      - `partials/` queda fuera del deploy (`.vercelignore`).
+    - **Páginas nuevas** (generadas con `scripts/new-page.py`, que arma el head completo de SEO; estilos en `assets/css/pages.css`):
+      - `/proyectos`: Maja y México en el Mundial.
+      - `/servicios`: 4 servicios, cada uno con su caso real.
+      - `/nosotros`: datos confirmados; foto y presentación de Raúl en PENDIENTE.
+      - `/contacto`.
+    - **Barras superiores:** se quitó el "← Volver" de las páginas internas (el isotipo lleva al inicio y el menú hace lo demás).
+    - **SEO:** `sitemap.xml` y `llms.txt` actualizados.
+    - **Sin cambio:** las direcciones `/clientes/…` siguen igual hasta que Raúl decida.
+    - Versión de assets: `?v=20261128e`.

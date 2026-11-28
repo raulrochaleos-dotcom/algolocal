@@ -43,12 +43,13 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261128d">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261128d">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261128d">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261128d">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261128e">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261128e">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261128e">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261128e">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261128e">
   <link rel="preload" href="/assets/fonts/bebas-neue/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/case.css?v=20261128d">
+  <link rel="stylesheet" href="/assets/css/case.css?v=20261128e">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -113,9 +114,29 @@
   }
   </script>
 
-  <script src="/assets/js/main.js?v=20261128d" defer></script>
+  <script src="/assets/js/main.js?v=20261128e" defer></script>
 </head>
 <body>
+
+<!-- partial:menu -->
+  <!-- Menú a pantalla completa. Fuente única: partials/menu.html → scripts/sync-partials.py -->
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+    <span class="menu-toggle__open">Menú</span>
+    <span class="menu-toggle__close">Cerrar</span>
+  </button>
+  <div class="site-menu" id="site-menu" hidden data-menu>
+    <nav class="site-menu__nav" aria-label="Menú principal">
+      <a class="site-menu__link site-menu__link--red" href="/proyectos">Proyectos</a>
+      <a class="site-menu__link site-menu__link--green" href="/servicios">Servicios</a>
+      <a class="site-menu__link site-menu__link--blue" href="/nosotros">Nosotros</a>
+      <a class="site-menu__link site-menu__link--yellow" href="/contacto">Contacto</a>
+    </nav>
+    <div class="site-menu__foot">
+      <a href="mailto:raulrochaleos@algolocal.mx">raulrochaleos@algolocal.mx</a>
+      <a href="https://www.instagram.com/algolocal_/" target="_blank" rel="noopener">Instagram · @algolocal_</a>
+    </div>
+  </div>
+<!-- /partial:menu -->
 
   <nav class="gallery-bar" aria-label="Navegación">
     <a class="gallery-bar__home" href="/" aria-label="ALGOLOCAL, ir al inicio">
@@ -126,7 +147,6 @@
         <span class="dots__dot dots__dot--yellow"></span>
       </span>
     </a>
-    <a class="gallery-bar__back" href="/#diego-rocas-antillon"><span aria-hidden="true">←&nbsp;</span>Volver</a>
   </nav>
 
   <main>

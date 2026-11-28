@@ -1,0 +1,121 @@
+/* ==========================================================================
+   menu.css — Menú a pantalla completa (partials/menu.html)
+   Botón "Menú" fijo arriba a la derecha. Al abrir: pantalla 100 % blanca con
+   4 palabras grandes; cada una lleva el punto de un color de marca
+   (rojo, verde, azul, amarillo: uno por sección, parejo).
+   ========================================================================== */
+
+.menu-toggle {
+  position: fixed;
+  top: 20px;
+  right: var(--gutter);
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  padding: 0 16px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  font: inherit;
+  font-size: var(--fs-small);
+  font-weight: 500;
+  color: var(--color-text);
+  background: var(--color-bg);
+  cursor: pointer;
+}
+
+.menu-toggle:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 3px;
+}
+
+.menu-toggle__close,
+.menu-toggle[aria-expanded="true"] .menu-toggle__open {
+  display: none;
+}
+
+.menu-toggle[aria-expanded="true"] .menu-toggle__close {
+  display: inline;
+}
+
+.site-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 48px;
+  padding: 96px var(--gutter) 48px;
+  background: var(--color-bg);
+  opacity: 0;
+  transition: opacity var(--menu-dur) var(--ease-out);
+}
+
+.site-menu[hidden] {
+  display: none;
+}
+
+.site-menu.is-open {
+  opacity: 1;
+}
+
+.site-menu__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.site-menu__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  align-self: flex-start;
+  font-size: var(--fs-menu);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+}
+
+.site-menu__link::before {
+  content: "";
+  flex: none;
+  width: 0.22em;
+  height: 0.22em;
+  border-radius: 50%;
+  background: var(--link-dot);
+  transition: transform var(--dur-hover) var(--ease-out);
+}
+
+.site-menu__link:hover {
+  color: var(--color-text);
+}
+
+.site-menu__link:hover::before,
+.site-menu__link[aria-current="page"]::before {
+  transform: scale(1.6);
+}
+
+.site-menu__link--red { --link-dot: var(--brand-red); }
+.site-menu__link--green { --link-dot: var(--brand-green); }
+.site-menu__link--blue { --link-dot: var(--brand-blue); }
+.site-menu__link--yellow { --link-dot: var(--brand-yellow); }
+
+.site-menu__foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  font-size: var(--fs-small);
+}
+
+/* Con el menú abierto, la página de atrás no se mueve */
+.has-menu-open {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-menu {
+    transition: none;
+  }
+}

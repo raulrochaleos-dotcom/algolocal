@@ -471,10 +471,3 @@
   align-items: center;
 }
 
-.gallery-bar__back {
-  display: inline-flex;
-  align-items: center;
-  min-height: calc(var(--target-min) + 8px);
-  font-size: var(--fs-small);
-  font-weight: 500;
-}

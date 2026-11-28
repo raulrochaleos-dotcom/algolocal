@@ -232,6 +232,49 @@
     });
   }
 
+  /**
+   * Menú a pantalla completa (partials/menu.html): abrir/cerrar con el botón,
+   * con Esc o al elegir una opción. Marca la página actual y devuelve el foco
+   * al botón al cerrar.
+   */
+  function initMenu() {
+    var toggle = document.querySelector("[data-menu-toggle]");
+    var menu = document.querySelector("[data-menu]");
+    if (!toggle || !menu) return;
+
+    var here = location.pathname.replace(/\.html$/, "").replace(/\/$/, "") || "/";
+    menu.querySelectorAll("a[href^='/']").forEach(function (a) {
+      if (a.getAttribute("href") === here) a.setAttribute("aria-current", "page");
+    });
+
+    function open() {
+      menu.hidden = false;
+      toggle.setAttribute("aria-expanded", "true");
+      document.documentElement.classList.add("has-menu-open");
+      requestAnimationFrame(function () { menu.classList.add("is-open"); });
+      var first = menu.querySelector("a");
+      if (first) first.focus();
+    }
+
+    function close() {
+      menu.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+      document.documentElement.classList.remove("has-menu-open");
+      menu.hidden = true;
+      toggle.focus();
+    }
+
+    toggle.addEventListener("click", function () {
+      if (menu.hidden) { open(); } else { close(); }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !menu.hidden) close();
+    });
+    menu.addEventListener("click", function (e) {
+      if (e.target.closest("a")) close();
+    });
+  }
+
   /** Mantiene el año del pie de página actualizado. */
   function updateYear() {
     var el = document.querySelector("[data-year]");
@@ -239,6 +282,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    initMenu();
     heroShapes();
     respectReducedMotion();
     colorSpotlight();
