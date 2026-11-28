@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261128t">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261128t">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261128t">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261128t">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261128t">
-  <link rel="stylesheet" href="/assets/css/pages.css?v=20261128t">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261128u">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261128u">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261128u">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261128u">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261128u">
+  <link rel="stylesheet" href="/assets/css/pages.css?v=20261128u">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -94,7 +94,7 @@
 }
   </script>
 
-  <script src="/assets/js/main.js?v=20261128t" defer></script>
+  <script src="/assets/js/main.js?v=20261128u" defer></script>
 </head>
 <body>
 
@@ -148,12 +148,12 @@
           </label>
         </div>
 
-        <label class="brief__field">
+        <label class="brief__field brief__q brief__q--red">
           <span class="brief__label">1. Describe tu empresa</span>
           <textarea class="brief__input brief__input--area" name="descripcion" rows="4" placeholder="Qué hacen, a quién le venden y qué te gustaría lograr." required></textarea>
         </label>
 
-        <fieldset class="brief__field brief__choices" data-require-one>
+        <fieldset class="brief__field brief__choices brief__q brief__q--green" data-require-one>
           <legend class="brief__label">2. ¿Qué servicio necesitas? <span class="brief__hint">Puedes elegir varios</span></legend>
           <label class="brief__choice"><input type="checkbox" name="servicios" value="Producción audiovisual"> <span>Producción audiovisual</span></label>
           <label class="brief__choice"><input type="checkbox" name="servicios" value="Fotografía"> <span>Fotografía</span></label>
@@ -163,7 +163,7 @@
           <label class="brief__choice"><input type="checkbox" name="servicios" value="Aún no lo sé"> <span>Aún no lo sé</span></label>
         </fieldset>
 
-        <fieldset class="brief__field brief__choices">
+        <fieldset class="brief__field brief__choices brief__q brief__q--blue">
           <legend class="brief__label">3. Número de trabajadores</legend>
           <label class="brief__choice"><input type="radio" name="trabajadores" value="1 a 10" required> <span>1 a 10</span></label>
           <label class="brief__choice"><input type="radio" name="trabajadores" value="11 a 50"> <span>11 a 50</span></label>
@@ -171,7 +171,7 @@
           <label class="brief__choice"><input type="radio" name="trabajadores" value="Más de 250"> <span>Más de 250</span></label>
         </fieldset>
 
-        <fieldset class="brief__field brief__choices">
+        <fieldset class="brief__field brief__choices brief__q brief__q--yellow">
           <legend class="brief__label">4. Facturación anual (MXN)</legend>
           <label class="brief__choice"><input type="radio" name="facturacion" value="Hasta 1 millón" required> <span>Hasta $1 millón</span></label>
           <label class="brief__choice"><input type="radio" name="facturacion" value="De 1 a 4 millones"> <span>$1 a $4 millones</span></label>

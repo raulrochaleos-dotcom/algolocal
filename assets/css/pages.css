@@ -255,7 +255,8 @@
   flex-direction: column;
   justify-content: center;
   max-width: 720px;
-  margin-top: var(--section-y);
+  margin: var(--section-y) auto 0;
+  text-align: center;
   padding-top: 48px;
   border-top: 1px solid var(--color-line);
 }
@@ -267,7 +268,6 @@
   gap: 8px;
   margin-top: 20px;
   font-style: normal;
-  font-weight: 600;
   font-size: var(--fs-body);
 }
 
@@ -285,7 +285,9 @@
 /* --- /contacto: encuesta breve --- */
 .brief {
   max-width: 720px;
+  margin: 0 auto;
   padding: 120px 0 0;
+  text-align: center;
 }
 
 .brief__title {
@@ -318,7 +320,7 @@
   margin: 0;
   padding: 0;
   font-size: var(--fs-small);
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: 1.5px;
   text-transform: uppercase;
   color: var(--color-text);
@@ -329,11 +331,11 @@
   min-height: var(--target-min);
   padding: 8px 0;
   border: 0;
-  border-bottom: 2px solid var(--color-text);
+  border-bottom: 1px solid var(--color-text);
   border-radius: 0;
   font: inherit;
   font-size: var(--fs-body);
-  font-weight: 600;
+  text-align: center;
   color: var(--color-text);
   background: transparent;
 }
@@ -344,18 +346,20 @@
 }
 
 .brief__input--area {
+  text-align: left;
   resize: vertical;
   line-height: 1.6;
 }
 
 .brief__input:focus-visible {
   outline: none;
-  border-bottom: 2px solid var(--brand-blue);
+  border-bottom: 1px solid var(--q-color, var(--brand-blue));
 }
 
 .brief__choices {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 10px;
 }
 
@@ -364,8 +368,32 @@
   margin-bottom: 4px;
 }
 
+/* Cada pregunta tiene su color de marca: punto junto a la pregunta (en negro)
+   y relleno de la opción elegida */
+.brief__q--red { --q-color: var(--brand-red); }
+.brief__q--green { --q-color: var(--brand-green); }
+.brief__q--blue { --q-color: var(--brand-blue); }
+.brief__q--yellow { --q-color: var(--brand-yellow); --q-ink: var(--color-text); }
+
+.brief__q .brief__label::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 10px;
+  border-radius: 50%;
+  vertical-align: 1px;
+  background: var(--q-color);
+}
+
+/* Centrado: etiqueta con punto, texto de entrada y datos de contacto */
+.brief .label--dot { justify-content: center; }
+.brief .page-lead { margin-inline: auto; }
+.contact-page .contact-page__links { align-items: center; }
+
 .brief__hint {
-  margin-left: 8px;
+  display: block;
+  margin-top: 6px;
   font-weight: 400;
   letter-spacing: 0;
   text-transform: none;
@@ -387,21 +415,20 @@
   align-items: center;
   min-height: var(--target-min);
   padding: 0 18px;
-  border: 2px solid var(--color-text);
+  border: 1px solid var(--color-line);
   border-radius: 999px;
   font-size: var(--fs-small);
-  font-weight: 700;
   transition: background-color var(--dur-hover) var(--ease-out), color var(--dur-hover) var(--ease-out);
 }
 
 .brief__choice:hover span {
-  border-color: var(--color-text);
+  border-color: var(--q-color, var(--color-text));
 }
 
 .brief__choice input:checked + span {
-  border-color: var(--brand-blue);
-  color: var(--color-bg);
-  background: var(--brand-blue);
+  border-color: var(--q-color, var(--brand-blue));
+  color: var(--q-ink, var(--color-bg));
+  background: var(--q-color, var(--brand-blue));
 }
 
 .brief__choice input:focus-visible + span {
@@ -416,7 +443,7 @@
 }
 
 .brief__submit {
-  justify-self: start;
+  justify-self: center;
   min-height: calc(var(--target-min) + 8px);
   padding: 0 32px;
   border: 0;
