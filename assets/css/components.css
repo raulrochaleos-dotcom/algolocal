@@ -70,6 +70,15 @@
   min-height: 900px; /* reserva espacio mientras carga Instagram (evita saltos / CLS) */
 }
 
+/* Texto corto debajo del reel (día, excursión…) */
+.reel__caption {
+  margin: 16px 0 0;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
 /* Celular: los dos reels lado a lado, cada uno a la mitad del ancho */
 @media (max-width: 640px) {
   .reel {

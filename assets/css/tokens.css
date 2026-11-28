@@ -49,6 +49,7 @@
 
   /* Reels verticales: Instagram limita su embed a 540 px de ancho */
   --reel-w: 540px;
+  --reel-w-3: 400px;        /* cada reel cuando van 3 en fila */
 
   /* Layout */
   --container: 1200px;

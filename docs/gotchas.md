@@ -176,3 +176,9 @@
 
 ### 2026-11-27 · Logos de patrocinadores sin archivo original
 - **Solución:** sacarlos de un cuadro 4K del video en que aparecen sobre negro. Recortar, convertir la luminancia en canal alfa y dejarlos en negro de una sola tinta. Para logos en blanco sobre negro, el resultado es limpio.
+
+## Instagram
+
+### 2026-11-27 · Los reels de Instagram no se reproducen solos
+- **Hecho:** el embed oficial de Instagram (blockquote + embed.js → iframe) no acepta autoplay. Agregar atributos o parámetros no hace nada, y al dar clic lleva a Instagram.
+- **Si se quiere autoplay:** usar MP4 propio con `autoplay muted loop playsinline` (o `data-play-on-view`), o Vimeo sin sonido.

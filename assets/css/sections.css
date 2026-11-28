@@ -84,10 +84,38 @@
   gap: 32px;
 }
 
+/* Usuario de Instagram del cliente, debajo del resumen */
+.client__handle {
+  margin: 8px 0 0;
+  font-size: var(--fs-small);
+}
+
+/* Tres reels en una sola fila (computadora). Instagram no deja que el
+   embed mida menos de 326 px, así que cada uno va a --reel-w-3. */
+.client__reels--3 {
+  flex-wrap: nowrap;
+}
+
+.client__reels--3 .reel {
+  flex-basis: var(--reel-w-3);
+}
+
 @media (max-width: 640px) {
   .client__reels {
     flex-wrap: nowrap;
     gap: 8px;
+  }
+
+  /* Responsivo pendiente: por ahora, en celular uno debajo de otro para
+     no salirse de la pantalla (el embed no baja de 326 px) */
+  .client__reels--3 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .client__reels--3 .reel {
+    flex-basis: auto;
+    width: 100%;
   }
 
   .client__reels-wrap {

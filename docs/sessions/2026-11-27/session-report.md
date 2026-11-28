@@ -151,3 +151,12 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Aplasa y P&L: hasta 96 px.
     - WAYFAR: hasta 52 px.
     - Versión de assets: `?v=20261127zz`.
+60. **Nuevo cliente: Moana · Costa Rica** (`#moana`, después de Maja). Cobertura diaria tipo vlog de un viaje en grupo.
+    - **Contenido:** 3 reels de Instagram en fila, en este orden: `DboNCi-JCqD`, `DbvaS_dRpim`, `Dbs0vBzRPp2`. Se reutiliza el componente `.reel` / `.client__reels` de Maja. El modificador `.client__reels--3` pone los 3 en fila con `--reel-w-3: 400px`, porque Instagram no deja que el embed mida menos de 326 px.
+    - **Clases nuevas:** `.reel__caption` (texto bajo cada reel) y `.client__handle` (@moana.hauu).
+    - **Numeración:** Diego pasa a "03 · Cliente".
+    - **PENDIENTE visible:** la descripción y el "Día X · excursión" de cada reel. El brief trae los marcadores sin llenar y no se inventaron.
+    - **Autoplay:** los embeds de Instagram no lo permiten (ni con atributos ni con parámetros). Se avisó a Raúl con alternativas y no se cambió el enfoque sin su visto bueno. Los reels de Maja tampoco se reproducen solos por la misma razón.
+    - **Celular:** responsivo pendiente por instrucción. Por ahora los 3 reels van uno debajo de otro para no salirse de la pantalla.
+    - **llms.txt:** se agregó Moana.
+    - Versión de assets: `?v=20261128a`.

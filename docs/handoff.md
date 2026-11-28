@@ -52,3 +52,12 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Raúl (opcional):** mandar los logos originales en SVG para que se vean más nítidos; hoy salen de cuadros del tráiler. Falta el logo de Proclip, que sigue como texto.
 - **Raúl:** confirmar el título de Diego. El deck de patrocinio dice "Tricampeón nacional (Duplas Pro y Solos Pro)" y el brief del caso dice "bicampeón nacional en duplas". En la página quedó lo del brief.
 - **Raúl:** mandar los nombres completos de quienes aparecen solo con su @ en los créditos del caso Diego (clohdezgoo, gabriacbdo, thehiperion, sofiagtzreyes, usavich_macias, cesarpacheco.g, coachyorch) y el apellido completo de Leo Olvera, si se quiere.
+
+## Cliente Moana · Costa Rica (#moana)
+- **Raúl:** pasar la descripción elegida y el "Día X · excursión" de cada reel. Hoy dice PENDIENTE en el sitio.
+- **Raúl (decidir):** autoplay de los reels. Instagram no lo permite. Hay 3 opciones:
+  - **A:** seguir con Instagram, sin autoplay (así están hoy Maja y Moana).
+  - **B:** subir los 3 videos como MP4 al sitio y reproducirlos solos sin sonido, con un enlace al reel en Instagram.
+  - **C:** subirlos a Vimeo (sin marca) y embeberlos con autoplay sin sonido.
+  B y C sirven también para Maja.
+- **Agente:** responsivo de los 3 reels en celular (quedó pendiente por instrucción).
