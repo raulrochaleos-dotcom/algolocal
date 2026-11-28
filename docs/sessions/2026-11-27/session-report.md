@@ -283,3 +283,8 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Celular: `translateX(6%)` más `margin-inline: auto`.
     - Versión de assets: `?v=20261129t`.
 111. Se quitó de /nosotros la lista "Equipo · Con quién hemos trabajado" (HTML y CSS `.about-team*`). En /contacto, el texto de la pregunta 1 ahora va centrado y el borde de cada opción toma el color de su pregunta (`--q-color`). Versión de assets: `?v=20261129u`.
+112. **Fotos de /nosotros con la misma temperatura de color.** La referencia es la de Raúl: piel con a≈15 y b≈20 en LAB.
+    - Luigi: se le dio más calidez y saturación en medios tonos y piel, se quitó el tinte azul y se subieron un poco los medios. Archivos `-v2-`.
+    - Andrés: un poco más cálido, con la L intacta, así que el rostro queda igual. Archivos `-color3-`.
+    - Medición en la piel después del ajuste: Raúl (14.7, 19.6), Andrés (14.4, 18.9), Luigi (12.9, 18.0).
+    - Versión de assets: `?v=20261129v`.

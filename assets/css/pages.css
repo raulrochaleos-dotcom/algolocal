@@ -230,7 +230,7 @@
 /* Luigi: su foto es más alta que la de Raúl; con este ancho miden lo mismo (≈612 px) */
 /* Luigi: un poco más chico que Raúl (≈85 % de alto) y centrado en la página */
 .about--luigi {
-  --about-shape: url("/assets/img/team/luigi-cardona-perez-silueta-900.png");
+  --about-shape: url("/assets/img/team/luigi-cardona-perez-silueta-v2-900.png");
   --about-photo-w: 392px;
 }
 
@@ -242,7 +242,7 @@
 /* Contorno de cada silueta para que el texto la rodee (computadora) */
 .about--raul { --about-shape: url("/assets/img/team/raul-rocha-leos-silueta-900.png"); }
 .about--andres {
-  --about-shape: url("/assets/img/team/andres-alcala-marquez-silueta-color2-900.png");
+  --about-shape: url("/assets/img/team/andres-alcala-marquez-silueta-color3-900.png");
   /* Su foto es más alta: con este ancho mide lo mismo que la de Raúl (≈612 px) */
   --about-photo-w: 396px;
 }
