@@ -320,3 +320,12 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 126. **Créditos de Diego:** se agregó a Gaby (@gabriacbdo) como cámara 2 en la fila "Cámara", y su nombre también aparece en "Video de entrevistas". Su nombre completo queda pendiente.
 127. /servicios: "Qué incluye" ahora es "¿Qué incluye?" en los 4 servicios.
 128. **Caso Diego: "Detrás de cámara" pasó al final, justo antes de los créditos.** Así primero se ve lo que hicimos (documental, proyecto completo, patrocinadores y Proclip) y después cómo lo hicimos.
+129. **Nuevo caso: Toño Navarro · "Toda una vida en 1:30"** (`/clientes/tono-navarro`).
+    - Es el video de presentación del político de San Francisco del Rincón. Raúl hizo la dirección creativa (preproducción), la dirección en set y la edición. La grabación fue de Difraxion Group.
+    - La idea: Toño frente a sus versiones de 15 y 23 años, creadas con IA a partir de fotos suyas.
+    - Datos de trayectoria tomados de fuentes públicas: Wikipedia, La Silla Rota (22/07 y 22/09/2026) y CEonline.
+    - La página tiene: portada (fotograma del video), El reto, La idea (fotograma con las versiones), El video (mp4 de 720p, 9 MB, con `preload="none"`), Nuestra parte y Créditos.
+    - Imágenes en `assets/img/clients/tono-navarro/`, sin los subtítulos (recortadas), y OG en `og-tono-navarro.jpg`. JSON-LD de tipo VideoObject.
+    - Se agregó a /proyectos (03), al sitemap y a llms.txt. "Siguiente proyecto" de Diego ahora lleva a Toño, y el de Toño a Maja.
+    - Versión de assets: `?v=20261130g`.
+    - Nota: el nombre correcto de la productora es "Difraxion Group" (León, Gto.); Raúl escribió "difeaxion".

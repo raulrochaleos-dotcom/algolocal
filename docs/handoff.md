@@ -78,3 +78,4 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Hechas (B, C, D, F):** "Sigue / Siguiente proyecto" al final de cada página, pie global con "Cotiza tu proyecto" y mini menú (`partials/footer.html`), CTA a media página en Maja y en el tráiler de Diego, y ligas después de enviar la encuesta.
 - **En pausa (A y E):** botón flotante y barra de WhatsApp. Retomar cuando Raúl tenga WhatsApp de negocio.
 - **Raúl:** nombre completo de Gaby (@gabriacbdo), cámara 2 en el caso de Diego.
+- **Raúl:** confirmar que el nombre de la productora es "Difraxion Group" y si va con link a su sitio o a su Instagram. Decidir también si el caso de Toño se muestra en el inicio (hoy solo aparece en /proyectos).
