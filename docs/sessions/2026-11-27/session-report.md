@@ -190,3 +190,9 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Opciones:** se le dieron 3 opciones de tono para elegir.
     - Versión de assets: `?v=20261128j`.
 73. **Raúl confirma la opción A** del texto de /nosotros (la que ya estaba publicada).
+74. **/nosotros: foto sin fondo, texto en azul y franja divisoria.**
+    - **Foto:** se recortó con `rembg` (modelo isnet-general-use) y quedó en PNG con transparencia: 900 px cuantizado a 132 KB, más WebP con alfa en 600, 900 y 1200 px. Los nombres son nuevos para que el caché no muestre la foto anterior.
+    - **Texto:** el bloque de Raúl va en azul ALGOLOCAL (`.about--blue`).
+    - **Franja:** `.page-band` es una franja azul de borde a borde (`--band-h: 24px`) antes del equipo, que después se llenará con Luigi, Andrés y Mayo.
+    - **Higgsfield:** las versiones con bigote y sonrisa (Seedream 5.5 y Nano Banana Pro) no se pueden descargar desde el entorno porque el proxy bloquea los dominios de Higgsfield. Si Raúl elige una, la tiene que mandar.
+    - Versión de assets: `?v=20261128k`.

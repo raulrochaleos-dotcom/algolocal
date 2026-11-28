@@ -183,6 +183,20 @@
   color: var(--color-muted);
 }
 
+/* Texto de la persona en azul ALGOLOCAL */
+.about--blue .about__text,
+.about--blue .about__role,
+.about--blue .label {
+  color: var(--brand-blue);
+}
+
+/* Franja azul de borde a borde para dividir secciones */
+.page-band {
+  height: var(--band-h);
+  margin: var(--section-y) calc(var(--gutter) * -1) 0;
+  background: var(--brand-blue);
+}
+
 .about-team {
   padding-top: var(--section-y);
 }
