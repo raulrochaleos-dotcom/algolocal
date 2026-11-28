@@ -240,7 +240,16 @@
 
 /* Contorno de cada silueta para que el texto la rodee (computadora) */
 .about--raul { --about-shape: url("/assets/img/team/raul-rocha-leos-silueta-900.png"); }
-.about--andres { --about-shape: url("/assets/img/team/andres-alcala-marquez-silueta-color2-900.png"); }
+.about--andres {
+  --about-shape: url("/assets/img/team/andres-alcala-marquez-silueta-color2-900.png");
+  /* Su foto es más alta: con este ancho mide lo mismo que la de Raúl (≈612 px) */
+  --about-photo-w: 396px;
+}
+
+/* Celular: mismo alto que la de Raúl */
+.about--andres .about__photo {
+  max-width: calc(min(480px, 100%) * 0.805);
+}
 
 /* Franja azul de borde a borde para dividir secciones.
    En /nosotros va pegada al final de la foto (sin espacio arriba). */

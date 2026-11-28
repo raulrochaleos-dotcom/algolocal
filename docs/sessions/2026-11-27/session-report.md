@@ -230,3 +230,7 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Versión de assets: `?v=20261128x`.
 91. **Foto de Andrés a color, sin cambiar el rostro.** No se usó la imagen generada por IA, porque altera la cara. Se coloreó a mano en el espacio LAB: la luminosidad (L) es la de la foto original, igual pixel por pixel, y solo se agregó color en piel, cabello y labios con máscaras suaves. Se quitó el fondo con el mismo recorte. Archivos `andres-alcala-marquez-silueta-color-*`; se borraron los `-bn-`. Versión de assets: `?v=20261128y`.
 92. **Foto de Andrés con más color.** Piel más cálida y cabello café, con el rostro igual: la L sigue siendo la original. Archivos `-color2-`, por la caché de imágenes. Versión de assets: `?v=20261128z`.
+93. **La foto de Andrés ahora mide lo mismo de alto que la de Raúl.**
+    - Computadora: `--about-photo-w: 396px` en `.about--andres`, 612 px de alto en las dos.
+    - Celular: el `max-width` es el 80.5 % del de Raúl.
+    - Versión de assets: `?v=20261129a`.
