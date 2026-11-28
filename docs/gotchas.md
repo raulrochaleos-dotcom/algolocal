@@ -204,3 +204,8 @@
 - **Síntoma:** en /servicios, abierto desde Instagram, los círculos salían amontonados arriba, encima del título y del menú.
 - **Causa:** el navegador interno de Instagram no entiende `100svh`. Toda la declaración `height` se descartaba y el espacio medía 0 px, así que la física acomodaba los círculos fuera de su espacio.
 - **Solución:** poner antes una línea con `vh` como respaldo y un `min-height`. Además, el JS no arranca hasta que el espacio tenga tamaño (`measure()` regresa false) y vuelve a medir con ResizeObserver y en `load`. Los círculos están ocultos hasta `.is-ready`.
+
+## Los embeds de Instagram no se ven en las pruebas locales
+- **Síntoma:** en Playwright los reels salen vacíos.
+- **Causa:** el sandbox no tiene acceso a instagram.com.
+- **Solución:** el tamaño de los embeds se calcula con la proporción medida en capturas de Raúl (alto ≈ 1.25 × ancho + 170 px) y lo confirma Raúl en su equipo.

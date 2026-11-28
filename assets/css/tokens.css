@@ -56,7 +56,9 @@
   --fs-client-label: 15px;     /* "01 · Cliente" en el inicio */
 
   /* Reels verticales: Instagram limita su embed a 540 px de ancho */
-  --reel-w: 540px;
+  /* El reel completo (embed + views) cabe en la pantalla: el alto del embed
+     es ≈ 1.25 × ancho + 170 px. Instagram no baja de 326 px de ancho */
+  --reel-w: clamp(326px, calc((100vh - 290px) / 1.25), 540px);
   --reel-w-3: 400px;        /* cada reel cuando van 3 en fila */
 
   /* Layout */

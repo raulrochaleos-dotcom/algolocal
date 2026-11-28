@@ -288,3 +288,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Andrés: un poco más cálido, con la L intacta, así que el rostro queda igual. Archivos `-color3-`.
     - Medición en la piel después del ajuste: Raúl (14.7, 19.6), Andrés (14.4, 18.9), Luigi (12.9, 18.0).
     - Versión de assets: `?v=20261129v`.
+113. **Reels de Maja: caben en la pantalla junto con sus views.** El ancho del reel depende del alto de la pantalla: `--reel-w: clamp(326px, calc((100vh - 290px) / 1.25), 540px)`. El embed mide ≈ 1.25 × ancho + 170 px. El espacio reservado mientras carga se calcula igual. Por ejemplo, en una laptop de 760 px de alto cada reel mide 376 px de ancho (antes 540). Versión de assets: `?v=20261129w`.
