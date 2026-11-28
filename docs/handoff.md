@@ -12,7 +12,7 @@
 
 ## Contenido faltante
 
-- **Confirmar** qué reel es cuál: se asumió que `Df2rn4Xk076` es el del globo (3.1M) y `DftXtqaxIZs` el del stand (1.6M). Las cifras son manuales y hay que actualizarlas a mano en `index.html` (`.reel__views`).
+- **Reels de Maja:** muestran likes con corazón, puestos a mano. Al 28/11/2026: 2,003 en el del globo (`Df2rn4Xk076`) y 1,591 en el del stand (`DftXtqaxIZs`). Hay que actualizarlos a mano en `index.html` (`.reel__views`). Falta confirmar que cada ID corresponde a ese reel.
 
 | # | Pendiente | Quién | Dónde va |
 |---|-----------|-------|----------|
