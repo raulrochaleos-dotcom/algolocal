@@ -182,3 +182,7 @@
 ### 2026-11-27 · Los reels de Instagram no se reproducen solos
 - **Hecho:** el embed oficial de Instagram (blockquote + embed.js → iframe) no acepta autoplay. Agregar atributos o parámetros no hace nada, y al dar clic lleva a Instagram.
 - **Si se quiere autoplay:** usar MP4 propio con `autoplay muted loop playsinline` (o `data-play-on-view`), o Vimeo sin sonido.
+
+### 2026-11-27 · Reemplazar una imagen con el mismo nombre no se ve en el sitio
+- **Causa:** las imágenes se guardan en caché 7 días (`vercel.json`).
+- **Regla:** al cambiar una foto, guardarla con un nombre nuevo y actualizar el HTML.
