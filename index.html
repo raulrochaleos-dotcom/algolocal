@@ -43,11 +43,11 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos (orden: tokens → base → componentes → secciones → portada) ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261127zc">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261127zc">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261127zc">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261127zc">
-  <link rel="stylesheet" href="/assets/css/hero.css?v=20261127zc">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261127zd">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261127zd">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261127zd">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261127zd">
+  <link rel="stylesheet" href="/assets/css/hero.css?v=20261127zd">
 
   <!-- ===== Datos estructurados (schema.org, JSON-LD) ===== -->
   <script type="application/ld+json">
@@ -116,7 +116,7 @@
   }
   </script>
 
-  <script src="/assets/js/main.js?v=20261127zc" defer></script>
+  <script src="/assets/js/main.js?v=20261127zd" defer></script>
 </head>
 <body>
 
@@ -241,8 +241,11 @@
         </div>
       </div>
 
-      <!-- PENDIENTE: foto o teaser de Diego como fondo (<img class="case-cover__media">) -->
       <a class="case-cover" href="/clientes/diego-rocas-antillon" aria-label="Ver el caso México en el Mundial">
+        <video class="case-cover__media" data-play-on-view muted loop playsinline preload="none"
+          poster="/assets/img/clients/diego-rocas-antillon/hero-carrera-1280.jpg" aria-hidden="true">
+          <source src="/assets/video/clients/diego-rocas-antillon/hero-loop-540.mp4" type="video/mp4">
+        </video>
         <span class="case-cover__status">Documental en postproducción</span>
         <span class="case-cover__title">México en el Mundial</span>
         <span class="case-cover__cta">Ver el caso <span aria-hidden="true">→</span></span>

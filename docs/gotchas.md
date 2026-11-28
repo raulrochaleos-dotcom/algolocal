@@ -153,3 +153,11 @@
 ### 2026-11-27 · Un latido en loop se lee como "cargando"
 - **Retro de usuarios:** con los puntos latiendo, la gente se queda esperando y no baja.
 - **Regla:** en la portada, nada de pulsos ni spinners. Movimiento que no sea de espera (figuras) y una señal clara para bajar ("Desliza" + línea).
+
+### 2026-11-27 · Tráiler de 128 MB en 4K
+- **Problema:** un .mov 4K de 55 s pesa 128 MB, demasiado para el repo y para la página.
+- **Solución:** sacar con ffmpeg una versión web y un loop de fondo:
+  - **Versión web:** 720p, CRF 27, AAC a 128k y `+faststart`; queda en unos 13 MB.
+  - **Loop de fondo:** sin audio, 540p y 720p, de unos 3 a 6 MB.
+  - **Carga:** el tráiler con sonido usa `preload="none"`, así que solo se descarga si le dan play.
+  - **Si pesa más de unos 15 MB:** mejor YouTube.

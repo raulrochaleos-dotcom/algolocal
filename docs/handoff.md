@@ -48,11 +48,6 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 
 
 ## Caso "México en el Mundial" (Diego Rocas Antillón)
-- **Raúl:** mandar una foto o teaser de Diego (en Estocolmo o entrenando) para el hero del caso y para la portada del caso en el inicio.
-- **Raúl:** mandar el link del teaser del documental (YouTube o Vimeo).
+- **Opcional (Raúl):** subir el tráiler a YouTube. Hoy va como MP4 de 720p y 13 MB dentro del sitio; con YouTube se vería en mejor calidad y el repo quedaría más ligero.
 - **Raúl:** mandar los logos de Mega Rey, WAYFAR, Suelas Aplasa, PL Grupo Comercial y Proclip, de preferencia en SVG o PNG con fondo transparente. El agente los pasa a una sola tinta (negro).
-- **Agente:** cuando llegue el material, hacer lo siguiente:
-  - Cambiar `robots` a `index, follow`.
-  - Sumar la URL a `sitemap.xml` y `llms.txt`.
-  - Crear la imagen OG de 1200×630.
-  - Quitar los avisos de "PENDIENTE".
+- **Agente:** cuando lleguen los logos, cambiar los nombres de texto por las imágenes en una sola tinta.

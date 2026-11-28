@@ -56,6 +56,15 @@
     - **Indexación:** la página está en `noindex` y fuera de `sitemap.xml` y `llms.txt` hasta que llegue el material.
     - **No se publicaron** montos, contratos ni métricas.
     - Versión de assets: `?v=20261127zc`.
+44. **Tráiler del documental en el caso.** Del .mov 4K de 55 s (128 MB) se sacaron estas piezas:
+    - **Tráiler web:** 720p con sonido, 13 MB, `preload="none"`, en el bloque del documental.
+    - **Loop del hero:** fragmento de 12.5 a 40 s, sin audio. Pesa 3.3 MB en 540p (celular) y 5.6 MB en 720p.
+    - **Fotos fijas:** póster del hero, póster del tráiler y la imagen OG de 1200×630.
+    - **Portada del caso en el inicio:** usa el loop de 540p con `data-play-on-view`.
+    - **Movimiento reducido:** con `respectReducedMotion()` en main.js, el loop se detiene y queda el póster.
+    - **Publicación:** la página pasa a `index, follow` y se agregó a `sitemap.xml` y `llms.txt`, con `VideoObject` como tráiler en el JSON-LD.
+    - **Pendiente:** solo faltan los logos de los patrocinadores.
+    - Versión de assets: `?v=20261127zd`.
 
 ## Decisiones
 

@@ -174,6 +174,18 @@
     videos.forEach(function (v) { observer.observe(v); });
   }
 
+  /**
+   * Si la persona pidió menos movimiento, los videos de fondo en loop
+   * (autoplay) se detienen y se queda su póster.
+   */
+  function respectReducedMotion() {
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.querySelectorAll("video[autoplay]").forEach(function (v) {
+      v.removeAttribute("autoplay");
+      v.pause();
+    });
+  }
+
   /** Mantiene el año del pie de página actualizado. */
   function updateYear() {
     var el = document.querySelector("[data-year]");
@@ -182,6 +194,7 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     heroShapes();
+    respectReducedMotion();
     revealOnScroll();
     lazyLoadInstagram();
     initVideoSound();
