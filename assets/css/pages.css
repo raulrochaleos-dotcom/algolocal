@@ -551,6 +551,15 @@
     padding-left: var(--about-text-right);
   }
 
+  /* Andrés: su foto queda en el centro exacto de la página */
+  .about--andres {
+    padding-right: calc(50% - var(--about-photo-w) * 0.44); /* 0.44: compensa el margen transparente de la izquierda */
+  }
+
+  .about--andres .about__text {
+    padding-left: 6vw;
+  }
+
   /* Sin ancho máximo: el ancho lo marca la silueta (y padding-right) */
   .about__text .about__bio {
     max-width: none;

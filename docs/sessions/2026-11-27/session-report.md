@@ -234,3 +234,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Computadora: `--about-photo-w: 396px` en `.about--andres`, 612 px de alto en las dos.
     - Celular: el `max-width` es el 80.5 % del de Raúl.
     - Versión de assets: `?v=20261129a`.
+94. **Andrés queda en el centro exacto de la página (computadora).** Se usa `padding-right: calc(50% - var(--about-photo-w) * 0.44)`; el 0.44 compensa el 12 % de margen transparente. El texto lleva `padding-left: 6vw`. Versión de assets: `?v=20261129b`.
