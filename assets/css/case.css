@@ -615,38 +615,51 @@
 }
 
 
-/* Celular: el texto ya no se encima en Diego. Arriba van el nombre y el título,
-   en medio la foto (se funde con el negro arriba y abajo) y debajo el texto */
+/* Celular (Diego): la foto ocupa toda la pantalla. El título va hasta arriba,
+   en el negro sobre la cabeza, y el texto en una columna angosta a la
+   izquierda, junto a la cara, sin tocarlo */
 @media (max-width: 899px) {
   .case-hero:has(.case-hero__media--photo) {
     justify-content: flex-start;
-    gap: 16px;
-    padding-top: 96px;
-    padding-bottom: 56px;
+    gap: 14px;
+    padding-top: 84px;
+    padding-bottom: 40px;
   }
 
   .case-hero:has(.case-hero__media--photo)::before {
-    display: none;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 32%),
+      linear-gradient(90deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.35) 42%, rgba(0, 0, 0, 0) 60%);
   }
 
+  /* La foto empieza más abajo: así la cabeza nunca queda debajo del título,
+     ni en pantallas bajitas. Arriba se funde con el negro */
   .case-hero .case-hero__media--photo {
-    position: relative;
-    inset: auto;
-    order: 3;
-    width: auto;
-    height: 62svh;
-    min-height: 380px;
-    margin: -8px calc(var(--gutter) * -1) 0;
-    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 16%, #000 84%, transparent 100%);
-    mask-image: linear-gradient(180deg, transparent 0%, #000 16%, #000 84%, transparent 100%);
+    top: 120px;
+    height: auto;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 90px);
+    mask-image: linear-gradient(180deg, transparent 0, #000 90px);
   }
 
   .case-hero .case-hero__media--photo img {
-    object-position: 66% 22%;
+    object-position: 70% 100%;
   }
 
-  .case-hero:has(.case-hero__media--photo) .case-hero__client { order: 1; }
-  .case-hero:has(.case-hero__media--photo) .case-hero__title { order: 2; }
-  .case-hero:has(.case-hero__media--photo) .case-hero__subtitle { order: 4; }
-  .case-hero:has(.case-hero__media--photo) .case-status { order: 5; }
+  .case-hero:has(.case-hero__media--photo) .case-hero__title {
+    font-size: clamp(50px, 14.5vw, 88px);
+  }
+
+  /* Columna izquierda: termina antes de la cara */
+  .case-hero:has(.case-hero__media--photo) .case-hero__subtitle {
+    max-width: 41%;
+    margin-top: 24px;
+    font-size: 13px;
+  }
+
+  .case-hero:has(.case-hero__media--photo) .case-status {
+    max-width: 44%;
+    padding: 8px 12px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    line-height: 1.3;
+  }
 }
