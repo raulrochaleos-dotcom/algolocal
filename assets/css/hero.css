@@ -117,7 +117,7 @@
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--color-muted);
-  animation: cue-in 0.8s var(--shapes-start) both;
+  animation: cue-in 0.8s var(--cue-start) both;
 }
 
 .hero__cue-line {

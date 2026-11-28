@@ -119,3 +119,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Figuras:** `heroShapes()` ahora cambia los 4 puntos por rondas. En cada ronda cada punto cambia una vez, en un orden al azar (Fisher–Yates), y la ronda nueva no empieza con el último punto de la anterior. Así ningún punto repite hasta que cambiaron todos.
     - **Portada del caso en el inicio:** debajo de "DOCUMENTAL" se agregó "Mundial de HYROX 2026 · Estocolmo" con la bandera de Suecia en SVG (no emoji: en Windows sale como letras).
     - Versión de assets: `?v=20261127zp`.
+53. **Las figuras empiezan al caer los puntos.** `SHAPES_START_MS` pasa a 1600 ms, sin esperar a ALGOLOCAL. "Desliza" sigue a los 5 s con su propio token, `--cue-start`. Versión de assets: `?v=20261127zq`.

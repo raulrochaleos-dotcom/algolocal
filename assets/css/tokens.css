@@ -62,7 +62,7 @@
   --brand-in-start: 1.2s;   /* ALGOLOCAL aparece cuando tocan piso los puntos */
   --brand-in-dur: 3s;       /* difuminado suave y lento */
   --tagline-in-start: 2.2s; /* la descripción, un poco después */
-  --shapes-start: 5s;       /* "Desliza" y las figuras, al final de la entrada */
+  --cue-start: 5s;          /* "Desliza", al final de la entrada (las figuras empiezan antes, al caer los puntos: main.js) */
   --shape-dur: 0.9s;       /* transición de una figura a otra */
   --hero-dot-size: 20px;   /* isotipo de la portada (centrado exacto) */
   --hero-dot-gap: 8px;     /* ≈ 0.41 × diámetro */
