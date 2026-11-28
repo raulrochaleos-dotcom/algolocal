@@ -296,3 +296,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 118. **/nosotros: Andrés y su texto se centran juntos, como bloque.** La columna de texto mide ≈400 px y va junto a la foto, con el mismo margen a cada lado: en 1280 px quedan 246 y 242 px. Antes solo la foto iba centrada. Versión de assets: `?v=20261130b`.
 119. **Bio de Raúl, primer párrafo:** "La respuesta corta: me dedico a conectar." cambió a "Con el tiempo entendí que me dedico a conectar." (opción 1 elegida por Raúl).
 120. **Bio de Raúl, segundo párrafo** (opción C elegida por Raúl): ahora dice "Veo a las personas, las escucho y cuento sus historias con cámara y con estrategia, para que lleguen a donde tienen que llegar." Se quitó "con el equipo que haga falta".
+121. **Bio de Raúl:** "Muchas veces me preguntan a qué me dedico y me congelo. Con el tiempo entendí que me dedico a CONECTAR." "Conectar" va en mayúsculas y en azul (`.about__key`). Versión de assets: `?v=20261130c`.

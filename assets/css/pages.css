@@ -222,6 +222,14 @@
   background: var(--brand-red);
 }
 
+/* Palabra clave dentro de la bio (CONECTAR en la de Raúl): mayúsculas y en el color de la persona */
+.about__key {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--brand-blue);
+}
+
 .about__bio--pending {
   color: var(--color-muted);
   font-style: italic;
