@@ -81,3 +81,4 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Raúl:** confirmar que el nombre de la productora es "Difraxion Group" y si va con link a su sitio o a su Instagram. Decidir también si el caso de Toño se muestra en el inicio (hoy solo aparece en /proyectos).
 - **Regla (Raúl, 28/11):** cada proyecto nuevo se agrega también en la página principal, al final de la lista de clientes, con el siguiente número ("04 · Cliente", etc.) y rotando el color de la etiqueta.
 - **Raúl (opcional):** si consigue el archivo original del logo de Regalando Sonrisas, en PNG o SVG, se cambia el actual, que se sacó de una foto de pantalla. También fotos del evento, si quiere una galería.
+- **Raúl:** confirmar el cargo de Mayo en /nosotros ("Dirección de narrativa y video").

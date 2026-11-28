@@ -360,3 +360,9 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Toño: clip de 12 s en loop, sin sonido y en autoplay (`inicio-loop.mp4`, 1.3 MB, sin subtítulos).
     - Regalando Sonrisas: el video de YouTube embebido con autoplay, sin sonido y en loop.
     - Versión de assets: `?v=20261130o`.
+137. **/nosotros: Ismael Velázquez Frausto, "Mayo", con el verde.**
+    - Va como Andrés: foto a la derecha, texto recargado a la derecha siguiendo su silueta y el bloque centrado.
+    - Su descripción va sin "Soy Mayo". "VIVIR" va en mayúsculas y en verde (`.about__key`), igual que CONECTAR y PRESENTE.
+    - Cargo: "Mayo · Dirección de narrativa y video", tomado de los créditos de Diego (Raúl debe confirmarlo).
+    - Se le quitó el fondo con rembg. Mide 612 px de alto, igual que Raúl.
+    - Versión de assets: `?v=20261130p`.
