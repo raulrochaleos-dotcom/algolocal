@@ -230,6 +230,9 @@
   color: var(--brand-blue);
 }
 
+.about--yellow .about__key { color: var(--brand-yellow); }
+.about--red .about__key { color: var(--brand-red); }
+
 .about__bio--pending {
   color: var(--color-muted);
   font-style: italic;

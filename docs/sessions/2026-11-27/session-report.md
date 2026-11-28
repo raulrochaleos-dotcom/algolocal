@@ -297,3 +297,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 119. **Bio de Raúl, primer párrafo:** "La respuesta corta: me dedico a conectar." cambió a "Con el tiempo entendí que me dedico a conectar." (opción 1 elegida por Raúl).
 120. **Bio de Raúl, segundo párrafo** (opción C elegida por Raúl): ahora dice "Veo a las personas, las escucho y cuento sus historias con cámara y con estrategia, para que lleguen a donde tienen que llegar." Se quitó "con el equipo que haga falta".
 121. **Bio de Raúl:** "Muchas veces me preguntan a qué me dedico y me congelo. Con el tiempo entendí que me dedico a CONECTAR." "Conectar" va en mayúsculas y en azul (`.about__key`). Versión de assets: `?v=20261130c`.
+122. **Precio de la propuesta en /contacto:** ahora dice "$2,550 MXN + IVA", como confirmó Raúl. En la bio de Andrés, "PRESENTE" va en mayúsculas y en amarillo (`.about__key`, que toma el color de cada persona). Versión de assets: `?v=20261130d`.
