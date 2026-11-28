@@ -104,47 +104,7 @@
   font-weight: 500;
 }
 
-/* --- /servicios --- */
-.service-list {
-  display: grid;
-  gap: 56px 40px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.service {
-  padding-top: 20px;
-  border-top: 3px solid var(--service-color);
-}
-
-.service--red { --service-color: var(--brand-red); }
-.service--green { --service-color: var(--brand-green); }
-.service--blue { --service-color: var(--brand-blue); }
-.service--yellow { --service-color: var(--brand-yellow); }
-
-.service__title {
-  margin: 0;
-  font-size: var(--fs-h2);
-  font-weight: 600;
-}
-
-.service__text {
-  margin: 12px 0 0;
-  max-width: 40ch;
-  font-size: var(--fs-body);
-  line-height: 1.6;
-  color: var(--color-muted);
-}
-
-.service__case {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--target-min);
-  margin-top: 8px;
-  font-size: var(--fs-small);
-  font-weight: 500;
-}
+/* --- /servicios: estilos en services.css --- */
 
 /* --- /nosotros --- */
 .about {
@@ -507,9 +467,6 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .service-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 
   .brief__row {
     grid-template-columns: repeat(2, minmax(0, 1fr));

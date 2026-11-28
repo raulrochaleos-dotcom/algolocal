@@ -240,3 +240,8 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 97. **Reels de Maja: vuelven las reproducciones y se agregan los likes correctos.** Raúl confirmó el orden. Debajo de las reproducciones va una línea más chica con corazón: 875 likes en el globo y 983 en el stand, según el embed de Instagram. Los 2,003 y 1,591 eran de otros reels. Versión de assets: `?v=20261129e`.
 98. **Likes de los reels según la app de Instagram.** Raúl aclaró que el reel del fuego es el del globo y que el de Jorge es el del stand. Quedan 2,003 y 1,591 likes. El embed muestra 875 y 983, cifras distintas a las de la app.
 99. **Se quitaron los likes de los reels** a pedido de Raúl. Quedan solo las reproducciones (3.1M y 1.6M). Versión de assets: `?v=20261129f`.
+100. **La propuesta de Servicios ya es /servicios.** Raúl la aprobó ("Actualízalo").
+    - `servicios.html` se regeneró con `new-page.py`: indexable, con canonical a /servicios y con `services.css`.
+    - Se borró `servicios-propuesta.html` y quedó una redirección 301 de /servicios-propuesta a /servicios en `vercel.json`.
+    - Se quitaron de `pages.css` los estilos viejos `.service*` y se actualizó llms.txt.
+    - Versión de assets: `?v=20261129g`.

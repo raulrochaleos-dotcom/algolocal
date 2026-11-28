@@ -6,7 +6,7 @@
 
   <!-- ===== SEO básico ===== -->
   <title>Servicios — ALGOLOCAL</title>
-  <meta name="description" content="Servicios de ALGOLOCAL en León, Gto.: producción audiovisual, documental, contenido para redes y proyectos completos con estrategia y patrocinios.">
+  <meta name="description" content="Estrategia de marketing, producción audiovisual y fotografía, documental y contenido para redes. Cuatro formas de contar lo que haces, desde León, Guanajuato.">
   <link rel="canonical" href="https://algolocal.mx/servicios">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#FFFFFF">
@@ -17,7 +17,7 @@
   <meta property="og:locale" content="es_MX">
   <meta property="og:url" content="https://algolocal.mx/servicios">
   <meta property="og:title" content="Servicios — ALGOLOCAL">
-  <meta property="og:description" content="Servicios de ALGOLOCAL en León, Gto.: producción audiovisual, documental, contenido para redes y proyectos completos con estrategia y patrocinios.">
+  <meta property="og:description" content="Estrategia de marketing, producción audiovisual y fotografía, documental y contenido para redes. Cuatro formas de contar lo que haces, desde León, Guanajuato.">
   <meta property="og:image" content="https://algolocal.mx/assets/img/og/og-default.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
   <!-- ===== X / Twitter Cards ===== -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Servicios — ALGOLOCAL">
-  <meta name="twitter:description" content="Servicios de ALGOLOCAL en León, Gto.: producción audiovisual, documental, contenido para redes y proyectos completos con estrategia y patrocinios.">
+  <meta name="twitter:description" content="Estrategia de marketing, producción audiovisual y fotografía, documental y contenido para redes. Cuatro formas de contar lo que haces, desde León, Guanajuato.">
   <meta name="twitter:image" content="https://algolocal.mx/assets/img/og/og-default.png">
   <meta name="twitter:image:alt" content="Isotipo de ALGOLOCAL: cuatro círculos rojo, verde, azul y amarillo sobre fondo blanco.">
 
@@ -43,12 +43,13 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261129f">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261129f">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261129f">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261129f">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261129f">
-  <link rel="stylesheet" href="/assets/css/pages.css?v=20261129f">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261129g">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261129g">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261129g">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261129g">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261129g">
+  <link rel="stylesheet" href="/assets/css/pages.css?v=20261129g">
+  <link rel="stylesheet" href="/assets/css/services.css?v=20261129g">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -60,7 +61,7 @@
       "@id": "https://algolocal.mx/servicios#webpage",
       "url": "https://algolocal.mx/servicios",
       "name": "Servicios — ALGOLOCAL",
-      "description": "Servicios de ALGOLOCAL en León, Gto.: producción audiovisual, documental, contenido para redes y proyectos completos con estrategia y patrocinios.",
+      "description": "Estrategia de marketing, producción audiovisual y fotografía, documental y contenido para redes. Cuatro formas de contar lo que haces, desde León, Guanajuato.",
       "inLanguage": "es-MX",
       "isPartOf": {
         "@id": "https://algolocal.mx/#website"
@@ -94,7 +95,7 @@
 }
   </script>
 
-  <script src="/assets/js/main.js?v=20261129f" defer></script>
+  <script src="/assets/js/main.js?v=20261129g" defer></script>
 </head>
 <body>
 
@@ -130,34 +131,167 @@
   </nav>
 
   <main class="page">
-    <header class="page-head">
+    <!-- 1. Portada: el isotipo es el mapa de servicios -->
+    <header class="svc-hero">
       <p class="label label--dot label--dot-green">Servicios</p>
-      <h1 class="page-title">Servicios</h1>
-      <p class="page-lead">Producción audiovisual y marketing, de la idea a la publicación.</p>
+      <h1 class="svc-hero__title">Cuatro círculos.<br>Cuatro formas de contar lo que haces.</h1>
+      <nav class="svc-map" aria-label="Servicios">
+        <a class="svc-map__item svc-map__item--red" href="#estrategia">
+          <span class="svc-map__dot" aria-hidden="true"></span>
+          <span class="svc-map__name">01 · Estrategia de marketing</span>
+        </a>
+        <a class="svc-map__item svc-map__item--green" href="#produccion">
+          <span class="svc-map__dot" aria-hidden="true"></span>
+          <span class="svc-map__name">02 · Producción y fotografía</span>
+        </a>
+        <a class="svc-map__item svc-map__item--blue" href="#documental">
+          <span class="svc-map__dot" aria-hidden="true"></span>
+          <span class="svc-map__name">03 · Documental</span>
+        </a>
+        <a class="svc-map__item svc-map__item--yellow" href="#redes">
+          <span class="svc-map__dot" aria-hidden="true"></span>
+          <span class="svc-map__name">04 · Contenido para redes</span>
+        </a>
+      </nav>
+      <p class="svc-hero__hint">Toca un círculo</p>
     </header>
 
-    <ul class="service-list">
-      <li class="service service--red">
-        <h2 class="service__title">Producción audiovisual</h2>
-        <p class="service__text">Comerciales, reels y fotografía para marcas.</p>
-        <a class="service__case" href="/#maja">Caso: Maja Sportswear <span aria-hidden="true">→</span></a>
-      </li>
-      <li class="service service--green">
-        <h2 class="service__title">Documental</h2>
-        <p class="service__text">Historias reales contadas con estilo cinematográfico, con entrevistas y seguimiento.</p>
-        <a class="service__case" href="/clientes/diego-rocas-antillon">Caso: México en el Mundial <span aria-hidden="true">→</span></a>
-      </li>
-      <li class="service service--blue">
-        <h2 class="service__title">Contenido para redes</h2>
-        <p class="service__text">Reels, fotografía y piezas semanales pensadas para publicarse.</p>
-        <a class="service__case" href="/clientes/diego-rocas-antillon">Caso: México en el Mundial <span aria-hidden="true">→</span></a>
-      </li>
-      <li class="service service--yellow">
-        <h2 class="service__title">Proyectos completos</h2>
-        <p class="service__text">Estrategia, patrocinios, producción y dirección creativa en un solo equipo.</p>
-        <a class="service__case" href="/clientes/diego-rocas-antillon">Caso: México en el Mundial <span aria-hidden="true">→</span></a>
-      </li>
-    </ul>
+    <!-- 2.1 Estrategia de marketing (principal) -->
+    <section class="svc svc--red" id="estrategia" aria-labelledby="svc-1">
+      <div class="svc__text reveal">
+        <p class="svc__num"><span class="svc__shape svc__shape--diamond" aria-hidden="true"></span>01 · Estrategia de marketing</p>
+        <h2 class="svc__question" id="svc-1">¿Tu marca tiene algo que decir, pero no sabe cómo?</h2>
+        <p class="svc__answer">Antes de prender la cámara definimos qué contar, a quién y por qué. La estrategia es el guion de todo lo demás.</p>
+        <h3 class="svc__includes-title">Qué incluye</h3>
+        <ul class="svc__includes">
+          <li>Diagnóstico de tu marca y de cómo comunica hoy</li>
+          <li>Mensaje principal y orden de los contenidos</li>
+          <li>Moodboard: tono, atmósfera y estética</li>
+          <li>Plan y calendario de publicación</li>
+          <li>Dirección creativa de principio a fin</li>
+        </ul>
+        <a class="svc__case" href="/clientes/diego-rocas-antillon">Caso: México en el Mundial <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="svc__media svc__media--board reveal">
+        <img src="/assets/img/clients/diego-rocas-antillon/hagamos-historia-1240.webp" alt="Diego Rocas Antillón sentado en el gimnasio, entre máquinas de entrenamiento." width="1240" height="827" loading="lazy" decoding="async">
+        <figcaption class="svc__logos">
+          <span class="svc__logos-label">Un proyecto que sumó patrocinadores</span>
+          <img src="/assets/img/clients/diego-rocas-antillon/sponsors/megarey.png" alt="Mega Rey" loading="lazy" decoding="async">
+          <img src="/assets/img/clients/diego-rocas-antillon/sponsors/wayfar.png" alt="WAYFAR" loading="lazy" decoding="async">
+          <img src="/assets/img/clients/diego-rocas-antillon/sponsors/suelas-aplasa.png" alt="Suelas Aplasa" loading="lazy" decoding="async">
+          <img src="/assets/img/clients/diego-rocas-antillon/sponsors/pl-grupo-comercial.png" alt="PL Grupo Comercial" loading="lazy" decoding="async">
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 2.2 Producción audiovisual y fotografía -->
+    <section class="svc svc--green svc--flip" id="produccion" aria-labelledby="svc-2">
+      <div class="svc__text reveal">
+        <p class="svc__num"><span class="svc__shape svc__shape--square" aria-hidden="true"></span>02 · Producción audiovisual y fotografía</p>
+        <h2 class="svc__question" id="svc-2">¿Quieres que tu marca se vea como se siente?</h2>
+        <p class="svc__answer">Comerciales, video campaña y fotografía. Dirigimos en set y cuidamos cada cuadro hasta la entrega final.</p>
+        <h3 class="svc__includes-title">Qué incluye</h3>
+        <ul class="svc__includes">
+          <li>Video campaña y comerciales</li>
+          <li>Fotografía de marca, producto y evento</li>
+          <li>Scouting de locaciones y selección de talento</li>
+          <li>Dirección de talento en rodaje</li>
+          <li>Edición y postproducción</li>
+        </ul>
+        <a class="svc__case" href="/clientes/maja/fotos">Caso: Maja Sportswear <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="svc__media svc__media--stack reveal">
+        <img class="svc__img-main" src="/assets/img/clients/maja/maja-04-vuelo-1280.webp" alt="Globo de MAJA Sportswear visto desde abajo, en pleno vuelo, sobre cielo azul." width="1280" height="720" loading="lazy" decoding="async">
+        <img class="svc__img-small" src="/assets/img/clients/maja/maja-15-canasta-retrato-800.webp" alt="Retrato dentro de la canasta del globo de MAJA Sportswear." width="800" height="1205" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <!-- 2.3 Documental -->
+    <section class="svc svc--blue" id="documental" aria-labelledby="svc-3">
+      <div class="svc__text reveal">
+        <p class="svc__num"><span class="svc__shape svc__shape--play" aria-hidden="true"></span>03 · Documental</p>
+        <h2 class="svc__question" id="svc-3">¿Hay una historia detrás de lo que haces?</h2>
+        <p class="svc__answer">Seguimiento real, entrevistas y estilo cinematográfico. Contamos el antes, el durante y el después.</p>
+        <h3 class="svc__includes-title">Qué incluye</h3>
+        <ul class="svc__includes">
+          <li>Investigación y estructura narrativa</li>
+          <li>Seguimiento en campo, aquí o fuera del país</li>
+          <li>Entrevistas</li>
+          <li>Tráiler y cortes para redes</li>
+          <li>Documental completo o serie</li>
+        </ul>
+        <a class="svc__case" href="/clientes/diego-rocas-antillon">Caso: Diego Rocas Antillón en Estocolmo <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="svc__media svc__media--film reveal">
+        <video data-play-on-view muted loop playsinline preload="none" width="960" height="540"
+          poster="/assets/img/clients/diego-rocas-antillon/hero-carrera-1280.jpg" aria-hidden="true">
+          <source src="/assets/video/clients/diego-rocas-antillon/hero-loop-540.mp4" type="video/mp4">
+        </video>
+        <span class="svc__rec" aria-hidden="true">REC</span>
+      </div>
+    </section>
+
+    <!-- 2.4 Contenido para redes -->
+    <section class="svc svc--yellow svc--flip" id="redes" aria-labelledby="svc-4">
+      <div class="svc__text reveal">
+        <p class="svc__num"><span class="svc__shape svc__shape--hexagon" aria-hidden="true"></span>04 · Contenido para redes</p>
+        <h2 class="svc__question" id="svc-4">¿Publicas solo por publicar?</h2>
+        <p class="svc__answer">Reels verticales y fotos pensados para el feed, con un plan detrás y la constancia que piden las redes.</p>
+        <h3 class="svc__includes-title">Qué incluye</h3>
+        <ul class="svc__includes">
+          <li>Reels verticales</li>
+          <li>Reels cortos tipo pop-up</li>
+          <li>Cobertura de eventos</li>
+          <li>Fotos listas para publicar</li>
+          <li>Entregas semanales o mensuales</li>
+        </ul>
+        <a class="svc__case" href="/#maja">Caso: los reels de Maja <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="svc__media svc__media--phones reveal">
+        <img src="/assets/img/clients/maja/maja-10-retrato-stand-800.webp" alt="Retrato en el stand de MAJA Sportswear." width="800" height="1200" loading="lazy" decoding="async">
+        <img src="/assets/img/clients/maja/maja-23-silueta-800.webp" alt="Silueta frente al globo de MAJA Sportswear." width="800" height="1206" loading="lazy" decoding="async">
+        <img src="/assets/img/clients/maja/maja-24-contraluz-800.webp" alt="Toma a contraluz del globo de MAJA Sportswear." width="800" height="1200" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <!-- 3. Cómo trabajamos -->
+    <section class="svc-process" aria-labelledby="process-title">
+      <h2 class="svc-process__title" id="process-title">Cómo trabajamos</h2>
+      <ol class="svc-process__steps">
+        <li class="svc-process__step svc-process__step--red">
+          <span class="svc-process__dot" aria-hidden="true"></span>
+          <h3>Escuchamos</h3>
+          <p>Una junta para entender tu marca, tu público y lo que quieres lograr.</p>
+        </li>
+        <li class="svc-process__step svc-process__step--green">
+          <span class="svc-process__dot" aria-hidden="true"></span>
+          <h3>Pensamos</h3>
+          <p>Concepto, guion, moodboard, locaciones y talento. Todo se decide antes de grabar.</p>
+        </li>
+        <li class="svc-process__step svc-process__step--blue">
+          <span class="svc-process__dot" aria-hidden="true"></span>
+          <h3>Filmamos</h3>
+          <p>Dirección en set y decisiones creativas en tiempo real.</p>
+        </li>
+        <li class="svc-process__step svc-process__step--yellow">
+          <span class="svc-process__dot" aria-hidden="true"></span>
+          <h3>Pulimos y publicamos</h3>
+          <p>Edición, revisión contigo y entrega lista para publicarse.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 4. Cierre: cada círculo abre la encuesta con su servicio marcado -->
+    <section class="svc-pick" aria-labelledby="pick-title">
+      <h2 class="svc-pick__title" id="pick-title">¿Cuál es tu círculo?</h2>
+      <div class="svc-pick__dots">
+        <a class="svc-pick__dot svc-pick__dot--red" href="/contacto?servicio=Estrategia%20de%20marketing"><span class="svc-pick__name">Estrategia de marketing</span></a>
+        <a class="svc-pick__dot svc-pick__dot--green" href="/contacto?servicio=Producci%C3%B3n%20audiovisual"><span class="svc-pick__name">Producción audiovisual</span></a>
+        <a class="svc-pick__dot svc-pick__dot--blue" href="/contacto?servicio=Documental"><span class="svc-pick__name">Documental</span></a>
+        <a class="svc-pick__dot svc-pick__dot--yellow" href="/contacto?servicio=Contenido%20para%20redes"><span class="svc-pick__name">Contenido para redes</span></a>
+      </div>
+      <a class="svc-pick__unsure" href="/contacto?servicio=A%C3%BAn%20no%20lo%20s%C3%A9">¿Todavía no sabes? Cuéntanos y lo vemos juntos <span aria-hidden="true">→</span></a>
+    </section>
   </main>
 
   <footer class="contact" id="contacto">

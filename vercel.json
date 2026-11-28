@@ -11,6 +11,11 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/servicios-propuesta",
+      "destination": "/servicios",
+      "permanent": true
     }
   ],
   "headers": [

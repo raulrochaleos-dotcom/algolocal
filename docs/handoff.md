@@ -71,6 +71,3 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Raúl (decidir):** la encuesta de /contacto hoy abre el correo de quien la llena. Si quieres que llegue sola, sin abrir el correo, hay que conectar un servicio de formularios (por ejemplo, Formspree, con plan gratis). Te explico paso a paso cuando lo decidas.
 
 - **Raúl:** confirmar que `contacto@algolocal.mx` existe en Google Workspace y recibe correo (como buzón, alias o grupo). La encuesta de /contacto y todos los links del sitio ya apuntan ahí.
-
-## Servicios: propuesta nueva
-- **Raúl:** revisar `/servicios-propuesta`. Si la aprueba, el agente la pasa a `/servicios`, quita el `noindex` y borra la vista previa.
