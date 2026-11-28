@@ -378,6 +378,11 @@
   opacity: 0.8;
 }
 
+/* Foto en blanco y negro (solo "DURANTE" queda a color) */
+.case-phase--bw .case-phase__media img {
+  filter: grayscale(1);
+}
+
 /* La palabra va abajo para no tapar las caras */
 .case-phase__word {
   position: absolute;
