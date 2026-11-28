@@ -29,7 +29,7 @@
   --fs-lead: clamp(15px, 1.3vw, 18px);      /* texto de apoyo en páginas de caso */
   --fs-headline: clamp(30px, 4.6vw, 60px);  /* titulares de sección en páginas de caso */
   --fs-display: clamp(52px, 10vw, 144px);   /* título principal de un caso (cinematográfico) */
-  --fs-cover-event: clamp(22px, 4.6vw, 72px); /* "Mundial de HYROX 2026 · Estocolmo" (grande) */
+  --fs-cover-event: clamp(15px, 2.3vw, 34px); /* "Mundial de HYROX 2026 · Estocolmo" */
   --spot-color: var(--brand-red); /* color del foco bajo el cursor en "DOCUMENTAL" */
   --spot-size: 90px;       /* foco de colores bajo el cursor en "DOCUMENTAL" */
   --font-display-case: "Bebas Neue", "Poppins", sans-serif; /* titulares de caso, inspirados en el deck */

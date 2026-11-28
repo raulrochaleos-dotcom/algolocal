@@ -266,17 +266,21 @@
 
 /* Debajo de "DOCUMENTAL": el evento y la bandera de Suecia */
 .case-cover__event {
-  align-self: center; /* centrado en la pantalla */
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
+  position: relative;
+  align-self: center; /* centrado en la pantalla: el texto, sin contar la bandera */
+  margin-top: -10px;  /* pegadito a "DOCUMENTAL" */
   font-size: var(--fs-cover-event);
   font-weight: 600;
   letter-spacing: 0.01em;
+  text-align: center;
 }
 
+/* La bandera cuelga a la derecha, fuera del centrado */
 .case-cover__flag {
-  flex: none;
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 0.4em);
+  translate: 0 -50%;
   display: block;
   width: auto;
   height: 0.8em;
