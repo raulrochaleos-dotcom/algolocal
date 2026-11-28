@@ -614,3 +614,39 @@
   }
 }
 
+
+/* Celular: el texto ya no se encima en Diego. Arriba van el nombre y el título,
+   en medio la foto (se funde con el negro arriba y abajo) y debajo el texto */
+@media (max-width: 899px) {
+  .case-hero:has(.case-hero__media--photo) {
+    justify-content: flex-start;
+    gap: 16px;
+    padding-top: 96px;
+    padding-bottom: 56px;
+  }
+
+  .case-hero:has(.case-hero__media--photo)::before {
+    display: none;
+  }
+
+  .case-hero .case-hero__media--photo {
+    position: relative;
+    inset: auto;
+    order: 3;
+    width: auto;
+    height: 62svh;
+    min-height: 380px;
+    margin: -8px calc(var(--gutter) * -1) 0;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 16%, #000 84%, transparent 100%);
+    mask-image: linear-gradient(180deg, transparent 0%, #000 16%, #000 84%, transparent 100%);
+  }
+
+  .case-hero .case-hero__media--photo img {
+    object-position: 66% 22%;
+  }
+
+  .case-hero:has(.case-hero__media--photo) .case-hero__client { order: 1; }
+  .case-hero:has(.case-hero__media--photo) .case-hero__title { order: 2; }
+  .case-hero:has(.case-hero__media--photo) .case-hero__subtitle { order: 4; }
+  .case-hero:has(.case-hero__media--photo) .case-status { order: 5; }
+}

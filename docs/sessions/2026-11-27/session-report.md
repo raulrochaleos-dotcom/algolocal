@@ -262,3 +262,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - El texto de entrada ahora dice "Cinco preguntas rápidas…".
     - Al enviar, la encuesta se oculta y aparece un mensaje de lista de espera: se revisa la propuesta, después llega un correo para agendar Google Meet, y la elaboración de la propuesta cuesta $2,550 MXN. También recuerda darle enviar al correo que se abrió.
     - Versión de assets: `?v=20261129n`.
+106. **Portada de Diego en celular: el texto ya no toca al sujeto.** El orden ahora es nombre y título arriba, la foto en medio (fundida en negro arriba y abajo con mask-image) y el texto y la etiqueta abajo. Se quitó el degradado que iba encima de la foto. La versión de computadora no cambió. Versión de assets: `?v=20261129o`.
