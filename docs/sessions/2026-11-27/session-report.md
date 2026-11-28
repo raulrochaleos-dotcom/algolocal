@@ -181,3 +181,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Sin cambio:** las direcciones `/clientes/…` siguen igual hasta que Raúl decida.
     - Versión de assets: `?v=20261128e`.
 68. **Menú abierto: azul, letras blancas y centrado.** Fondo `--brand-blue`, palabras y pie en blanco, todo centrado. El punto azul (Nosotros) lleva un aro blanco para verse. "Cerrar" va blanco sobre el azul. Versión de assets: `?v=20261128f`.
+69. **Corrección:** Raúl se refería al botón, no al menú abierto. El menú abierto regresa a blanco con letras negras alineadas a la izquierda. El botón "Menú" / "Cerrar" va arriba al centro, azul ALGOLOCAL con letras blancas. Versión de assets: `?v=20261128g`.
