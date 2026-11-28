@@ -201,3 +201,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Detalle técnico:** la imagen tiene que ser la que flota (`figure` y `picture` con `display: contents`). Si flota el `figure`, Chrome no aplica el contorno y el texto queda en línea recta.
     - **Celular:** sin cambio, el texto va arriba y la foto abajo.
     - Versión de assets: `?v=20261128n`.
+77. **/nosotros: foto más al centro y texto sin encimarse en el brazo.** El PNG nuevo (`raul-rocha-leos-silueta-*`) lleva un 12 % de margen transparente a la derecha. Así el `shape-margin` (40 px) tiene espacio dentro de la caja de la imagen y el texto se separa del brazo; antes el contorno se cortaba en la orilla de la foto y el texto tocaba el brazo. La foto se corre `--about-shift: 20vw`. Versión de assets: `?v=20261128o`.

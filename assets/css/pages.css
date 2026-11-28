@@ -287,7 +287,7 @@
   .about__photo img {
     float: left;
     width: var(--about-photo-w);
-    shape-outside: url("/assets/img/team/raul-rocha-leos-sin-fondo-900.png");
+    shape-outside: url("/assets/img/team/raul-rocha-leos-silueta-900.png");
     shape-image-threshold: 0.4;
     shape-margin: var(--about-shape-gap);
   }
