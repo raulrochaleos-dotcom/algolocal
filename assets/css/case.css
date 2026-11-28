@@ -5,6 +5,46 @@
    cada bloque lleva un acento distinto (punto o línea), nunca dos rojos juntos.
    ========================================================================== */
 
+/* Bebas Neue (SIL OFL), alojada en el sitio: assets/fonts/bebas-neue/ */
+@font-face {
+  font-family: "Bebas Neue";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/bebas-neue/bebas-neue-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Bebas Neue";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/bebas-neue/bebas-neue-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* --- Letra de titulares grandes (condensada, como en el deck de patrocinio) --- */
+.case-display {
+  font-family: var(--font-display-case);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+/* Palabra con solo contorno (como "ANTILLÓN" en el deck) */
+.case-name__outline,
+.case-date__month {
+  color: transparent;
+  -webkit-text-stroke: var(--stroke-w, 1.5px) var(--stroke-color, var(--color-text));
+}
+
+.case-date__month {
+  --stroke-color: var(--color-bg);
+  --stroke-w: 2px;
+}
+
 /* --- Acentos de color (punto o línea) --- */
 .case-accent--red { --accent: var(--brand-red); }
 .case-accent--green { --accent: var(--brand-green); }
@@ -75,11 +115,12 @@
 
 .case-hero__title {
   margin: 0;
-  max-width: 12ch;
-  font-size: var(--fs-display);
-  font-weight: 700;
-  line-height: 0.95;
-  letter-spacing: -0.02em;
+  max-width: 10ch;
+  font-family: var(--font-display-case);
+  font-size: calc(var(--fs-display) * 1.25);
+  font-weight: 400;
+  line-height: 0.88;
+  text-transform: uppercase;
 }
 
 .case-hero__subtitle {
@@ -160,6 +201,111 @@
   aspect-ratio: 3 / 2;
 }
 
+/* Nombre del atleta: "DIEGO ROCAS" sólido + "ANTILLÓN" en contorno */
+.case-name {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 40px;
+  font-family: var(--font-display-case);
+  font-size: calc(var(--fs-headline) * 1.6);
+  line-height: 0.9;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+/* --- México en alto: foto a todo lo ancho con titular gigante --- */
+.case-banner,
+.case-date {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  color: var(--color-bg);
+  background: var(--color-text);
+}
+
+.case-banner__media,
+.case-date__media,
+.case-cta__media {
+  position: absolute;
+  inset: 0;
+}
+
+.case-banner__media img,
+.case-date__media img,
+.case-cta__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* En pantallas angostas la bandera (a la izquierda) no debe quedar fuera */
+.case-banner__media img {
+  object-position: 18% 50%;
+}
+
+.case-banner__title {
+  position: absolute;
+  right: var(--gutter);
+  top: 8vh;
+  margin: 0;
+  font-size: clamp(72px, 15vw, 240px);
+  text-align: right;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* --- La cita: 18 de junio --- */
+.case-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: var(--section-y) var(--gutter);
+  text-align: center;
+}
+
+.case-date__media img {
+  opacity: 0.35;
+}
+
+.case-date > :not(.case-date__media) {
+  position: relative;
+}
+
+.case-date .label {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.case-date__title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+}
+
+.case-date__day {
+  font-size: clamp(110px, 18vw, 260px);
+}
+
+.case-date__month {
+  font-size: clamp(90px, 16vw, 230px);
+}
+
+.case-date__place {
+  margin: 8px 0 0;
+  font-size: var(--fs-lead);
+  font-weight: 600;
+}
+
+.case-date__event {
+  margin: 0;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+
 /* --- 3. Documental (bloque principal) --- */
 .case-doc {
   color: var(--color-bg);
@@ -200,27 +346,49 @@
   color: rgba(255, 255, 255, 0.5);
 }
 
-.case-doc__points {
+
+
+
+
+/* Tríptico pre / durante / post competencia (como en el deck) */
+.case-phases {
   display: grid;
   gap: 32px;
-  margin: 56px 0 0;
+  margin: 64px 0 0;
   padding: 0;
   list-style: none;
 }
 
-.case-doc__point {
-  padding-top: 16px;
-  border-top: 2px solid var(--accent);
-}
-
-.case-doc__point-title {
+.case-phase__media {
+  position: relative;
   margin: 0;
-  font-size: var(--fs-h3);
-  font-weight: 600;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-bottom: 3px solid var(--accent);
+  background: #1A1A1A;
 }
 
-.case-doc__point-text {
-  margin: 8px 0 0;
+.case-phase__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+}
+
+.case-phase__word {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  top: 20px;
+  margin: 0;
+  font-size: clamp(56px, 5.4vw, 92px);
+  color: var(--color-bg);
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
+}
+
+.case-phase__text {
+  margin: 16px 0 0;
   font-size: var(--fs-body);
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.75);
@@ -289,18 +457,22 @@
   display: block;
   width: auto;
   max-width: 100%;
-  height: var(--logo-h, 40px);
+  height: var(--logo-h, 34px);
+}
+
+.case-logo--tall img {
+  --logo-h: 64px;
 }
 
 .case-logo--main img {
-  --logo-h: 96px;
+  --logo-h: clamp(140px, 16vw, 220px);
 }
 
 .case-sponsors__row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 24px 56px;
+  gap: 32px 72px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -350,6 +522,36 @@
   background: var(--color-text);
 }
 
+/* CTA sobre la foto "Hagamos historia" */
+.case-cta--photo {
+  position: relative;
+  overflow: hidden;
+  color: var(--color-bg);
+  background: var(--color-text);
+}
+
+.case-cta--photo .case-cta__media img {
+  opacity: 0.4;
+}
+
+.case-cta--photo > :not(.case-cta__media) {
+  position: relative;
+}
+
+.case-cta--photo a:not(.case-cta__link),
+.case-cta--photo .contact__legal {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.case-cta--photo a:not(.case-cta__link):hover {
+  color: var(--color-bg);
+}
+
+.case-cta--photo .case-cta__link:hover {
+  color: var(--brand-blue);
+  background: var(--color-bg);
+}
+
 /* Créditos dentro de la página de caso: sin el relleno grande de la portada */
 .case-section .credits {
   padding: 0;
@@ -369,9 +571,6 @@
     padding-bottom: 96px;
   }
 
-  .case-doc__points {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
 
   .case-work {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -381,6 +580,11 @@
   .case-story {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 64px;
+  }
+
+  .case-phases {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
   }
 
   .case-strip {

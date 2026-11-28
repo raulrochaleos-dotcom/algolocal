@@ -129,3 +129,15 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
       - `@property --spot` para que el foco crezca y se encoja suave.
     - Versión de assets: `?v=20261127zr`.    - **Ajuste:** con 4 figuras para 4 puntos, cualquier cambio repetía una figura. Se sumaron pentágono y hexágono (6 en total) para que siempre haya figuras libres. Todas las figuras usan polígonos de 6 puntos en el mismo orden para que `clip-path` se transforme suave.
 55. **Ajustes de la portada del caso.** "Mundial de HYROX 2026 · Estocolmo" queda centrado. El foco bajo el cursor en "DOCUMENTAL" pasa a un solo color: rojo ALGOLOCAL (`--spot-color`). Versión de assets: `?v=20261127zt`.
+56. **Caso Diego con el estilo del deck y logos reales de patrocinadores.**
+    - **Logos:** el PDF no traía logos de los patrocinadores (sus mockups de uniforme usan marcas que no patrocinaron). Se sacaron de los cuadros 4K del tráiler: Grupo Megarey en 1.5 s; Suelas Aplasa, WAYFAR y P&L Grupo Comercial en 8.5 s. Se pasaron a negro de una sola tinta con transparencia (`assets/img/clients/diego-rocas-antillon/sponsors/`). Proclip sigue como texto porque no aparece en el tráiler.
+    - **Del deck se tomó:**
+      - El nombre "DIEGO ROCAS" sólido + "ANTILLÓN" en contorno.
+      - La sección "México en alto": se armó la bandera (con su máscara) sobre la ciudad en blanco y negro.
+      - "18 JUNIO" con "JUNIO" en contorno sobre la foto de la Strawberry Arena.
+      - El tríptico PRE / DURANTE / POST competencia en el bloque del documental. Pre es foto del deck; durante y post son cuadros del tráiler.
+      - La foto "Hagamos historia" de fondo del CTA.
+      - Una foto en blanco y negro de la serie documental en la tira.
+    - **Letra de titulares del caso:** Bebas Neue (SIL OFL), alojada en `assets/fonts/bebas-neue/` con su licencia. Se bajó con `npm pack @fontsource/bebas-neue`, porque Google Fonts no carga en el entorno de prueba.
+    - **No se usó del deck:** tarifas, "+50,000 espectadores", mockups de uniforme, el logo de HYROX ni el teléfono.
+    - Versión de assets: `?v=20261127zw`.

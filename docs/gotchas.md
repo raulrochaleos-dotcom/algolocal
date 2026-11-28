@@ -168,3 +168,11 @@
 
 ### 2026-11-27 · Preferencia de Raúl en animaciones de logotipo
 - El efecto de pintura (colores que se descubren y luego pasan a negro) **no le gustó**. Para el logotipo, solo difuminados simples, suaves y lentos (unos 3 s).
+
+### 2026-11-27 · -webkit-text-stroke con currentColor y texto transparente
+- **Síntoma:** la palabra en contorno ("ANTILLÓN", "JUNIO") no se veía.
+- **Causa:** `color: transparent` hace que `currentColor` también sea transparente, así que el contorno salía invisible.
+- **Solución:** dar el color del contorno explícito (`--stroke-color`).
+
+### 2026-11-27 · Logos de patrocinadores sin archivo original
+- **Solución:** sacarlos de un cuadro 4K del video en que aparecen sobre negro. Recortar, convertir la luminancia en canal alfa y dejarlos en negro de una sola tinta. Para logos en blanco sobre negro, el resultado es limpio.
