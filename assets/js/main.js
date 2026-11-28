@@ -11,7 +11,7 @@
   document.documentElement.classList.add("js");
 
   var SHAPES = ["circle", "square", "triangle", "diamond"];
-  var SHAPES_START_MS = 6000;  // al terminar la entrada: puntos + ALGOLOCAL pintado (= --shapes-start)
+  var SHAPES_START_MS = 5000;  // al terminar la entrada: puntos + ALGOLOCAL (= --shapes-start)
   var SHAPES_EVERY_MS = 1300;  // un cambio de figura cada tanto
 
   var INSTAGRAM_EMBED_SRC = "https://www.instagram.com/embed.js";

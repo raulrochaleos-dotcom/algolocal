@@ -165,3 +165,6 @@
 ### 2026-11-27 · Degradado con background-clip: text solo muestra 2 colores
 - **Causa:** el h1 es de bloque y ocupa todo el ancho, así que el degradado se reparte en toda la pantalla y la palabra centrada solo toma la parte de en medio.
 - **Solución:** `display: inline-block` en el texto, para que la caja mida lo que mide la palabra.
+
+### 2026-11-27 · Preferencia de Raúl en animaciones de logotipo
+- El efecto de pintura (colores que se descubren y luego pasan a negro) **no le gustó**. Para el logotipo, solo difuminados simples, suaves y lentos (unos 3 s).
