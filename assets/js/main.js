@@ -285,6 +285,46 @@
     });
   }
 
+  /**
+   * /contacto: encuesta breve. Sitio estático (sin servidor), así que al
+   * enviar se arma un correo con las respuestas y se abre la app de correo.
+   */
+  function initContactForm() {
+    var form = document.querySelector("[data-contact-form]");
+    if (!form) return;
+    var error = form.querySelector("[data-form-error]");
+    var TO = "raulrochaleos@algolocal.mx";
+
+    form.addEventListener("input", function () {
+      if (error) error.hidden = true;
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        if (error) error.hidden = false;
+        var bad = form.querySelector(":invalid");
+        if (bad) bad.focus();
+        return;
+      }
+      var d = new FormData(form);
+      var body = [
+        "Nombre: " + d.get("nombre"),
+        "Contacto: " + d.get("contacto"),
+        "",
+        "Descripción de la empresa:",
+        d.get("descripcion"),
+        "",
+        "Número de trabajadores: " + d.get("trabajadores"),
+        "Facturación anual (MXN): " + d.get("facturacion")
+      ].join("\n");
+      var subject = "Proyecto con ALGOLOCAL · " + d.get("nombre");
+      window.location.href = "mailto:" + TO +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+    });
+  }
+
   /** Mantiene el año del pie de página actualizado. */
   function updateYear() {
     var el = document.querySelector("[data-year]");
@@ -296,6 +336,7 @@
     heroShapes();
     respectReducedMotion();
     colorSpotlight();
+    initContactForm();
     revealOnScroll();
     lazyLoadInstagram();
     initVideoSound();

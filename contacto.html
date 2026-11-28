@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261128q">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261128q">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261128q">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261128q">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261128q">
-  <link rel="stylesheet" href="/assets/css/pages.css?v=20261128q">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261128r">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261128r">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261128r">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261128r">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261128r">
+  <link rel="stylesheet" href="/assets/css/pages.css?v=20261128r">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -94,7 +94,7 @@
 }
   </script>
 
-  <script src="/assets/js/main.js?v=20261128q" defer></script>
+  <script src="/assets/js/main.js?v=20261128r" defer></script>
 </head>
 <body>
 
@@ -139,6 +139,52 @@
         <a href="https://www.instagram.com/algolocal_/" target="_blank" rel="noopener">Instagram · @algolocal_</a>
         <span>León, Guanajuato, México</span>
       </address>
+    </section>
+
+    <!-- Encuesta breve: al enviar, arma un correo con las respuestas (main.js → initContactForm) -->
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="label label--dot label--dot-blue">Antes de cotizar</p>
+      <h2 class="brief__title" id="brief-title">¿Nos cuentas de tu empresa?</h2>
+      <p class="page-lead">Tres preguntas rápidas para preparar una propuesta a tu medida.</p>
+
+      <form class="brief__form" data-contact-form novalidate>
+        <div class="brief__row">
+          <label class="brief__field">
+            <span class="brief__label">Tu nombre</span>
+            <input class="brief__input" type="text" name="nombre" autocomplete="name" required>
+          </label>
+          <label class="brief__field">
+            <span class="brief__label">Correo o WhatsApp</span>
+            <input class="brief__input" type="text" name="contacto" autocomplete="email" required>
+          </label>
+        </div>
+
+        <label class="brief__field">
+          <span class="brief__label">1. Describe tu empresa</span>
+          <textarea class="brief__input brief__input--area" name="descripcion" rows="4" placeholder="Qué hacen, a quién le venden y qué te gustaría lograr." required></textarea>
+        </label>
+
+        <fieldset class="brief__field brief__choices">
+          <legend class="brief__label">2. Número de trabajadores</legend>
+          <label class="brief__choice"><input type="radio" name="trabajadores" value="1 a 10" required> <span>1 a 10</span></label>
+          <label class="brief__choice"><input type="radio" name="trabajadores" value="11 a 50"> <span>11 a 50</span></label>
+          <label class="brief__choice"><input type="radio" name="trabajadores" value="51 a 250"> <span>51 a 250</span></label>
+          <label class="brief__choice"><input type="radio" name="trabajadores" value="Más de 250"> <span>Más de 250</span></label>
+        </fieldset>
+
+        <fieldset class="brief__field brief__choices">
+          <legend class="brief__label">3. Facturación anual (MXN)</legend>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="Hasta 4 millones" required> <span>Hasta $4 millones</span></label>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="De 4 a 100 millones"> <span>De $4 a $100 millones</span></label>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="De 100 a 250 millones"> <span>De $100 a $250 millones</span></label>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="Más de 250 millones"> <span>Más de $250 millones</span></label>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="Prefiero no decir"> <span>Prefiero no decir</span></label>
+        </fieldset>
+
+        <p class="brief__error" data-form-error hidden>Contesta las preguntas marcadas para continuar.</p>
+        <button class="brief__submit" type="submit">Enviar</button>
+        <p class="brief__note">Se abrirá tu correo con tus respuestas listas para enviar. Solo las usamos para preparar tu cotización.</p>
+      </form>
     </section>
   </main>
 

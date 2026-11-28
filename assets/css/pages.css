@@ -254,9 +254,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: calc(100vh - 100px);
-  min-height: calc(100svh - 100px);
-  padding: 64px 0;
+  padding: 120px 0 var(--section-y);
 }
 
 .contact-page__links {
@@ -280,6 +278,147 @@
   border-bottom-color: var(--color-text);
 }
 
+/* --- /contacto: encuesta breve --- */
+.brief {
+  max-width: 720px;
+  padding: var(--section-y) 0 0;
+  border-top: 1px solid var(--color-line);
+}
+
+.brief__title {
+  margin: 20px 0 0;
+  font-size: var(--fs-h2);
+  font-weight: 600;
+}
+
+.brief__form {
+  display: grid;
+  gap: 32px;
+  margin-top: 48px;
+}
+
+.brief__row {
+  display: grid;
+  gap: 32px;
+}
+
+.brief__field {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.brief__label {
+  padding: 0;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.brief__input {
+  width: 100%;
+  min-height: var(--target-min);
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--color-text);
+  border-radius: 0;
+  font: inherit;
+  font-size: var(--fs-body);
+  color: var(--color-text);
+  background: transparent;
+}
+
+.brief__input--area {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.brief__input:focus-visible {
+  outline: none;
+  border-bottom: 2px solid var(--brand-blue);
+}
+
+.brief__choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.brief__choices .brief__label {
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.brief__choice {
+  position: relative;
+  cursor: pointer;
+}
+
+.brief__choice input {
+  position: absolute;
+  opacity: 0;
+}
+
+.brief__choice span {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  padding: 0 18px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  font-size: var(--fs-small);
+  transition: background-color var(--dur-hover) var(--ease-out), color var(--dur-hover) var(--ease-out);
+}
+
+.brief__choice:hover span {
+  border-color: var(--color-text);
+}
+
+.brief__choice input:checked + span {
+  border-color: var(--brand-blue);
+  color: var(--color-bg);
+  background: var(--brand-blue);
+}
+
+.brief__choice input:focus-visible + span {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 2px;
+}
+
+.brief__error {
+  margin: 0;
+  font-size: var(--fs-small);
+  color: var(--brand-red);
+}
+
+.brief__submit {
+  justify-self: start;
+  min-height: calc(var(--target-min) + 8px);
+  padding: 0 32px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--color-bg);
+  background: var(--brand-blue);
+  cursor: pointer;
+}
+
+.brief__submit:hover {
+  background: var(--color-text);
+}
+
+.brief__note {
+  margin: -16px 0 0;
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+}
+
 /* --- Computadora --- */
 @media (min-width: 900px) {
   .project-list {
@@ -287,6 +426,10 @@
   }
 
   .service-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brief__row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 

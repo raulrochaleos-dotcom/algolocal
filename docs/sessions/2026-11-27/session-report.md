@@ -204,3 +204,9 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 77. **/nosotros: foto más al centro y texto sin encimarse en el brazo.** El PNG nuevo (`raul-rocha-leos-silueta-*`) lleva un 12 % de margen transparente a la derecha. Así el `shape-margin` (40 px) tiene espacio dentro de la caja de la imagen y el texto se separa del brazo; antes el contorno se cortaba en la orilla de la foto y el texto tocaba el brazo. La foto se corre `--about-shift: 20vw`. Versión de assets: `?v=20261128o`.
 78. **/nosotros en celular: primero la foto (centrada) y después el texto.** La franja queda debajo del texto, con aire. Versión de assets: `?v=20261128p`.
 79. **/nosotros en celular: la franja azul va justo debajo de la foto y después el texto** (`.page-band--mobile` dentro de `.about`). En computadora sigue `.page-band--desktop`, pegada al final de la foto. Versión de assets: `?v=20261128q`.
+80. **/contacto: encuesta breve "¿Nos cuentas de tu empresa?".** Pide nombre, correo o WhatsApp y tres preguntas:
+    - **Descripción de la empresa:** texto libre.
+    - **Trabajadores:** 1–10, 11–50, 51–250 o más de 250.
+    - **Facturación anual en MXN:** hasta $4 M, de $4 a $100 M, de $100 a $250 M, más de $250 M o "prefiero no decir". Los rangos siguen la estratificación MIPYME de Economía.
+    - **Envío:** el sitio no tiene servidor, así que `initContactForm()` valida los campos y abre la app de correo con las respuestas ya escritas (mailto a raulrochaleos@algolocal.mx). Para que llegue sin abrir el correo haría falta un servicio de formularios (pendiente de decidir).
+    - Versión de assets: `?v=20261128r`.
