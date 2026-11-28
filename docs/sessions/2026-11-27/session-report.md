@@ -282,3 +282,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Computadora: `padding-left: calc(50% - w * 0.44)`.
     - Celular: `translateX(6%)` más `margin-inline: auto`.
     - Versión de assets: `?v=20261129t`.
+111. Se quitó de /nosotros la lista "Equipo · Con quién hemos trabajado" (HTML y CSS `.about-team*`). En /contacto, el texto de la pregunta 1 ahora va centrado y el borde de cada opción toma el color de su pregunta (`--q-color`). Versión de assets: `?v=20261129u`.
