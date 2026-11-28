@@ -189,3 +189,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Texto:** en su voz, tomado de sus historias de Instagram ("me dedico a conectar", ver, escuchar y contar historias, "personas que luchan por sus sueños") y del tono de la marca (directo y cálido). No se incluyó la mención a Dios.
     - **Opciones:** se le dieron 3 opciones de tono para elegir.
     - Versión de assets: `?v=20261128j`.
+73. **Raúl confirma la opción A** del texto de /nosotros (la que ya estaba publicada).
