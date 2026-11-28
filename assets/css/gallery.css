@@ -2,27 +2,7 @@
    gallery.css — Página de galería de fotos de un cliente
    ========================================================================== */
 
-.gallery-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  padding: 24px var(--gutter);
-}
-
-.gallery-bar__home {
-  display: inline-flex;
-  min-height: calc(var(--target-min) + 8px);
-  align-items: center;
-}
-
-.gallery-bar__back {
-  display: inline-flex;
-  align-items: center;
-  min-height: calc(var(--target-min) + 8px);
-  font-size: var(--fs-small);
-  font-weight: 500;
-}
+/* La barra superior (.gallery-bar) vive en components.css: la usan todas las páginas internas */
 
 .gallery-head {
   padding: 48px var(--gutter) 64px;

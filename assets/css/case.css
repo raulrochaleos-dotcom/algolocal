@@ -1,0 +1,333 @@
+/* ==========================================================================
+   case.css — Página de caso (proyecto completo de un cliente)
+   Tono cinematográfico: bloques oscuros a pantalla completa para la imagen,
+   titulares grandes y poco texto. Los 4 colores de marca se reparten parejo:
+   cada bloque lleva un acento distinto (punto o línea), nunca dos rojos juntos.
+   ========================================================================== */
+
+/* --- Acentos de color (punto o línea) --- */
+.case-accent--red { --accent: var(--brand-red); }
+.case-accent--green { --accent: var(--brand-green); }
+.case-accent--blue { --accent: var(--brand-blue); }
+.case-accent--yellow { --accent: var(--brand-yellow); }
+
+/* --- Etiqueta de estado ("Documental en postproducción") --- */
+.case-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 8px 14px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.case-status::before {
+  content: "";
+  width: var(--dot-size-sm);
+  height: var(--dot-size-sm);
+  border-radius: 50%;
+  background: var(--accent, var(--brand-yellow));
+}
+
+/* --- 1. Hero --- */
+.case-hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 24px;
+  padding: 120px var(--gutter) 64px;
+  color: var(--color-bg);
+  background: var(--color-text);
+  overflow: hidden;
+}
+
+.case-hero__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+
+.case-hero > :not(.case-hero__media) {
+  position: relative;
+}
+
+.case-hero .case-status {
+  align-self: flex-start;
+}
+
+.case-hero__client {
+  margin: 0;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.case-hero__title {
+  margin: 0;
+  max-width: 12ch;
+  font-size: var(--fs-display);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+
+.case-hero__subtitle {
+  margin: 0;
+  max-width: 46ch;
+  font-size: var(--fs-lead);
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Aviso de material pendiente: visible, discreto */
+.case-pending {
+  margin: 0;
+  font-size: var(--fs-label);
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.case-pending--light {
+  color: var(--color-muted);
+}
+
+/* --- Secciones de texto --- */
+.case-section {
+  padding: var(--section-y) var(--gutter);
+}
+
+.case-section__title {
+  margin: 0;
+  max-width: 18ch;
+  font-size: var(--fs-headline);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.case-section__text {
+  margin: 28px 0 0;
+  max-width: 52ch;
+  font-size: var(--fs-lead);
+  line-height: 1.6;
+}
+
+.case-section__text + .case-section__text {
+  margin-top: 16px;
+}
+
+/* --- 3. Documental (bloque principal) --- */
+.case-doc {
+  color: var(--color-bg);
+  background: var(--color-text);
+}
+
+.case-doc .label {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.case-doc__screen {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  aspect-ratio: 16 / 9;
+  margin-top: 56px;
+  padding: 24px;
+  background: #1A1A1A;
+  overflow: hidden;
+}
+
+.case-doc__screen iframe,
+.case-doc__screen img,
+.case-doc__screen video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: cover;
+}
+
+.case-doc__points {
+  display: grid;
+  gap: 32px;
+  margin: 56px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.case-doc__point {
+  padding-top: 16px;
+  border-top: 2px solid var(--accent);
+}
+
+.case-doc__point-title {
+  margin: 0;
+  font-size: var(--fs-h3);
+  font-weight: 600;
+}
+
+.case-doc__point-text {
+  margin: 8px 0 0;
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.case-doc__status {
+  margin-top: 48px;
+}
+
+/* --- 4. Lo que hicimos alrededor (3 bloques) --- */
+.case-work {
+  display: grid;
+  gap: 48px;
+  margin: 56px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.case-work__item {
+  padding-top: 20px;
+  border-top: 3px solid var(--accent);
+}
+
+.case-work__title {
+  margin: 0;
+  font-size: var(--fs-h2);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.case-work__text {
+  margin: 12px 0 0;
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
+/* --- 5. Patrocinadores --- */
+.case-sponsors__main {
+  margin-top: 56px;
+}
+
+.case-sponsors__role {
+  margin: 0 0 16px;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+/* Mientras llegan los logos: el nombre en negro, como logo monocromático */
+.case-logo {
+  display: block;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  color: var(--color-text);
+}
+
+.case-logo--main {
+  font-size: var(--fs-headline);
+}
+
+.case-logo img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: var(--logo-h, 40px);
+}
+
+.case-logo--main img {
+  --logo-h: 96px;
+}
+
+.case-sponsors__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px 56px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.case-sponsors__row .case-logo {
+  font-size: var(--fs-h2);
+}
+
+.case-sponsors__more {
+  margin-top: 48px;
+}
+
+/* --- 8. Llamado a la acción --- */
+.case-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 160px var(--gutter);
+  text-align: center;
+}
+
+.case-cta__title {
+  margin: 0;
+  max-width: 20ch;
+  font-size: var(--fs-headline);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.case-cta__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: calc(var(--target-min) + 8px);
+  padding: 0 28px;
+  border-radius: 999px;
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--color-bg);
+  background: var(--brand-blue);
+  transition: background-color var(--dur-fast, 0.2s) var(--ease-out);
+}
+
+.case-cta__link:hover {
+  background: var(--color-text);
+}
+
+/* Créditos dentro de la página de caso: sin el relleno grande de la portada */
+.case-section .credits {
+  padding: 0;
+  margin-top: 24px;
+  grid-template-columns: 1fr;
+}
+
+/* --- Computadora --- */
+@media (min-width: 900px) {
+  .case-hero {
+    padding-bottom: 96px;
+  }
+
+  .case-doc__points {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .case-work {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+  }
+}

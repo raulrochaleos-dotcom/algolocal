@@ -48,6 +48,14 @@
 40. **Sin logo en la última foto.** Se quitó la firma de ALGOLOCAL (`.photo-sign`) de `maja-03-quemadores`; la foto sigue al final. Los estilos `.photo-sign` se quedan en el CSS por si se usan después.
 41. **Isotipo en el centro exacto y más grande.** Se quitó `--hero-dots-lift`: los puntos quedan en el centro de la pantalla. Crecen de 14 a 20 px (separación de 8 px) solo en la portada (`--hero-dot-size`, `--hero-dot-gap`). AGENTS.md y CLAUDE.md todavía dicen 14 px: hay que pedir autorización para actualizarlos. Versión de assets: `?v=20261127za`.
 42. **Videografía, una persona por línea.** Andrés (con acento, confirmado por Raúl), Ismael y Raúl van cada uno en su propia línea (`.credits__person`). Versión de assets: `?v=20261127zb`.
+43. **Nuevo caso: "México en el Mundial" (Diego Rocas Antillón).** El plan quedó en `docs/plan/2026-11-27-caso-diego-rocas-antillon.md`.
+    - **Página nueva:** `/clientes/diego-rocas-antillon` con hero oscuro, la historia, el documental (bloque principal), los 3 bloques de gestión, patrocinadores (Mega Rey como principal), aliado Proclip, créditos y CTA.
+    - **Estilos:** van en `assets/css/case.css`. La barra superior `.gallery-bar` se movió a `components.css` porque ya la comparten dos páginas. Hay tokens nuevos: `--fs-display`, `--fs-headline` y `--fs-lead`.
+    - **Inicio:** "02 · Cliente" con un bloque oscuro (`.case-cover`) que lleva al caso.
+    - **Material faltante:** no hay foto, teaser ni logos. Quedaron placeholders con "PENDIENTE" visible y los patrocinadores escritos como texto en negro.
+    - **Indexación:** la página está en `noindex` y fuera de `sitemap.xml` y `llms.txt` hasta que llegue el material.
+    - **No se publicaron** montos, contratos ni métricas.
+    - Versión de assets: `?v=20261127zc`.
 
 ## Decisiones
 

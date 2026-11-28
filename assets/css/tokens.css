@@ -26,6 +26,9 @@
   --fs-h3: 18px;
   --fs-h2: 22px;
   --fs-logo: 35px;
+  --fs-lead: clamp(15px, 1.3vw, 18px);      /* texto de apoyo en páginas de caso */
+  --fs-headline: clamp(30px, 4.6vw, 60px);  /* titulares de sección en páginas de caso */
+  --fs-display: clamp(52px, 10vw, 144px);   /* título principal de un caso (cinematográfico) */
   --fs-views: 32px;   /* reproducciones de los reels: deben destacar */
 
   /* Isotipo */

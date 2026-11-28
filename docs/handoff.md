@@ -46,3 +46,13 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 
 - **Raúl (autorizar):** AGENTS.md y CLAUDE.md dicen que el isotipo de la portada mide 14 px. Ahora mide 20 px y el logotipo vive en la portada. Hay que actualizarlos.
 
+
+## Caso "México en el Mundial" (Diego Rocas Antillón)
+- **Raúl:** mandar una foto o teaser de Diego (en Estocolmo o entrenando) para el hero del caso y para la portada del caso en el inicio.
+- **Raúl:** mandar el link del teaser del documental (YouTube o Vimeo).
+- **Raúl:** mandar los logos de Mega Rey, WAYFAR, Suelas Aplasa, PL Grupo Comercial y Proclip, de preferencia en SVG o PNG con fondo transparente. El agente los pasa a una sola tinta (negro).
+- **Agente:** cuando llegue el material, hacer lo siguiente:
+  - Cambiar `robots` a `index, follow`.
+  - Sumar la URL a `sitemap.xml` y `llms.txt`.
+  - Crear la imagen OG de 1200×630.
+  - Quitar los avisos de "PENDIENTE".
