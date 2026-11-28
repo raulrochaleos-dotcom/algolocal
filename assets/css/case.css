@@ -845,3 +845,5 @@
 @media (min-width: 900px) {
   .case-work--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+.case-logo-hero__title--logo { width: min(380px, 72vw); }

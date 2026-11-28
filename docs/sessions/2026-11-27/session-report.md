@@ -350,3 +350,9 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Se agregó en el inicio (04 · Cliente, amarillo), en /proyectos (04), en el sitemap y en llms.txt. "Siguiente proyecto": Toño lleva a Regalando Sonrisas y esta a Maja.
     - **PENDIENTE: el logotipo.** Por ahora el nombre va en texto en la portada, en la tarjeta del inicio y en /proyectos. La imagen OG es la genérica.
     - Versión de assets: `?v=20261130l`.
+135. **Regalando Sonrisas: ya lleva el logotipo.**
+    - Se sacó de una foto de pantalla que mandó Raúl: se recortó, se corrigió la iluminación (dividiendo entre el fondo desenfocado), se subió un poco la saturación, se volvió transparente el fondo blanco y se quitaron las manchitas. Archivo: `assets/img/clients/regalando-sonrisas/logo.png` (959×584).
+    - Se muestra a 380 px como máximo, donde se ve nítido.
+    - Está en la portada del caso, en la tarjeta del inicio, en /proyectos (`tarjeta-1600`) y en la imagen OG (`og-regalando-sonrisas.jpg`).
+    - Se intentó redibujarlo con colores planos, pero se descartó porque deformaba el logo.
+    - Versión de assets: `?v=20261130n`.
