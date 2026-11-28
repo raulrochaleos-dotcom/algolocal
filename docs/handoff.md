@@ -74,4 +74,3 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 
 ## Servicios: propuesta nueva
 - **Raúl:** revisar `/servicios-propuesta`. Si la aprueba, el agente la pasa a `/servicios`, quita el `noindex` y borra la vista previa.
-- **Raúl:** descargar de Higgsfield la versión a color de la foto de Andrés (Nano Banana) y mandarla. El agente la cambia con un nombre de archivo nuevo (`-color-`), por la caché de imágenes.

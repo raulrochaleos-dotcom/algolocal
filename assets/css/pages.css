@@ -240,7 +240,7 @@
 
 /* Contorno de cada silueta para que el texto la rodee (computadora) */
 .about--raul { --about-shape: url("/assets/img/team/raul-rocha-leos-silueta-900.png"); }
-.about--andres { --about-shape: url("/assets/img/team/andres-alcala-marquez-silueta-bn-900.png"); }
+.about--andres { --about-shape: url("/assets/img/team/andres-alcala-marquez-silueta-color-900.png"); }
 
 /* Franja azul de borde a borde para dividir secciones.
    En /nosotros va pegada al final de la foto (sin espacio arriba). */

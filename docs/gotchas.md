@@ -195,3 +195,7 @@
 - **Síntoma:** el `curl PUT` a upload.higgsfield.ai regresa `000`.
 - **Causa:** el proxy del sandbox bloquea ese host.
 - **Solución:** usar `media_upload_widget` (Raúl vuelve a elegir el archivo). Los resultados tampoco se pueden descargar desde el sandbox: Raúl los descarga y los manda.
+
+## Colorear una foto sin cambiar el rostro
+- **Síntoma:** la colorización con IA (Nano Banana) retoca rasgos y expresión.
+- **Solución:** colorear en LAB conservando la L original y pintando a/b con máscaras suaves por zona (piel, cabello, labios). Así la cara queda idéntica.

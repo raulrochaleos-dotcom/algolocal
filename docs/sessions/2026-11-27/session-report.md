@@ -228,3 +228,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Foto: por ahora en blanco y negro (`andres-alcala-marquez-silueta-bn-*`), sin fondo y con 12 % de margen transparente a la izquierda.
     - CSS: el contorno de cada silueta va en `--about-shape` (`.about--raul`, `.about--andres`), el espejo en `.about--right` y la franja en `.page-band--yellow`.
     - Versión de assets: `?v=20261128x`.
+91. **Foto de Andrés a color, sin cambiar el rostro.** No se usó la imagen generada por IA, porque altera la cara. Se coloreó a mano en el espacio LAB: la luminosidad (L) es la de la foto original, igual pixel por pixel, y solo se agregó color en piel, cabello y labios con máscaras suaves. Se quitó el fondo con el mismo recorte. Archivos `andres-alcala-marquez-silueta-color-*`; se borraron los `-bn-`. Versión de assets: `?v=20261128y`.
