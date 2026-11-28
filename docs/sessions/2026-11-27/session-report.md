@@ -145,3 +145,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Para no repetir la foto:** en "La historia" va ahora la foto del trineo, y la tira queda con 2 fotos (`.case-strip--2`).
     - **Video:** se borró `hero-loop-720.mp4`, que ya no se usaba. El loop de 540p sigue en la portada del caso en el inicio.
     - Versión de assets: `?v=20261127zx`.
+58. **Se quita "México en alto"** (no le gustó a Raúl): se borraron la sección, sus estilos y las imágenes `mexico-en-alto-*`. Versión de assets: `?v=20261127zy`.
