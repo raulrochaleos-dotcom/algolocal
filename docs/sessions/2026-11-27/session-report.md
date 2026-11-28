@@ -329,3 +329,10 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Se agregó a /proyectos (03), al sitemap y a llms.txt. "Siguiente proyecto" de Diego ahora lleva a Toño, y el de Toño a Maja.
     - Versión de assets: `?v=20261130g`.
     - Nota: el nombre correcto de la productora es "Difraxion Group" (León, Gto.); Raúl escribió "difeaxion".
+130. **Caso de Toño, ajustes pedidos por Raúl.**
+    - Portada: ahora es el logotipo de Toño Navarro sobre fondo blanco (`.case-logo-hero`). El logo se sacó del primer segundo del video como PNG con transparencia (`logo-tono-navarro-v2.png`).
+    - Se quitaron los fotogramas fijos, que se veían pixeleados.
+    - "La idea" ahora es un clip de 8 s en loop que se reproduce solo y sin sonido (`versiones-loop.mp4`, 0.9 MB, `data-play-on-view`).
+    - El video completo usa el logo como imagen previa.
+    - La tarjeta de /proyectos y la imagen OG muestran el logo sobre blanco.
+    - Versión de assets: `?v=20261130h`.

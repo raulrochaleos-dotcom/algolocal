@@ -753,3 +753,44 @@
     object-position: 50% 100%;
   }
 }
+
+/* --- Portada con logotipo del cliente (fondo blanco) --- */
+.case-logo-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 80vh;
+  min-height: 80svh;
+  padding: 120px var(--gutter) 64px;
+  text-align: center;
+}
+
+.case-logo-hero__title {
+  margin: 0;
+  width: min(640px, 86vw);
+}
+
+.case-logo-hero__title img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.case-logo-hero__client,
+.case-logo-hero__subtitle {
+  margin: 0;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.case-figure__video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  background: var(--color-line);
+}
