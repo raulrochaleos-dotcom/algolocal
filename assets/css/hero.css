@@ -50,6 +50,12 @@
   animation: brand-in var(--brand-in-dur) var(--tagline-in-start) ease-in-out both;
 }
 
+/* El botón "Menú" aparece con el mismo difuminado y al mismo tiempo que
+   ALGOLOCAL (hero.css solo se carga en el inicio) */
+.menu-toggle {
+  animation: brand-in var(--brand-in-dur) var(--brand-in-start) ease-in-out both;
+}
+
 @keyframes brand-in {
   from { opacity: 0; }
   to { opacity: 1; }
@@ -177,6 +183,7 @@
   .dots--shapes .dots__dot,
   .hero__brand .brand__name,
   .hero__brand .brand__tagline,
+  .menu-toggle,
   .hero__cue,
   .hero__cue-line::after {
     animation: none;
