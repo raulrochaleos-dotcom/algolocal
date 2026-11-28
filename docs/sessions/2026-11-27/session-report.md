@@ -255,3 +255,10 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Versión de assets: `?v=20261129j`.
 103. **/servicios: arreglo para el navegador de Instagram.** Se agregó el respaldo `vh` para `svh`, la medición robusta con ResizeObserver y el ocultar los círculos hasta `.is-ready` (ver gotchas). También se quitaron los números de los círculos: solo dicen el nombre del servicio. Versión de assets: `?v=20261129k`.
 104. **/servicios:** el título ahora es "¿Cómo trabajamos?", con sus signos. Los círculos de "¿Cuál es tu círculo?" son más chicos y van los 4 en una sola fila, también en celular. Versión de assets: `?v=20261129l`.
+105. **Encuesta de /contacto, versión 3.**
+    - Nueva pregunta 2: "¿Cuál es tu objetivo?", de opción múltiple y obligatoria. Opciones: Posicionar mi marca, Vender un producto, Vender un servicio, Lanzar algo nuevo, Conseguir más clientes, Crecer en redes sociales, Contar la historia de mi marca, Cubrir un evento, Atraer patrocinadores y Otro.
+    - Las preguntas se renumeraron (1 a 5) y los colores van azul, rojo, verde, amarillo y azul.
+    - Los datos ahora son "Tu correo" (obligatorio, tipo email) y "WhatsApp" (opcional).
+    - El texto de entrada ahora dice "Cinco preguntas rápidas…".
+    - Al enviar, la encuesta se oculta y aparece un mensaje de lista de espera: se revisa la propuesta, después llega un correo para agendar Google Meet, y la elaboración de la propuesta cuesta $2,550 MXN. También recuerda darle enviar al correo que se abrió.
+    - Versión de assets: `?v=20261129n`.

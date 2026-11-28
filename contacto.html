@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261129l">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261129l">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261129l">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261129l">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261129l">
-  <link rel="stylesheet" href="/assets/css/pages.css?v=20261129l">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261129n">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261129n">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261129n">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261129n">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261129n">
+  <link rel="stylesheet" href="/assets/css/pages.css?v=20261129n">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -94,7 +94,7 @@
 }
   </script>
 
-  <script src="/assets/js/main.js?v=20261129l" defer></script>
+  <script src="/assets/js/main.js?v=20261129n" defer></script>
 </head>
 <body>
 
@@ -134,7 +134,7 @@
     <section class="brief" aria-labelledby="brief-title">
       <p class="label label--dot label--dot-yellow">Contacto</p>
       <h1 class="page-title" id="brief-title">Cuéntanos de tu empresa</h1>
-      <p class="page-lead">Tres datos rápidos para preparar una propuesta a tu medida.</p>
+      <p class="page-lead">Cinco preguntas rápidas para preparar una propuesta a tu medida.</p>
 
       <form class="brief__form" data-contact-form novalidate>
         <div class="brief__row">
@@ -143,18 +143,36 @@
             <input class="brief__input" type="text" name="nombre" autocomplete="name" required>
           </label>
           <label class="brief__field">
-            <span class="brief__label">Correo o WhatsApp</span>
-            <input class="brief__input" type="text" name="contacto" autocomplete="email" required>
+            <span class="brief__label">Tu correo</span>
+            <input class="brief__input" type="email" name="correo" autocomplete="email" required>
+          </label>
+          <label class="brief__field">
+            <span class="brief__label">WhatsApp <span class="brief__hint brief__hint--inline">opcional</span></span>
+            <input class="brief__input" type="tel" name="whatsapp" autocomplete="tel">
           </label>
         </div>
 
-        <label class="brief__field brief__q brief__q--red">
+        <label class="brief__field brief__q brief__q--blue">
           <span class="brief__label">1. ¿A qué se dedica tu empresa?</span>
-          <textarea class="brief__input brief__input--area" name="descripcion" rows="4" placeholder="¿Qué hacen, a quién le venden y qué te gustaría lograr?" required></textarea>
+          <textarea class="brief__input brief__input--area" name="descripcion" rows="4" placeholder="¿Qué hacen y a quién le venden?" required></textarea>
         </label>
 
+        <fieldset class="brief__field brief__choices brief__q brief__q--red" data-require-one>
+          <legend class="brief__label">2. ¿Cuál es tu objetivo? <span class="brief__hint">Puedes elegir varios</span></legend>
+          <label class="brief__choice"><input type="checkbox" name="objetivos" value="Posicionar mi marca"> <span>Posicionar mi marca</span></label>
+          <label class="brief__choice"><input type="checkbox" name="objetivos" value="Vender un producto"> <span>Vender un producto</span></label>
+          <label class="brief__choice"><input type="checkbox" name="objetivos" value="Vender un servicio"> <span>Vender un servicio</span></label>
+          <label class="brief__choice"><input type="checkbox" name="objetivos" value="Lanzar algo nuevo"> <span>Lanzar algo nuevo</span></label>
+          <label class="brief__choice"><input type="checkbox" name="objetivos" value="Conseguir más clientes"> <span>Conseguir más clientes</span></label>
+          <label class="brief__choice"><input type="checkbox" name="objetivos" value="Crecer en redes sociales"> <span>Crecer en redes sociales</span></label>
+          <label class="brief__choice"><input type="checkbox" name="objetivos" value="Contar la historia de mi marca"> <span>Contar la historia de mi marca</span></label>
+          <label class="brief__choice"><input type="checkbox" name="objetivos" value="Cubrir un evento"> <span>Cubrir un evento</span></label>
+          <label class="brief__choice"><input type="checkbox" name="objetivos" value="Atraer patrocinadores"> <span>Atraer patrocinadores</span></label>
+          <label class="brief__choice"><input type="checkbox" name="objetivos" value="Otro"> <span>Otro</span></label>
+        </fieldset>
+
         <fieldset class="brief__field brief__choices brief__q brief__q--green" data-require-one>
-          <legend class="brief__label">2. ¿Qué servicio necesitas? <span class="brief__hint">Puedes elegir varios</span></legend>
+          <legend class="brief__label">3. ¿Qué servicio necesitas? <span class="brief__hint">Puedes elegir varios</span></legend>
           <label class="brief__choice"><input type="checkbox" name="servicios" value="Estrategia de marketing"> <span>Estrategia de marketing</span></label>
           <label class="brief__choice"><input type="checkbox" name="servicios" value="Producción audiovisual"> <span>Producción audiovisual</span></label>
           <label class="brief__choice"><input type="checkbox" name="servicios" value="Fotografía"> <span>Fotografía</span></label>
@@ -163,16 +181,16 @@
           <label class="brief__choice"><input type="checkbox" name="servicios" value="Aún no lo sé"> <span>Aún no lo sé</span></label>
         </fieldset>
 
-        <fieldset class="brief__field brief__choices brief__q brief__q--blue">
-          <legend class="brief__label">3. ¿Cuántas personas trabajan ahí?</legend>
+        <fieldset class="brief__field brief__choices brief__q brief__q--yellow">
+          <legend class="brief__label">4. ¿Cuántas personas trabajan ahí?</legend>
           <label class="brief__choice"><input type="radio" name="trabajadores" value="1 a 10" required> <span>1 a 10</span></label>
           <label class="brief__choice"><input type="radio" name="trabajadores" value="11 a 50"> <span>11 a 50</span></label>
           <label class="brief__choice"><input type="radio" name="trabajadores" value="51 a 250"> <span>51 a 250</span></label>
           <label class="brief__choice"><input type="radio" name="trabajadores" value="Más de 250"> <span>Más de 250</span></label>
         </fieldset>
 
-        <fieldset class="brief__field brief__choices brief__q brief__q--yellow">
-          <legend class="brief__label">4. ¿Cuánto factura al año? (MXN)</legend>
+        <fieldset class="brief__field brief__choices brief__q brief__q--blue">
+          <legend class="brief__label">5. ¿Cuánto factura al año? (MXN)</legend>
           <label class="brief__choice"><input type="radio" name="facturacion" value="Hasta 1 millón" required> <span>Hasta $1 millón</span></label>
           <label class="brief__choice"><input type="radio" name="facturacion" value="De 1 a 4 millones"> <span>$1 a $4 millones</span></label>
           <label class="brief__choice"><input type="radio" name="facturacion" value="De 4 a 10 millones"> <span>$4 a $10 millones</span></label>
@@ -188,6 +206,16 @@
         <button class="brief__submit" type="submit">Enviar</button>
         <p class="brief__note">Se abrirá tu correo con tus respuestas listas para enviar. Solo las usamos para preparar tu cotización.</p>
       </form>
+
+      <!-- Se muestra al enviar la encuesta (main.js) -->
+      <div class="brief__done" data-form-done hidden tabindex="-1">
+        <p class="label label--dot label--dot-green">Recibido</p>
+        <h2 class="brief__done-title">¡Gracias por contarnos de tu proyecto!</h2>
+        <p>Vamos a revisar tu propuesta con calma. Por la demanda que tenemos, tu proyecto entrará a nuestra lista de espera.</p>
+        <p>En cuanto podamos atenderlo, te escribiremos por correo para agendar una reunión por Google Meet y, con lo que platiquemos, preparar tu propuesta.</p>
+        <p class="brief__done-price">La elaboración de la propuesta tiene un costo de <strong>$2,550 MXN</strong>.</p>
+        <p class="brief__note">Se abrió tu correo con tus respuestas: no olvides darle enviar. Si no se abrió, escríbenos a <a href="mailto:contacto@algolocal.mx">contacto@algolocal.mx</a>.</p>
+      </div>
     </section>
 
     <!-- Datos de contacto -->

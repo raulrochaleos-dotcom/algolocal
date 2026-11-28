@@ -395,6 +395,43 @@
   color: var(--color-muted);
 }
 
+.brief__hint--inline {
+  display: inline;
+  margin: 0 0 0 6px;
+}
+
+/* Mensaje al enviar la encuesta */
+.brief__done {
+  max-width: 560px;
+  margin: 48px auto 0;
+  font-size: var(--fs-body);
+  line-height: 1.7;
+}
+
+.brief__done:focus { outline: none; }
+
+.brief__form[hidden] { display: none; }
+
+.brief__done .label--dot { justify-content: center; }
+
+.brief__done-title {
+  margin: 16px 0 24px;
+  line-height: 1.3;
+  font-size: var(--fs-h2);
+  font-weight: 600;
+}
+
+.brief__done p { margin: 0 0 14px; }
+
+.brief__done-price {
+  margin-top: 24px !important;
+  padding: 16px 20px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+.brief__done .brief__note { margin-top: 24px; }
+
 .brief__choice {
   position: relative;
   cursor: pointer;
@@ -469,7 +506,7 @@
 
 
   .brief__row {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   /* Computadora: la foto flota y el texto sigue la silueta (shape-outside

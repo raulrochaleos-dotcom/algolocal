@@ -71,3 +71,5 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Raúl (decidir):** la encuesta de /contacto hoy abre el correo de quien la llena. Si quieres que llegue sola, sin abrir el correo, hay que conectar un servicio de formularios (por ejemplo, Formspree, con plan gratis). Te explico paso a paso cuando lo decidas.
 
 - **Raúl:** confirmar que `contacto@algolocal.mx` existe en Google Workspace y recibe correo (como buzón, alias o grupo). La encuesta de /contacto y todos los links del sitio ya apuntan ahí.
+- **Raúl (recomendado):** la encuesta sigue usando mailto, así que solo llega si la persona le da "enviar" a su correo. Con un servicio como Formspree, las respuestas llegarían directo a contacto@ sin depender de eso. Falta decidir.
+- **Raúl:** confirmar si los $2,550 MXN de la propuesta llevan IVA. Hoy el sitio dice "$2,550 MXN", sin IVA.

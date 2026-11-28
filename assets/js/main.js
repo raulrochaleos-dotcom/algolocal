@@ -313,11 +313,13 @@
       var d = new FormData(form);
       var body = [
         "Nombre: " + d.get("nombre"),
-        "Contacto: " + d.get("contacto"),
+        "Correo: " + d.get("correo"),
+        "WhatsApp: " + (d.get("whatsapp") || "—"),
         "",
-        "Descripción de la empresa:",
+        "¿A qué se dedica la empresa?",
         d.get("descripcion"),
         "",
+        "Objetivo: " + d.getAll("objetivos").join(", "),
         "Servicios: " + d.getAll("servicios").join(", "),
         "Número de trabajadores: " + d.get("trabajadores"),
         "Facturación anual (MXN): " + d.get("facturacion")
@@ -326,7 +328,18 @@
       window.location.href = "mailto:" + TO +
         "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(body);
+      showDone(form);
     });
+  }
+
+  /** Al enviar: se oculta la encuesta y aparece el mensaje de lista de espera. */
+  function showDone(form) {
+    var done = document.querySelector("[data-form-done]");
+    if (!done) return;
+    form.hidden = true;
+    done.hidden = false;
+    done.focus({ preventScroll: true });
+    done.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 
   /** /contacto?servicio=…: deja marcado ese servicio en la encuesta. */
