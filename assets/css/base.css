@@ -90,6 +90,10 @@ img {
   color: var(--brand-blue);
 }
 
+.label--red {
+  color: var(--brand-red);
+}
+
 /* Etiqueta con un punto de color de marca antes del texto.
    Para verde y amarillo se usa el punto y no el texto: en letra tan pequeña
    no tienen contraste suficiente sobre blanco. */

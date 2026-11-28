@@ -289,3 +289,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Medición en la piel después del ajuste: Raúl (14.7, 19.6), Andrés (14.4, 18.9), Luigi (12.9, 18.0).
     - Versión de assets: `?v=20261129v`.
 113. **Reels de Maja: caben en la pantalla junto con sus views.** El ancho del reel depende del alto de la pantalla: `--reel-w: clamp(326px, calc((100vh - 290px) / 1.25), 540px)`. El embed mide ≈ 1.25 × ancho + 170 px. El espacio reservado mientras carga se calcula igual. Por ejemplo, en una laptop de 760 px de alto cada reel mide 376 px de ancho (antes 540). Versión de assets: `?v=20261129w`.
+114. **Inicio: menos aire entre los créditos de Maja y "02 · Cliente".** El padding inferior de `.credits` pasó de 120 px a 40 px. La etiqueta "02 · Cliente" ahora va en rojo (`.label--red`); "01 · Cliente" sigue en azul. Versión de assets: `?v=20261129x`.

@@ -384,7 +384,7 @@
   display: grid;
   gap: 20px;
   margin: 0;
-  padding: 64px var(--gutter) var(--section-y);
+  padding: 64px var(--gutter) 40px;
 }
 
 .credits__row {
