@@ -343,3 +343,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Se quitó el clip en loop, que duplicaba el video: ahora solo está el video con sonido, dentro de "La idea", y se eliminó la sección "El video".
     - Versión de assets: `?v=20261130i`.
 132. **Caso de Toño:** "El reto" y "La idea" van lado a lado en computadora (`.case-duo`, dos columnas) y una debajo de otra en celular. El video con sonido queda debajo, en su banda oscura. Solo el ? final va en azul. Versión de assets: `?v=20261130j`.
+133. **Inicio: se agregó "03 · Cliente · Toño Navarro"** (etiqueta verde), después de Diego. Va como tarjeta blanca con el logotipo (`.logo-cover`), con "Marketing político · San Francisco del Rincón, Gto.", "Toda una vida en 1:30" y "Ver el caso". Regla de Raúl: todos los proyectos van en la página principal, en orden, uno debajo del otro. Versión de assets: `?v=20261130k`.

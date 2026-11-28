@@ -90,6 +90,10 @@ img {
   color: var(--brand-blue);
 }
 
+.label--green {
+  color: var(--brand-green);
+}
+
 .label--red {
   color: var(--brand-red);
 }
