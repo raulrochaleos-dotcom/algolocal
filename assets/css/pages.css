@@ -364,6 +364,14 @@
   margin-bottom: 4px;
 }
 
+.brief__hint {
+  margin-left: 8px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--color-muted);
+}
+
 .brief__choice {
   position: relative;
   cursor: pointer;

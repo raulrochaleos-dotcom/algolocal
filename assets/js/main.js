@@ -296,11 +296,13 @@
     var TO = "raulrochaleos@algolocal.mx";
 
     form.addEventListener("input", function () {
+      syncRequireOne(form);
       if (error) error.hidden = true;
     });
 
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      syncRequireOne(form);
       if (!form.checkValidity()) {
         if (error) error.hidden = false;
         var bad = form.querySelector(":invalid");
@@ -315,6 +317,7 @@
         "Descripción de la empresa:",
         d.get("descripcion"),
         "",
+        "Servicios: " + d.getAll("servicios").join(", "),
         "Número de trabajadores: " + d.get("trabajadores"),
         "Facturación anual (MXN): " + d.get("facturacion")
       ].join("\n");
@@ -322,6 +325,15 @@
       window.location.href = "mailto:" + TO +
         "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(body);
+    });
+  }
+
+  /** En grupos de casillas [data-require-one], exige marcar al menos una. */
+  function syncRequireOne(form) {
+    form.querySelectorAll("[data-require-one]").forEach(function (group) {
+      var boxes = group.querySelectorAll("input[type=checkbox]");
+      var any = Array.prototype.some.call(boxes, function (b) { return b.checked; });
+      boxes[0].setCustomValidity(any ? "" : "Elige al menos una opción.");
     });
   }
 

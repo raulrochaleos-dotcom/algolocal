@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261128s">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261128s">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261128s">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261128s">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261128s">
-  <link rel="stylesheet" href="/assets/css/pages.css?v=20261128s">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261128t">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261128t">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261128t">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261128t">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261128t">
+  <link rel="stylesheet" href="/assets/css/pages.css?v=20261128t">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -94,7 +94,7 @@
 }
   </script>
 
-  <script src="/assets/js/main.js?v=20261128s" defer></script>
+  <script src="/assets/js/main.js?v=20261128t" defer></script>
 </head>
 <body>
 
@@ -153,8 +153,18 @@
           <textarea class="brief__input brief__input--area" name="descripcion" rows="4" placeholder="Qué hacen, a quién le venden y qué te gustaría lograr." required></textarea>
         </label>
 
+        <fieldset class="brief__field brief__choices" data-require-one>
+          <legend class="brief__label">2. ¿Qué servicio necesitas? <span class="brief__hint">Puedes elegir varios</span></legend>
+          <label class="brief__choice"><input type="checkbox" name="servicios" value="Producción audiovisual"> <span>Producción audiovisual</span></label>
+          <label class="brief__choice"><input type="checkbox" name="servicios" value="Fotografía"> <span>Fotografía</span></label>
+          <label class="brief__choice"><input type="checkbox" name="servicios" value="Documental"> <span>Documental</span></label>
+          <label class="brief__choice"><input type="checkbox" name="servicios" value="Contenido para redes"> <span>Contenido para redes</span></label>
+          <label class="brief__choice"><input type="checkbox" name="servicios" value="Proyecto completo"> <span>Proyecto completo</span></label>
+          <label class="brief__choice"><input type="checkbox" name="servicios" value="Aún no lo sé"> <span>Aún no lo sé</span></label>
+        </fieldset>
+
         <fieldset class="brief__field brief__choices">
-          <legend class="brief__label">2. Número de trabajadores</legend>
+          <legend class="brief__label">3. Número de trabajadores</legend>
           <label class="brief__choice"><input type="radio" name="trabajadores" value="1 a 10" required> <span>1 a 10</span></label>
           <label class="brief__choice"><input type="radio" name="trabajadores" value="11 a 50"> <span>11 a 50</span></label>
           <label class="brief__choice"><input type="radio" name="trabajadores" value="51 a 250"> <span>51 a 250</span></label>
@@ -162,10 +172,14 @@
         </fieldset>
 
         <fieldset class="brief__field brief__choices">
-          <legend class="brief__label">3. Facturación anual (MXN)</legend>
-          <label class="brief__choice"><input type="radio" name="facturacion" value="Hasta 4 millones" required> <span>Hasta $4 millones</span></label>
-          <label class="brief__choice"><input type="radio" name="facturacion" value="De 4 a 100 millones"> <span>De $4 a $100 millones</span></label>
-          <label class="brief__choice"><input type="radio" name="facturacion" value="De 100 a 250 millones"> <span>De $100 a $250 millones</span></label>
+          <legend class="brief__label">4. Facturación anual (MXN)</legend>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="Hasta 1 millón" required> <span>Hasta $1 millón</span></label>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="De 1 a 4 millones"> <span>$1 a $4 millones</span></label>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="De 4 a 10 millones"> <span>$4 a $10 millones</span></label>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="De 10 a 25 millones"> <span>$10 a $25 millones</span></label>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="De 25 a 50 millones"> <span>$25 a $50 millones</span></label>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="De 50 a 100 millones"> <span>$50 a $100 millones</span></label>
+          <label class="brief__choice"><input type="radio" name="facturacion" value="De 100 a 250 millones"> <span>$100 a $250 millones</span></label>
           <label class="brief__choice"><input type="radio" name="facturacion" value="Más de 250 millones"> <span>Más de $250 millones</span></label>
           <label class="brief__choice"><input type="radio" name="facturacion" value="Prefiero no decir"> <span>Prefiero no decir</span></label>
         </fieldset>
