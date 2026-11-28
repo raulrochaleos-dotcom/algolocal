@@ -254,3 +254,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - El nombre del servicio va dentro del círculo, en blanco. Flotando ya no cambian de figura.
     - Versión de assets: `?v=20261129j`.
 103. **/servicios: arreglo para el navegador de Instagram.** Se agregó el respaldo `vh` para `svh`, la medición robusta con ResizeObserver y el ocultar los círculos hasta `.is-ready` (ver gotchas). También se quitaron los números de los círculos: solo dicen el nombre del servicio. Versión de assets: `?v=20261129k`.
+104. **/servicios:** el título ahora es "¿Cómo trabajamos?", con sus signos. Los círculos de "¿Cuál es tu círculo?" son más chicos y van los 4 en una sola fila, también en celular. Versión de assets: `?v=20261129l`.

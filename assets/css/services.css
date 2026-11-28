@@ -339,12 +339,12 @@
 }
 
 .svc-pick__dots {
-  --svc-dot: clamp(56px, 7vw, 88px);
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 32px 48px;
-  margin-top: 56px;
+  --svc-dot: clamp(40px, 5vw, 64px);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 640px;
+  margin: 56px auto 0;
 }
 
 .svc-pick__dot {
@@ -365,8 +365,9 @@
 }
 
 .svc-pick__name {
-  max-width: 14ch;
+  max-width: 12ch;
   font-size: var(--fs-small);
+  line-height: 1.35;
 }
 
 .svc-pick__unsure {
