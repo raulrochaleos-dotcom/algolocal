@@ -108,3 +108,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **CSS:** el punto de cada rol queda alineado con la primera línea.
     - Versión de assets: `?v=20261127zf`.
 47. **Maja en el inicio.** El logotipo animado de Maja va centrado y más grande: 460 px en lugar de 260 (`--client-logo-w-home`). "01 · Cliente" sube de 11 a 15 px (`--fs-client-label`) y sigue a la izquierda. Se quitó la línea entre la portada y el primer cliente (`.client:first-child .client__head`). Versión de assets: `?v=20261127zh`.
+48. **"DOCUMENTAL" gigante en la portada del caso en el inicio.** Sustituye a "México en el Mundial" como título del bloque oscuro. Va en mayúsculas y llena el ancho de la pantalla: `--fs-giant` es 14.6vw en computadora y 14vw en celular, medido sin desbordar en 360, 390, 1024, 1440 y 1920 px. La etiqueta de arriba queda "México en el Mundial · En postproducción". Versión de assets: `?v=20261127zk`.
