@@ -264,3 +264,10 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Versión de assets: `?v=20261129n`.
 106. **Portada de Diego en celular: el texto ya no toca al sujeto.** El orden ahora es nombre y título arriba, la foto en medio (fundida en negro arriba y abajo con mask-image) y el texto y la etiqueta abajo. Se quitó el degradado que iba encima de la foto. La versión de computadora no cambió. Versión de assets: `?v=20261129o`.
 107. **Portada de Diego en celular, según el boceto de Raúl.** La foto vuelve a ocupar toda la pantalla, pero arranca 120 px más abajo y se funde con el negro, para que la cabeza nunca quede debajo del título. El título va hasta arriba, en el negro. La descripción y la etiqueta van en una columna angosta a la izquierda (41 %), junto a la cara y sin tocarla. Se revisó en pantallas de 375×667, 390×844 y 430×932. Versión de assets: `?v=20261129q`.
+108. **Portada de Diego en celular, proporción en tercios.**
+    - Arriba va el título más grande (19vw), con el corte fijo "México en / el Mundial" (`<br>`).
+    - En medio, la descripción en una columna del 42 %, junto a la cara.
+    - Abajo, la etiqueta pegada al margen inferior (`margin-top: auto`).
+    - La portada cabe completa en la primera pantalla: mide `100svh - 80px`, el alto de la barra superior.
+    - La foto arranca al 32 % y se funde con el negro.
+    - Versión de assets: `?v=20261129r`.

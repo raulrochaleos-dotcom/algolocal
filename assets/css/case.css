@@ -615,51 +615,61 @@
 }
 
 
-/* Celular (Diego): la foto ocupa toda la pantalla. El título va hasta arriba,
-   en el negro sobre la cabeza, y el texto en una columna angosta a la
-   izquierda, junto a la cara, sin tocarlo */
+/* Celular (Diego): la foto ocupa toda la pantalla. Composición en tercios:
+   - arriba, nombre y título grandes, en el negro sobre la cabeza;
+   - en medio, la descripción en una columna a la izquierda, junto a la cara;
+   - abajo, la etiqueta de estado, alineada con el margen inferior. */
 @media (max-width: 899px) {
   .case-hero:has(.case-hero__media--photo) {
     justify-content: flex-start;
-    gap: 14px;
-    padding-top: 84px;
-    padding-bottom: 40px;
+    gap: 0;
+    /* Cabe completa en la primera pantalla (arriba va la barra de 80 px) */
+    min-height: calc(100vh - 80px);
+    min-height: calc(100svh - 80px);
+    padding-top: 64px;
+    padding-bottom: 28px;
   }
 
   .case-hero:has(.case-hero__media--photo)::before {
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 32%),
-      linear-gradient(90deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.35) 42%, rgba(0, 0, 0, 0) 60%);
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 30%),
+      linear-gradient(90deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.3) 45%, rgba(0, 0, 0, 0) 62%),
+      linear-gradient(0deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0) 22%);
   }
 
-  /* La foto empieza más abajo: así la cabeza nunca queda debajo del título,
-     ni en pantallas bajitas. Arriba se funde con el negro */
+  /* La foto arranca abajo del título y se funde con el negro */
   .case-hero .case-hero__media--photo {
-    top: 120px;
+    top: 32%;
     height: auto;
-    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 90px);
-    mask-image: linear-gradient(180deg, transparent 0, #000 90px);
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 22%);
+    mask-image: linear-gradient(180deg, transparent 0, #000 22%);
   }
 
   .case-hero .case-hero__media--photo img {
-    object-position: 70% 100%;
+    object-position: 68% 100%;
+  }
+
+  .case-hero:has(.case-hero__media--photo) .case-hero__client {
+    font-size: 10px;
   }
 
   .case-hero:has(.case-hero__media--photo) .case-hero__title {
-    font-size: clamp(50px, 14.5vw, 88px);
+    margin-top: 12px;
+    max-width: none;
+    font-size: clamp(58px, 19vw, 104px);
+    line-height: 0.86;
   }
 
-  /* Columna izquierda: termina antes de la cara */
   .case-hero:has(.case-hero__media--photo) .case-hero__subtitle {
-    max-width: 41%;
-    margin-top: 24px;
+    max-width: 42%;
+    margin-top: 32px;
     font-size: 13px;
+    line-height: 1.55;
   }
 
   .case-hero:has(.case-hero__media--photo) .case-status {
-    max-width: 44%;
-    padding: 8px 12px;
+    margin-top: auto;
+    padding: 8px 14px;
     font-size: 10px;
-    letter-spacing: 1px;
-    line-height: 1.3;
+    letter-spacing: 1.5px;
   }
 }
