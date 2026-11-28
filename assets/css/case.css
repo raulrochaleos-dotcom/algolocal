@@ -673,3 +673,42 @@
     letter-spacing: 1.5px;
   }
 }
+
+/* --- Detrás de cámara: cuadrícula editorial (una grande, dos chicas) --- */
+.case-bts__grid {
+  display: grid;
+  gap: 12px;
+  margin-top: 48px;
+}
+
+.case-bts__item {
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
+.case-bts__item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-out);
+}
+
+.case-bts__item:hover img { transform: scale(1.02); }
+
+@media (min-width: 900px) {
+  .case-bts__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .case-bts__item--wide {
+    grid-column: 1 / -1;
+  }
+
+  .case-bts__item--wide img {
+    aspect-ratio: 21 / 9;
+  }
+}

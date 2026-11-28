@@ -311,3 +311,9 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **`.brief__next` en el mensaje final de /contacto:** ligas a proyectos y al equipo.
     - Versión de assets: `?v=20261130e`.
 124. "Mira nuestros proyectos" cambió a "Ve nuestros proyectos" (en /nosotros y en el mensaje final de /contacto).
+125. **Caso Diego: nueva sección "Detrás de cámara · Así lo filmamos".**
+    - 13 fotos del rodaje de las entrevistas, en `assets/img/clients/diego-rocas-antillon/bts/` (webp de 900 y 1600, y jpg de 1600).
+    - Va después del bloque del documental.
+    - Cuadrícula editorial (`.case-bts`): una foto ancha 21:9 y luego dos de 3:2, que se repiten; en celular, una columna.
+    - En los alt no se nombra a nadie que no aparezca en la claqueta.
+    - Versión de assets: `?v=20261130f`.
