@@ -74,3 +74,14 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Raúl (recomendado):** la encuesta sigue usando mailto, así que solo llega si la persona le da "enviar" a su correo. Con un servicio como Formspree, las respuestas llegarían directo a contacto@ sin depender de eso. Falta decidir.
 - **Raúl:** confirmar si los $2,550 MXN de la propuesta llevan IVA. Hoy el sitio dice "$2,550 MXN", sin IVA.
 - **Raúl:** mandar la descripción de Luigi para /nosotros. Hoy dice PENDIENTE. Su cargo quedó como "Fotógrafo", tomado de los créditos de Maja; confirmar.
+
+## En pausa: botones contra zonas muertas (28/11)
+Raúl recibió el consejo de que nadie se quede sin un siguiente paso al hacer scroll. Se le propusieron 6 opciones:
+- A. Botón flotante de WhatsApp.
+- B. "Siguiente paso" al final de cada página.
+- C. Pie de página global con Cotizar y un mini menú.
+- D. Botones a media página dentro de los casos.
+- E. Barra fija en celular.
+- F. Botones después de enviar la encuesta.
+
+Se pausó porque todavía no tiene WhatsApp. Retomar cuando lo tenga o si quiere las opciones B, C, D y F, que no lo necesitan.
