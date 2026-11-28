@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261127zy">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261127zy">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261127zy">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261127zy">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261127zz">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261127zz">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261127zz">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261127zz">
   <link rel="preload" href="/assets/fonts/bebas-neue/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/case.css?v=20261127zy">
+  <link rel="stylesheet" href="/assets/css/case.css?v=20261127zz">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -113,7 +113,7 @@
   }
   </script>
 
-  <script src="/assets/js/main.js?v=20261127zy" defer></script>
+  <script src="/assets/js/main.js?v=20261127zz" defer></script>
 </head>
 <body>
 
@@ -144,7 +144,19 @@
       <p class="case-status case-accent--yellow">Documental en postproducción</p>
     </header>
 
-    <!-- 2. La historia -->
+    <!-- 2. La cita: 18 de junio, Estocolmo -->
+    <section class="case-date" aria-labelledby="fecha-title">
+        <picture class="case-date__media">
+          <source type="image/webp" srcset="/assets/img/clients/diego-rocas-antillon/strawberry-arena-1272.webp 1272w" sizes="100vw">
+          <img src="/assets/img/clients/diego-rocas-antillon/strawberry-arena-1272.jpg" alt="La Strawberry Arena de Estocolmo por fuera y por dentro, llena de público." width="1272" height="716" loading="lazy" decoding="async">
+        </picture>
+      <p class="label label--dot label--dot-yellow">La cita</p>
+      <h2 class="case-date__title case-display" id="fecha-title"><span class="case-date__day">18</span> <span class="case-date__month">Junio</span></h2>
+      <p class="case-date__place">Estocolmo, Suecia · <em>Strawberry Arena</em></p>
+      <p class="case-date__event">PUMA HYROX World Championship 2026</p>
+    </section>
+
+    <!-- 3. La historia -->
     <section class="case-section case-story" aria-labelledby="historia-title">
       <div class="case-story__text reveal">
       <p class="case-name"><span>Diego Rocas</span> <span class="case-name__outline">Antillón</span></p>
@@ -161,19 +173,7 @@
       </figure>
     </section>
 
-    <!-- 2c. La cita: 18 de junio, Estocolmo -->
-    <section class="case-date" aria-labelledby="fecha-title">
-        <picture class="case-date__media">
-          <source type="image/webp" srcset="/assets/img/clients/diego-rocas-antillon/strawberry-arena-1272.webp 1272w" sizes="100vw">
-          <img src="/assets/img/clients/diego-rocas-antillon/strawberry-arena-1272.jpg" alt="La Strawberry Arena de Estocolmo por fuera y por dentro, llena de público." width="1272" height="716" loading="lazy" decoding="async">
-        </picture>
-      <p class="label label--dot label--dot-yellow">La cita</p>
-      <h2 class="case-date__title case-display" id="fecha-title"><span class="case-date__day">18</span> <span class="case-date__month">Junio</span></h2>
-      <p class="case-date__place">Estocolmo, Suecia · <em>Strawberry Arena</em></p>
-      <p class="case-date__event">PUMA HYROX World Championship 2026</p>
-    </section>
-
-    <!-- 3. El documental (bloque principal) -->
+    <!-- 4. El documental (bloque principal) -->
     <section class="case-section case-doc" aria-labelledby="documental-title">
       <p class="label label--dot label--dot-blue">El documental</p>
       <h2 class="case-section__title" id="documental-title">De México a Estocolmo</h2>
@@ -224,7 +224,7 @@
       <p class="case-status case-doc__status case-accent--yellow">Documental en postproducción</p>
     </section>
 
-    <!-- 4. Lo que hicimos alrededor del documental -->
+    <!-- 5. Lo que hicimos alrededor del documental -->
     <section class="case-section reveal" aria-labelledby="gestion-title">
       <p class="label label--dot label--dot-green">Proyecto completo</p>
       <h2 class="case-section__title" id="gestion-title">¿Qué hicimos alrededor del documental?</h2>
@@ -262,7 +262,7 @@
       </div>
     </section>
 
-    <!-- 5. Patrocinadores -->
+    <!-- 6. Patrocinadores -->
     <!-- Logos en una sola tinta (negro), tomados del tráiler del documental -->
     <section class="case-section reveal" aria-labelledby="patrocinadores-title">
       <p class="label label--dot label--dot-yellow">Patrocinadores</p>
@@ -283,14 +283,14 @@
       </div>
     </section>
 
-    <!-- 6. Aliado de producción -->
+    <!-- 7. Aliado de producción -->
     <section class="case-section reveal" aria-labelledby="aliado-title">
       <p class="label label--dot label--dot-red">Aliado de producción</p>
       <h2 class="case-logo case-logo--main" id="aliado-title">Proclip</h2>
       <p class="case-section__text">Nos apoyó con las entrevistas y la postproducción del documental.</p>
     </section>
 
-    <!-- 7. Créditos -->
+    <!-- 8. Créditos -->
     <section class="case-section reveal" aria-labelledby="creditos-title">
       <h2 class="label" id="creditos-title">Créditos</h2>
       <dl class="credits credits--grid">
@@ -393,7 +393,7 @@
 
   </main>
 
-  <!-- 8. Llamado a la acción + contacto -->
+  <!-- 9. Llamado a la acción + contacto -->
   <footer class="contact case-cta case-cta--photo" id="contacto">
     <picture class="case-cta__media">
       <source type="image/webp" srcset="/assets/img/clients/diego-rocas-antillon/hagamos-historia-1240.webp 1240w" sizes="100vw">

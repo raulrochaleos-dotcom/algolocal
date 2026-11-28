@@ -146,3 +146,8 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Video:** se borró `hero-loop-720.mp4`, que ya no se usaba. El loop de 540p sigue en la portada del caso en el inicio.
     - Versión de assets: `?v=20261127zx`.
 58. **Se quita "México en alto"** (no le gustó a Raúl): se borraron la sección, sus estilos y las imágenes `mexico-en-alto-*`. Versión de assets: `?v=20261127zy`.
+59. **Caso Diego: orden y logos.** "18 JUNIO" pasa a ser la segunda pantalla y "La historia" la tercera. Los logos de los patrocinadores quedan centrados y más grandes:
+    - Megarey: `clamp(200px, 24vw, 340px)` de alto.
+    - Aplasa y P&L: hasta 96 px.
+    - WAYFAR: hasta 52 px.
+    - Versión de assets: `?v=20261127zz`.
