@@ -43,13 +43,13 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261130d">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261130d">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261130d">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261130d">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261130d">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261130e">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261130e">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261130e">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261130e">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261130e">
   <link rel="preload" href="/assets/fonts/bebas-neue/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/case.css?v=20261130d">
+  <link rel="stylesheet" href="/assets/css/case.css?v=20261130e">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -114,7 +114,7 @@
   }
   </script>
 
-  <script src="/assets/js/main.js?v=20261130d" defer></script>
+  <script src="/assets/js/main.js?v=20261130e" defer></script>
 </head>
 <body>
 
@@ -207,6 +207,7 @@
         </video>
       </div>
       <p class="case-doc__caption">Tráiler · 55 s</p>
+      <p class="inline-cta"><a href="/contacto?servicio=Documental">¿Tienes una historia que contar? Hagamos tu documental <span aria-hidden="true">→</span></a></p>
 
       <ul class="case-phases">
         <li class="case-phase case-accent--green">
@@ -411,28 +412,39 @@
       </dl>
     </section>
 
+
+    <!-- Siguiente paso: que nadie se quede sin a dónde ir -->
+    <nav class="next-step next-step--green" aria-label="Siguiente paso">
+      <p class="next-step__label">Siguiente proyecto</p>
+      <a class="next-step__link" href="/#maja">Maja Sportswear <span aria-hidden="true">→</span></a>
+    </nav>
+
   </main>
 
   <!-- 9. Llamado a la acción + contacto -->
-  <footer class="contact case-cta case-cta--photo" id="contacto">
-    <picture class="case-cta__media">
-      <source type="image/webp" srcset="/assets/img/clients/diego-rocas-antillon/hagamos-historia-1240.webp 1240w" sizes="100vw">
-      <img src="/assets/img/clients/diego-rocas-antillon/hagamos-historia-1240.jpg" alt="" width="1240" height="827" loading="lazy" decoding="async">
-    </picture>
-    <div class="dots" aria-hidden="true">
+<!-- partial:footer -->
+  <footer class="contact" id="contacto">
+    <div class="dots dots--small" aria-hidden="true">
       <span class="dots__dot dots__dot--red"></span>
       <span class="dots__dot dots__dot--green"></span>
       <span class="dots__dot dots__dot--blue"></span>
       <span class="dots__dot dots__dot--yellow"></span>
     </div>
-    <h2 class="case-cta__title">¿Tienes un proyecto que necesita más que un video?</h2>
-    <a class="case-cta__link" href="mailto:contacto@algolocal.mx?subject=Proyecto%20con%20ALGOLOCAL">Cuéntanos tu proyecto</a>
+    <h2 class="contact__title">¿Hacemos algo juntos?</h2>
+    <a class="contact__cta" href="/contacto">Cotiza tu proyecto <span aria-hidden="true">→</span></a>
     <address class="contact__links">
       <a href="mailto:contacto@algolocal.mx">contacto@algolocal.mx</a>
       <a href="https://www.instagram.com/algolocal_/" target="_blank" rel="noopener">Instagram · @algolocal_</a>
     </address>
+    <nav class="contact__nav" aria-label="Pie de página">
+      <a href="/proyectos">Proyectos</a>
+      <a href="/servicios">Servicios</a>
+      <a href="/nosotros">Nosotros</a>
+      <a href="/contacto">Contacto</a>
+    </nav>
     <small class="contact__legal">© <span data-year>2026</span> ALGOLOCAL · León, Guanajuato, México</small>
   </footer>
+<!-- /partial:footer -->
 
 </body>
 </html>

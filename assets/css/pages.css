@@ -460,6 +460,22 @@
 
 .brief__done .brief__note { margin-top: 24px; }
 
+.brief__next {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+  margin-top: 28px;
+  font-weight: 500;
+}
+
+.brief__next a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  border-bottom: 1px solid currentColor;
+}
+
 .brief__choice {
   position: relative;
   cursor: pointer;

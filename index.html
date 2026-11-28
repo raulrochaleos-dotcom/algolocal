@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos (orden: tokens → base → componentes → secciones → portada) ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261130d">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261130d">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261130d">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261130d">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261130d">
-  <link rel="stylesheet" href="/assets/css/hero.css?v=20261130d">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261130e">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261130e">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261130e">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261130e">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261130e">
+  <link rel="stylesheet" href="/assets/css/hero.css?v=20261130e">
 
   <!-- ===== Datos estructurados (schema.org, JSON-LD) ===== -->
   <script type="application/ld+json">
@@ -117,7 +117,7 @@
   }
   </script>
 
-  <script src="/assets/js/main.js?v=20261130d" defer></script>
+  <script src="/assets/js/main.js?v=20261130e" defer></script>
 </head>
 <body>
 
@@ -215,6 +215,8 @@
       </div>
 
       <!-- Fotografía: portada que lleva a la galería completa -->
+      <p class="inline-cta"><a href="/contacto?servicio=Contenido%20para%20redes">¿Quieres contenido así para tu marca? <span aria-hidden="true">→</span></a></p>
+
       <a class="photo-cover" href="/clientes/maja/fotos" aria-label="Ver las 23 fotos del proyecto Maja">
         <picture>
           <source type="image/webp" srcset="/assets/img/clients/maja/maja-04-vuelo-1280.webp 1280w, /assets/img/clients/maja/maja-04-vuelo-1920.webp 1920w, /assets/img/clients/maja/maja-04-vuelo-2560.webp 2560w" sizes="100vw">
@@ -277,10 +279,18 @@
       </a>
     </section>
 
+
+    <!-- Siguiente paso: que nadie se quede sin a dónde ir -->
+    <nav class="next-step next-step--green" aria-label="Siguiente paso">
+      <p class="next-step__label">Sigue</p>
+      <a class="next-step__link" href="/servicios">Conoce nuestros servicios <span aria-hidden="true">→</span></a>
+    </nav>
+
   </main>
 
   <!-- 5. Contacto -->
-  <footer class="contact reveal" id="contacto">
+<!-- partial:footer -->
+  <footer class="contact" id="contacto">
     <div class="dots dots--small" aria-hidden="true">
       <span class="dots__dot dots__dot--red"></span>
       <span class="dots__dot dots__dot--green"></span>
@@ -288,12 +298,20 @@
       <span class="dots__dot dots__dot--yellow"></span>
     </div>
     <h2 class="contact__title">¿Hacemos algo juntos?</h2>
+    <a class="contact__cta" href="/contacto">Cotiza tu proyecto <span aria-hidden="true">→</span></a>
     <address class="contact__links">
       <a href="mailto:contacto@algolocal.mx">contacto@algolocal.mx</a>
       <a href="https://www.instagram.com/algolocal_/" target="_blank" rel="noopener">Instagram · @algolocal_</a>
     </address>
+    <nav class="contact__nav" aria-label="Pie de página">
+      <a href="/proyectos">Proyectos</a>
+      <a href="/servicios">Servicios</a>
+      <a href="/nosotros">Nosotros</a>
+      <a href="/contacto">Contacto</a>
+    </nav>
     <small class="contact__legal">© <span data-year>2026</span> ALGOLOCAL · León, Guanajuato, México</small>
   </footer>
+<!-- /partial:footer -->
 
 </body>
 </html>

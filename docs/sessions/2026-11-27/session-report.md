@@ -298,3 +298,15 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 120. **Bio de Raúl, segundo párrafo** (opción C elegida por Raúl): ahora dice "Veo a las personas, las escucho y cuento sus historias con cámara y con estrategia, para que lleguen a donde tienen que llegar." Se quitó "con el equipo que haga falta".
 121. **Bio de Raúl:** "Muchas veces me preguntan a qué me dedico y me congelo. Con el tiempo entendí que me dedico a CONECTAR." "Conectar" va en mayúsculas y en azul (`.about__key`). Versión de assets: `?v=20261130c`.
 122. **Precio de la propuesta en /contacto:** ahora dice "$2,550 MXN + IVA", como confirmó Raúl. En la bio de Andrés, "PRESENTE" va en mayúsculas y en amarillo (`.about__key`, que toma el color de cada persona). Versión de assets: `?v=20261130d`.
+123. **Sin zonas muertas** (opciones B, C, D y F; sin WhatsApp).
+    - **Pie global** como partial (`partials/footer.html`, con marcador en `new-page.py`): botón azul "Cotiza tu proyecto" y mini menú Proyectos · Servicios · Nosotros · Contacto.
+    - **`.next-step` al final de cada página**, con color rotando:
+        - Inicio → Servicios
+        - Servicios → Nosotros
+        - Nosotros → Proyectos
+        - Proyectos → Servicios
+        - Diego → Maja
+        - Fotos de Maja → Diego
+    - **`.inline-cta` a media página:** después de los reels de Maja ("¿Quieres contenido así para tu marca?") y después del tráiler de Diego ("¿Tienes una historia que contar?"). Las dos abren la encuesta con su servicio ya marcado.
+    - **`.brief__next` en el mensaje final de /contacto:** ligas a proyectos y al equipo.
+    - Versión de assets: `?v=20261130e`.

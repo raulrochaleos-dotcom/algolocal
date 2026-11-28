@@ -74,13 +74,6 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Raúl (recomendado):** la encuesta sigue usando mailto, así que solo llega si la persona le da "enviar" a su correo. Con un servicio como Formspree, las respuestas llegarían directo a contacto@ sin depender de eso. Falta decidir.
 - **Raúl:** mandar la descripción de Luigi para /nosotros. Hoy dice PENDIENTE. Su cargo quedó como "Fotógrafo", tomado de los créditos de Maja; confirmar.
 
-## En pausa: botones contra zonas muertas (28/11)
-Raúl recibió el consejo de que nadie se quede sin un siguiente paso al hacer scroll. Se le propusieron 6 opciones:
-- A. Botón flotante de WhatsApp.
-- B. "Siguiente paso" al final de cada página.
-- C. Pie de página global con Cotizar y un mini menú.
-- D. Botones a media página dentro de los casos.
-- E. Barra fija en celular.
-- F. Botones después de enviar la encuesta.
-
-Se pausó porque todavía no tiene WhatsApp. Retomar cuando lo tenga o si quiere las opciones B, C, D y F, que no lo necesitan.
+## Zonas muertas (28/11)
+- **Hechas (B, C, D, F):** "Sigue / Siguiente proyecto" al final de cada página, pie global con "Cotiza tu proyecto" y mini menú (`partials/footer.html`), CTA a media página en Maja y en el tráiler de Diego, y ligas después de enviar la encuesta.
+- **En pausa (A y E):** botón flotante y barra de WhatsApp. Retomar cuando Raúl tenga WhatsApp de negocio.
