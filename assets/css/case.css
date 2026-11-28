@@ -97,6 +97,26 @@
   opacity: 0.55;
 }
 
+/* Portada con foto: se ve más la foto y un degradado deja leer el texto */
+.case-hero__media--photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 72% 30%;
+}
+
+.case-hero__media--photo {
+  opacity: 1;
+}
+
+.case-hero:has(.case-hero__media--photo)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.35) 55%, rgba(0, 0, 0, 0) 80%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 45%);
+}
+
 .case-hero > :not(.case-hero__media) {
   position: relative;
 }
@@ -589,6 +609,10 @@
 
   .case-strip {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .case-strip--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

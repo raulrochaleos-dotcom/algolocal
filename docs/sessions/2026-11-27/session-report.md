@@ -141,3 +141,7 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Letra de titulares del caso:** Bebas Neue (SIL OFL), alojada en `assets/fonts/bebas-neue/` con su licencia. Se bajó con `npm pack @fontsource/bebas-neue`, porque Google Fonts no carga en el entorno de prueba.
     - **No se usó del deck:** tarifas, "+50,000 espectadores", mockups de uniforme, el logo de HYROX ni el teléfono.
     - Versión de assets: `?v=20261127zw`.
+57. **Portada del caso Diego con foto.** El hero de `/clientes/diego-rocas-antillon` cambia el loop del tráiler por el retrato de Diego recargado en el rack de mancuernas. Lleva un degradado oscuro a la izquierda y abajo para que se lea el texto.
+    - **Para no repetir la foto:** en "La historia" va ahora la foto del trineo, y la tira queda con 2 fotos (`.case-strip--2`).
+    - **Video:** se borró `hero-loop-720.mp4`, que ya no se usaba. El loop de 540p sigue en la portada del caso en el inicio.
+    - Versión de assets: `?v=20261127zx`.
