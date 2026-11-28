@@ -254,7 +254,10 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 120px 0 var(--section-y);
+  max-width: 720px;
+  margin-top: var(--section-y);
+  padding-top: 48px;
+  border-top: 1px solid var(--color-line);
 }
 
 .contact-page__links {
@@ -262,8 +265,9 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 8px;
-  margin-top: 48px;
+  margin-top: 20px;
   font-style: normal;
+  font-weight: 600;
   font-size: var(--fs-body);
 }
 
@@ -281,8 +285,7 @@
 /* --- /contacto: encuesta breve --- */
 .brief {
   max-width: 720px;
-  padding: var(--section-y) 0 0;
-  border-top: 1px solid var(--color-line);
+  padding: 120px 0 0;
 }
 
 .brief__title {
@@ -312,11 +315,13 @@
 }
 
 .brief__label {
+  margin: 0;
   padding: 0;
-  font-size: var(--fs-label);
-  letter-spacing: 2px;
+  font-size: var(--fs-small);
+  font-weight: 700;
+  letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: var(--color-muted);
+  color: var(--color-text);
 }
 
 .brief__input {
@@ -324,12 +329,18 @@
   min-height: var(--target-min);
   padding: 8px 0;
   border: 0;
-  border-bottom: 1px solid var(--color-text);
+  border-bottom: 2px solid var(--color-text);
   border-radius: 0;
   font: inherit;
   font-size: var(--fs-body);
+  font-weight: 600;
   color: var(--color-text);
   background: transparent;
+}
+
+.brief__input::placeholder {
+  font-weight: 400;
+  color: var(--color-muted);
 }
 
 .brief__input--area {
@@ -368,9 +379,10 @@
   align-items: center;
   min-height: var(--target-min);
   padding: 0 18px;
-  border: 1px solid var(--color-line);
+  border: 2px solid var(--color-text);
   border-radius: 999px;
   font-size: var(--fs-small);
+  font-weight: 700;
   transition: background-color var(--dur-hover) var(--ease-out), color var(--dur-hover) var(--ease-out);
 }
 
