@@ -366,3 +366,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Cargo: "Mayo · Dirección de narrativa y video", tomado de los créditos de Diego (Raúl debe confirmarlo).
     - Se le quitó el fondo con rembg. Mide 612 px de alto, igual que Raúl.
     - Versión de assets: `?v=20261130p`.
+138. **Mayo: se cambió la foto** por la nueva que mandó Raúl. Se le quitó el fondo y la línea verde de abajo. Archivos `-v2-` por la caché. Versión de assets: `?v=20261130q`.

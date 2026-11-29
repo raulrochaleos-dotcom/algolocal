@@ -271,7 +271,7 @@
 }
 
 .about--mayo {
-  --about-shape: url("/assets/img/team/ismael-velazquez-frausto-silueta-900.png");
+  --about-shape: url("/assets/img/team/ismael-velazquez-frausto-silueta-v2-900.png");
   /* Con este ancho mide lo mismo de alto que la de Raúl (≈612 px) */
   --about-photo-w: 446px;
 }
