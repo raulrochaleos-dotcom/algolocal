@@ -270,7 +270,7 @@
 }
 
 .about--luigi .about__photo {
-  max-width: calc(min(480px, 100%) * 0.814);
+  max-width: calc(min(480px, 100%) * 0.748);
   margin-inline: auto;
 }
 
@@ -289,13 +289,13 @@
 }
 
 .about--cachi {
-  --about-shape: url("/assets/img/team/luis-gabriel-hernandez-silueta-900.png");
+  --about-shape: url("/assets/img/team/luis-gabriel-hernandez-silueta-v2-900.png");
   /* Con este ancho mide lo mismo de alto que la de Raúl (≈612 px) */
-  --about-photo-w: 391px;
+  --about-photo-w: 502px;
 }
 
 .about--cachi .about__photo {
-  max-width: calc(min(480px, 100%) * 0.814);
+  max-width: calc(min(480px, 100%) * 1.02);
   margin-inline: auto;
 }
 

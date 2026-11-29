@@ -374,3 +374,6 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Su descripción y su cargo quedan como PENDIENTE.
     - Versión de assets: `?v=20261130r`.
 140. **Cachi ya tiene descripción.** Nombre completo: Luis Gabriel Hernández López. Cargo: "Cachi · Estrategia creativa y desarrollo comercial". "ENTENDER" va en naranja como palabra clave.
+141. **Cachi del mismo tamaño que los demás.** Su foto llegaba hasta la cadera, así que a la misma altura su cabeza se veía más chica (109 px de ancho contra unos 140 px de los demás). Se recortó al 78 % de alto, a la cintura como los demás, y ahora tiene `--about-photo-w: 502px` (612 px de alto) y factor 1.02 en celular. Archivos `-v2-`.
+    - Se corrigió también el factor de Luigi en celular (0.748), que un `sed` había cambiado por error.
+    - Versión de assets: `?v=20261130s`.

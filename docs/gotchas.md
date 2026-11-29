@@ -209,3 +209,7 @@
 - **Síntoma:** en Playwright los reels salen vacíos.
 - **Causa:** el sandbox no tiene acceso a instagram.com.
 - **Solución:** el tamaño de los embeds se calcula con la proporción medida en capturas de Raúl (alto ≈ 1.25 × ancho + 170 px) y lo confirma Raúl en su equipo.
+
+## Igualar fotos del equipo por la cabeza, no por la altura
+- **Síntoma:** con la misma altura de foto, una persona se ve más chica si la foto es de cuerpo más completo.
+- **Solución:** recortar todas más o menos a la cintura y medir el ancho de la cabeza. Ojo: no usar `sed` con un valor numérico que aparezca en otra regla (cambió por error el factor de Luigi).
