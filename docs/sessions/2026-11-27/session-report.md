@@ -367,3 +367,9 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Se le quitó el fondo con rembg. Mide 612 px de alto, igual que Raúl.
     - Versión de assets: `?v=20261130p`.
 138. **Mayo: se cambió la foto** por la nueva que mandó Raúl. Se le quitó el fondo y la línea verde de abajo. Archivos `-v2-` por la caché. Versión de assets: `?v=20261130q`.
+139. **/nosotros: Luis Gabriel Hernández, "Cachi", en naranja.**
+    - Va como Raúl: foto a la izquierda, texto a la derecha siguiendo su silueta y el bloque centrado.
+    - El naranja `--accent-orange: #F2761D` es un color nuevo, fuera de la paleta de 4, pedido por Raúl.
+    - Se le quitó el fondo con rembg. Mide 612 px de alto, como los demás.
+    - Su descripción y su cargo quedan como PENDIENTE.
+    - Versión de assets: `?v=20261130r`.

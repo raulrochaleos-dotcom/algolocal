@@ -232,6 +232,18 @@
 
 .about--yellow .about__key { color: var(--brand-yellow); }
 .about--green .about__key { color: var(--brand-green); }
+.about--orange .about__key { color: var(--accent-orange); }
+
+/* Cachi: naranja */
+.about--orange .about__name,
+.about--orange .about__role {
+  color: var(--accent-orange);
+}
+
+.about--orange .page-band.page-band--mobile,
+.page-band.page-band--orange {
+  background: var(--accent-orange);
+}
 
 /* Mayo: verde */
 .about--green .about__name,
@@ -258,7 +270,7 @@
 }
 
 .about--luigi .about__photo {
-  max-width: calc(min(480px, 100%) * 0.748);
+  max-width: calc(min(480px, 100%) * 0.814);
   margin-inline: auto;
 }
 
@@ -274,6 +286,17 @@
   --about-shape: url("/assets/img/team/ismael-velazquez-frausto-silueta-v2-900.png");
   /* Con este ancho mide lo mismo de alto que la de Raúl (≈612 px) */
   --about-photo-w: 446px;
+}
+
+.about--cachi {
+  --about-shape: url("/assets/img/team/luis-gabriel-hernandez-silueta-900.png");
+  /* Con este ancho mide lo mismo de alto que la de Raúl (≈612 px) */
+  --about-photo-w: 391px;
+}
+
+.about--cachi .about__photo {
+  max-width: calc(min(480px, 100%) * 0.814);
+  margin-inline: auto;
 }
 
 .about--mayo .about__photo {
@@ -631,6 +654,18 @@
   /* Andrés: su foto queda en el centro exacto de la página */
   /* Andrés y su texto se centran juntos, como bloque (igual que Raúl):
      columna de texto de ≈400 px + su foto, con el mismo margen a cada lado */
+  /* Cachi: foto a la izquierda y su texto, centrados juntos como bloque */
+  .about--cachi {
+    --andres-text-w: 400px;
+    padding-left: max(var(--gutter), calc((100% - var(--andres-text-w) - var(--about-photo-w)) / 2));
+    padding-right: max(var(--gutter), calc((100% - var(--andres-text-w) - var(--about-photo-w)) / 2));
+  }
+
+  .about--cachi .about__text {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
   .about--mayo {
     --andres-text-w: 400px;
     padding-left: max(var(--gutter), calc((100% - var(--andres-text-w) - var(--about-photo-w)) / 2));
