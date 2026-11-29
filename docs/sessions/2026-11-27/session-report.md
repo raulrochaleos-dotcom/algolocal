@@ -373,3 +373,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Se le quitó el fondo con rembg. Mide 612 px de alto, como los demás.
     - Su descripción y su cargo quedan como PENDIENTE.
     - Versión de assets: `?v=20261130r`.
+140. **Cachi ya tiene descripción.** Nombre completo: Luis Gabriel Hernández López. Cargo: "Cachi · Estrategia creativa y desarrollo comercial". "ENTENDER" va en naranja como palabra clave.
