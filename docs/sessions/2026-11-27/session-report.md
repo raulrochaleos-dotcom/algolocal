@@ -378,3 +378,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - Se corrigió también el factor de Luigi en celular (0.748), que un `sed` había cambiado por error.
     - Versión de assets: `?v=20261130s`.
 142. Se quitó el apodo "Cachi" del cargo y del alt. Ahora dice "Estrategia creativa y desarrollo comercial".
+143. **/servicios: los círculos que flotan cambian de figura al pasar el mouse** (rombo, cuadro, play y hexágono), igual que los de "¿Cuál es tu círculo?". Crecen a `scale(1.22)` para que el nombre en blanco quede encima de la figura. Versión de assets: `?v=20261130t`.

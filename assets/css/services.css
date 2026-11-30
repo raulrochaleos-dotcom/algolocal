@@ -561,11 +561,13 @@
   .js .svc[data-svc-panel].is-open { transition: none; }
 }
 
-/* Flotando son cuerpos redondos: no cambian de figura (el nombre va adentro) */
+/* Al pasar el mouse, cada círculo se convierte en su figura (como los de
+   "¿Cuál es tu círculo?"). Crece un poco para que el nombre siga encima. */
 .js .svc-map[data-svc-float] .svc-map__item:hover .svc-map__dot,
 .js .svc-map[data-svc-float] .svc-map__item:focus-visible .svc-map__dot {
-  border-radius: 50%;
-  clip-path: var(--shape-circle);
+  border-radius: 0;
+  clip-path: var(--shape);
+  transform: scale(1.22);
 }
 
 .js .svc-map[data-svc-float] .svc-map__item:focus-visible {
