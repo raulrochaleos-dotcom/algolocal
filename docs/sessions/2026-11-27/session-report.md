@@ -381,3 +381,4 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 143. **/servicios: los círculos que flotan cambian de figura al pasar el mouse** (rombo, cuadro, play y hexágono), igual que los de "¿Cuál es tu círculo?". Crecen a `scale(1.22)` para que el nombre en blanco quede encima de la figura. Versión de assets: `?v=20261130t`.
 144. **Auditoría de diseño del sitio (PDF).** Capturas de las 10 páginas (escritorio 1440 y celular 390), estudio del lenguaje gráfico (7 recursos), matriz por página y 6 oportunidades con opciones A/B/C. Entregado a Raúl; no se guarda en el repo por peso.
 145. **Descripción de Luigi en /nosotros.** Cargo "Director de arte y fotógrafo", etiqueta "Arte y fotografía", palabra clave ENTENDER en rojo. Su bloque (foto + texto) ahora se centra junto, como Raúl y Cachi. Versión de assets: `?v=20261130u`.
+146. Luigi: la palabra destacada cambia a EXPERIMENTACIÓN (en rojo); ENTENDER queda solo para Cachi.
