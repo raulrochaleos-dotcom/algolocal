@@ -72,7 +72,8 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 
 - **Raúl:** confirmar que `contacto@algolocal.mx` existe en Google Workspace y recibe correo (como buzón, alias o grupo). La encuesta de /contacto y todos los links del sitio ya apuntan ahí.
 - **Raúl (recomendado):** la encuesta sigue usando mailto, así que solo llega si la persona le da "enviar" a su correo. Con un servicio como Formspree, las respuestas llegarían directo a contacto@ sin depender de eso. Falta decidir.
-- **Raúl:** mandar la descripción de Luigi para /nosotros. Hoy dice PENDIENTE. Su cargo quedó como "Fotógrafo", tomado de los créditos de Maja; confirmar.
+- **Raúl:** decidir si Luigi y Cachi comparten la palabra clave ENTENDER (Luigi en rojo, Cachi en naranja) o si alguno cambia. Confirmar si el nombre público de Luigi es "Luigi Cardona Pérez" o solo "Luigi Cardona".
+- **Raúl:** elegir opciones de la auditoría de diseño (PDF del 29 nov: casos, etiquetas, figuras, Proyectos, paleta, detalles).
 
 ## Zonas muertas (28/11)
 - **Hechas (B, C, D, F):** "Sigue / Siguiente proyecto" al final de cada página, pie global con "Cotiza tu proyecto" y mini menú (`partials/footer.html`), CTA a media página en Maja y en el tráiler de Diego, y ligas después de enviar la encuesta.

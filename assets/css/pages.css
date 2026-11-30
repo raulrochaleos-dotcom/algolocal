@@ -641,14 +641,17 @@
     padding-left: var(--about-text-right);
   }
 
-  /* Luigi: su foto queda en el centro exacto de la página (el margen
-     transparente está a la derecha: la persona ocupa el 88 % izquierdo) */
+  /* Luigi: foto a la izquierda y su texto, centrados juntos como bloque
+     (igual que Raúl y Cachi), con el mismo margen a cada lado */
   .about--luigi {
-    padding-left: calc(50% - var(--about-photo-w) * 0.44);
+    --andres-text-w: 400px;
+    padding-left: max(var(--gutter), calc((100% - var(--andres-text-w) - var(--about-photo-w)) / 2));
+    padding-right: max(var(--gutter), calc((100% - var(--andres-text-w) - var(--about-photo-w)) / 2));
   }
 
   .about--luigi .about__text {
-    padding-right: 6vw;
+    padding-left: 0;
+    padding-right: 0;
   }
 
   /* Andrés: su foto queda en el centro exacto de la página */
