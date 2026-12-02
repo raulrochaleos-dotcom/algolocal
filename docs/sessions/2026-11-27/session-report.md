@@ -394,3 +394,9 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **JS nuevo:** `playWhileVisible()` para `video[data-play-visible]`. Reproduce cada video mientras se ve y lo pausa al salir. Con `preload="none"`, cada archivo se descarga hasta que aparece. Si la persona pidió menos movimiento, se quedan los pósters.
 149. **Inicio: 05 · Cliente Moana** (etiqueta azul, sigue la rotación) al final de los clientes, con el loop de portada a 21:9. Clases nuevas: `.client-feature--blue` y `.client-feature__media--wide`.
 150. **Proyectos y SEO.** Tarjeta 05 en /proyectos, con el grupo flotando, a 3:2 en JPG y WebP. El siguiente proyecto de Regalando Sonrisas ahora es Moana. También: OG `og-moana.jpg` de 1200×630, JSON-LD (WebPage + CreativeWork + Breadcrumb), `sitemap.xml` y `llms.txt`. Versión de assets: `?v=20261201a`.
+151. **(1 dic) Moana: Isla Tortuga de portada y nuevo orden de tomas** (lo pidió Raúl).
+    - **La isla:** va arriba del caso, en el 05 del inicio, en la tarjeta de /proyectos y en el OG (`og-moana-isla.jpg`). Archivos nuevos: `isla-tortuga.mp4`, a 1600×900 y 0.8 MB, y `tarjeta-isla-*`. Los nombres son nuevos por el caché de 7 días de las imágenes.
+    - **Recorte:** a 21:9, el encuadre sube (`object-position: 50% 18%`) para no cortar la cima. Clases: `.case-hero-loop--top` y `.client-feature__media--top`.
+    - **Galería:** volcán a todo lo ancho; luego snorkel y camioncito; lancha cenital y río; barco estacionado y coche. Después siguen las demás: playa con selva (antes portada, ahora a todo lo ancho), surf cenital, playa, lancha llegando, grupo flotando, surf (a todo lo ancho), cascada y grupo en la arena.
+    - **Limpieza:** se renombró `hero-playa-selva` a `playa-selva`. Se borraron `isla-arrecife.*`, `tarjeta-*` (grupo flotando) y `og-moana.jpg`, que ya no se usaban.
+    - Versión de assets: `?v=20261201b`.

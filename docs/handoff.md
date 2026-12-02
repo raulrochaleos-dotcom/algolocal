@@ -55,6 +55,8 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 
 ## Caso Moana · Una semana en Costa Rica (1 dic)
 - Ya está publicado: `/clientes/moana`, 05 en el inicio y en /proyectos. Tiene 16 tomas en loop en `assets/video/clients/moana/` (17 MB en total). Cada video se descarga solo cuando aparece en pantalla.
+- **Portada del proyecto:** Isla Tortuga. Sale arriba del caso, en el 05 del inicio, en la tarjeta de /proyectos y en la imagen para compartir. La galería sigue el orden de Raúl: volcán (a todo lo ancho), snorkel, camioncito, lancha cenital, río, barco estacionado y coche. La isla no se repite en la galería.
+- **Raúl (decidir):** las otras 7 tomas que no mencionó siguen después de las suyas. ¿Se quedan o se quitan? Y si quería el volcán arriba del caso, con la isla solo como portada en el inicio y en /proyectos, es un cambio rápido.
 - **Raúl (decidir):** ¿agregamos "Contenido diario" con los 3 reels de Instagram de la sesión anterior (`DboNCi-JCqD`, `DbvaS_dRpim`, `Dbs0vBzRPp2`)? Si sí, mandar las reproducciones de cada uno; no se inventan.
 - **Raúl:** mandar el link del aftermovie (Vimeo o YouTube) para ponerlo como video con sonido.
 - **Raúl:** confirmar los datos del borrador que quedaron publicados: del 1 al 8 de agosto de 2026, siete viajeros de siete países, 8 días, 2 destinos, 12+ experiencias, Santa Teresa → La Fortuna, y "Moana · Anahí (@moana.hauu)" en créditos.

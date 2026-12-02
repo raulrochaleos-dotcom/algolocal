@@ -542,4 +542,5 @@
 
 @media (min-width: 900px) {
   .client-feature__media--wide video { aspect-ratio: 21 / 9; }
+  .client-feature__media--top video { object-position: 50% 18%; }
 }
