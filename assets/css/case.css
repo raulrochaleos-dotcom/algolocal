@@ -832,9 +832,6 @@
   letter-spacing: -0.02em;
 }
 
-/* Título de caso en mayúsculas (como el logotipo: letras juntas) */
-.case-logo-hero__title--caps { text-transform: uppercase; }
-
 /* Video de YouTube a 16:9 */
 .case-doc__screen--embed iframe {
   display: block;
@@ -855,27 +852,6 @@
    Caso de viaje (Moana): video de portada, cifras, recorrido
    y galería de tomas en loop. Todo sobre blanco.
    ========================================================= */
-
-/* Video grande debajo del título: lo grande es el trabajo, sin texto encima */
-.case-hero-loop {
-  margin: 0 var(--gutter);
-  overflow: hidden;
-  border-radius: var(--radius);
-  background: var(--color-line);
-}
-
-.case-hero-loop video {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 5;   /* celular: vertical, llena la pantalla */
-  object-fit: cover;
-}
-
-@media (min-width: 900px) {
-  .case-hero-loop video { aspect-ratio: 21 / 9; }
-
-}
 
 /* Cifras del proyecto: número + etiqueta, con la línea de color arriba */
 .case-facts {
@@ -995,40 +971,153 @@
   .case-loops__item--wide video { aspect-ratio: 21 / 9; }
 }
 
-/* Reels de Instagram en una fila. Si no caben (celular, tablet), se deslizan
-   de lado. Instagram no deja que el embed mida menos de ~326 px. Los márgenes
-   automáticos centran la fila cuando sobra espacio, sin cortar el inicio
-   cuando hay que deslizar. */
+/* Encabezado de sección centrado (cuando lo de abajo va centrado, como los reels) */
+.case-section__head--center { text-align: center; }
+.case-section__head--center .label--dot { justify-content: center; }
+.case-section__head--center .case-section__title { margin-left: auto; margin-right: auto; }
+
+/* Reels de Instagram: una columna en celular; dos en computadora, cada una
+   de hasta 540 px (el ancho máximo del embed de Instagram). Cada tarjeta mide
+   lo que mide su publicación: las horizontales no se estiran ni se aplastan. */
 .case-reels {
-  display: flex;
-  gap: 16px;
-  margin: 48px calc(var(--gutter) * -1) 0;
-  padding: 0 var(--gutter) 12px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-padding: 0 var(--gutter);
-  scrollbar-width: thin;
+  display: grid;
+  gap: 24px;
+  margin-top: 48px;
+  align-items: start;
+  justify-items: center;
 }
 
 .case-reels .reel {
-  flex: 1 0 326px;
-  max-width: 420px;
-  min-height: calc(326px * 1.25 + 230px); /* reserva el espacio mientras carga Instagram */
-  scroll-snap-align: start;
+  width: 100%;
+  max-width: 540px;
+  min-height: 0;
 }
-
-.case-reels .reel:first-child { margin-left: auto; }
-.case-reels .reel:last-child { margin-right: auto; }
 
 .case-reels .reel .instagram-media {
   max-width: 100% !important;
 }
 
-@media (max-width: 640px) {
-  .case-reels { gap: 12px; }
-
-  .case-reels .reel {
-    flex: 0 0 min(326px, 82vw);
-    min-height: calc(min(326px, 82vw) * 1.25 + 230px);
+@media (min-width: 900px) {
+  .case-reels {
+    grid-template-columns: repeat(2, minmax(0, 540px));
+    justify-content: center;
+    gap: 40px 32px;
   }
+}
+
+/* --- Portada a pantalla completa con video (Moana) ---
+   El video llena la pantalla y el título va encima, en blanco, con una capa
+   ligera de negro para que se lea. */
+.case-hero-full {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  height: 100svh;
+  min-height: 480px;
+  overflow: hidden;
+  color: #FFFFFF;
+  text-align: center;
+  background: var(--color-line);
+}
+
+.case-hero-full__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.case-hero-full::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.08) 45%, rgba(0, 0, 0, 0.32) 100%);
+  pointer-events: none;
+}
+
+.case-hero-full > :not(.case-hero-full__media) {
+  position: relative;
+  z-index: 1;
+}
+
+.case-hero-full__text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 0 var(--gutter);
+}
+
+.case-hero-full__client,
+.case-hero-full__date {
+  margin: 0;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.case-hero-full__title {
+  margin: 0;
+  font-size: var(--fs-hero-title);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Pausar / reproducir (abajo a la derecha, discreto) */
+.case-hero-full .case-hero-full__toggle {
+  position: absolute;
+  right: var(--gutter);
+  bottom: 28px;
+  min-height: var(--target-min);
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  font: inherit;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  background: rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.case-hero-full__toggle:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 3px;
+}
+
+/* "Desliza" al centro, abajo */
+.case-hero-full .case-hero-full__cue {
+  position: absolute;
+  left: 50%;
+  bottom: 28px;
+  translate: -50% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.case-hero-full__cue-line {
+  width: 1px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 899px) {
+  .case-hero-full .case-hero-full__toggle { bottom: 24px; }
+  .case-hero-full .case-hero-full__cue { bottom: 20px; }
 }

@@ -45,6 +45,7 @@
   --fs-giant: 14.6vw;                        /* "DOCUMENTAL" de borde a borde */
   --fs-views: 32px;   /* reproducciones de los reels: deben destacar */
   --fs-fact: clamp(32px, 4vw, 48px); /* cifras de un caso (días, destinos, países…) */
+  --fs-hero-title: clamp(44px, 9vw, 120px); /* título sobre video a pantalla completa ("COSTA RICA") */
 
   /* Isotipo */
   --dot-size: 14px;

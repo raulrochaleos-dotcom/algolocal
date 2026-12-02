@@ -199,6 +199,19 @@
 - **Causa:** ese servidor no responde peticiones `Range`, así que el navegador no puede saltar dentro del archivo. En Vercel sí funciona.
 - **Solución:** revisar los cuadros directo del archivo con ffmpeg (`-ss`).
 
+### 2026-12-01 · El autoplay de la portada falla en algunos equipos
+- **Causas posibles:**
+  - El modo de bajo consumo del iPhone bloquea el autoplay de cualquier `<video>`; `play()` falla con `NotAllowedError`.
+  - Nuestro propio `respectReducedMotion()` detenía los videos si el equipo tiene activado "Reducir movimiento".
+- **Solución (`heroAutoplay()` en `main.js`, para `video[data-autoplay-always]`):**
+  - La portada se reproduce para todos, porque Raúl la pidió así, y tiene un botón para pausar (WCAG 2.2.2).
+  - Si `play()` falla con `NotAllowedError` en Safari o iOS, el video se cambia por un `<img>` con el mismo MP4: WebKit lo reproduce como imagen animada.
+  - Los demás loops del sitio siguen respetando "Reducir movimiento".
+
+### 2026-12-01 · Reels horizontales aplastados en columnas angostas
+- **Síntoma:** en la fila de 4 reels de 332 px, los dos reels horizontales se veían chiquitos y con espacio en blanco abajo. La fila estira todos los elementos a la altura del más alto.
+- **Solución:** rejilla de 2 columnas, cada una de hasta 540 px (el máximo del embed), con `align-items: start` para que cada tarjeta tome su propia altura.
+
 ## Instagram
 
 ### 2026-12-01 · Fila con scroll lateral: centrar sin cortar el inicio

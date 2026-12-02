@@ -55,14 +55,16 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 
 ## Caso Moana · Costa Rica (1 dic)
 - **Cómo quedó, por petición de Raúl:**
-  - Título COSTA RICA.
-  - Portada con la recopilación automática de las 16 tomas, en el orden que él dio y con el volcán primero. Archivos: `recopilacion-21x9.mp4` para computadora (5.6 MB) y `recopilacion-4x5.mp4` para celular (3.3 MB).
-  - Luego "Publicaciones favoritas del viaje" con los 4 reels, créditos y siguiente proyecto.
+  - Portada a pantalla completa: la recopilación de las 16 tomas se reproduce sola, con el título COSTA RICA encima. `recopilacion-16x9.mp4` (5.2 MB) va en pantallas horizontales y `recopilacion-9x16.mp4` (3.5 MB) en verticales.
+  - "Publicaciones favoritas del viaje": 4 reels en 2 columnas.
+  - "¿Cómo lo vivimos?": preproducción, producción, postproducción inmediata, aftermovie y recap.
+  - Créditos.
+- **Raúl (revisar):** los textos de "¿Cómo lo vivimos?". La preproducción ("qué contar de cada excursión y con qué equipo") se redactó sin detalles suyos; ajustarla a lo que realmente se hizo.
+- **Raúl (revisar):** cómo se ven los reels en vivo. Dos son horizontales y antes salían aplastados en columnas de 332 px; ahora miden hasta 540 px y cada uno toma su propia altura. Si queda espacio en blanco dentro de alguno, es del embed de Instagram. La solución de fondo es subir los 4 videos de los reels como MP4 que se reproducen solos, con link a cada publicación (hace falta que Raúl mande los archivos).
 - **Portada del proyecto fuera del caso:** Isla Tortuga, en el 05 del inicio, la tarjeta de /proyectos y la imagen para compartir.
-- **Se quitaron, porque "se pierde mucho":** las cifras, el reto y la idea, el recorrido y la galería de tomas. Si se quieren de vuelta, están en el commit `a5f1335`. Los estilos (`.case-facts`, `.case-route`, `.case-loops`) siguen en `case.css`.
-- **Raúl (opcional):** las reproducciones de cada reel, si se quieren mostrar. No se inventan.
-- **Raúl:** el link del aftermovie (Vimeo o YouTube), si se quiere agregar con sonido.
-- **Raúl:** confirmar los datos que siguen publicados: del 1 al 8 de agosto de 2026 en el caso; siete viajeros de siete países en el inicio, /proyectos, la descripción y `llms.txt`; y "Moana · Anahí (@moana.hauu)" en créditos.
+- **Quitado antes:** las cifras, el recorrido y la galería de tomas (commit `a5f1335`). Los estilos siguen en `case.css`.
+- **Raúl (opcional):** las reproducciones de cada reel y el link del aftermovie.
+- **Raúl:** confirmar los datos publicados: del 1 al 8 de agosto de 2026, siete viajeros de siete países y "Moana · Anahí (@moana.hauu)" en créditos.
 
 ## Subpáginas y menú
 - **Raúl (decidir):** ¿pasamos `/clientes/…` a `/proyectos/…`? Las direcciones viejas se redirigen solas.

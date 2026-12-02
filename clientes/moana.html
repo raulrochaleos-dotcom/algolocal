@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261201d">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261201d">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261201d">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261201d">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261201d">
-  <link rel="stylesheet" href="/assets/css/case.css?v=20261201d">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261201f">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261201f">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261201f">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261201f">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261201f">
+  <link rel="stylesheet" href="/assets/css/case.css?v=20261201f">
 
   <!-- ===== Datos estructurados ===== -->
   <script type="application/ld+json">
@@ -86,8 +86,8 @@
         "@id": "https://algolocal.mx/clientes/moana#recopilacion",
         "name": "Costa Rica — recopilación de las tomas favoritas del viaje",
         "description": "Recopilación sin sonido de las tomas favoritas del viaje por Costa Rica: el volcán, Isla Tortuga, snorkel, el manglar, playas, surf y cascadas.",
-        "thumbnailUrl": "https://algolocal.mx/assets/img/clients/moana/recopilacion-21x9.jpg",
-        "contentUrl": "https://algolocal.mx/assets/video/clients/moana/recopilacion-21x9.mp4",
+        "thumbnailUrl": "https://algolocal.mx/assets/img/clients/moana/recopilacion-16x9.jpg",
+        "contentUrl": "https://algolocal.mx/assets/video/clients/moana/recopilacion-16x9.mp4",
         "uploadDate": "2026-12-01",
         "duration": "PT32S",
         "productionCompany": { "@id": "https://algolocal.mx/#organization" }
@@ -105,7 +105,7 @@
   }
   </script>
 
-  <script src="/assets/js/main.js?v=20261201d" defer></script>
+  <script src="/assets/js/main.js?v=20261201f" defer></script>
 </head>
 <body>
 <!-- partial:menu -->
@@ -130,26 +130,29 @@
 
   <main>
 
-    <!-- 1. Portada: COSTA RICA y la recopilación de todas las tomas (automática, sin sonido, en loop) -->
-    <header class="case-logo-hero">
-      <p class="case-logo-hero__client">Moana · Video de viaje</p>
-      <h1 class="case-logo-hero__title case-logo-hero__title--text case-logo-hero__title--caps">Costa Rica</h1>
-      <p class="case-logo-hero__subtitle">Del 1 al 8 de agosto de 2026</p>
+    <!-- 1. Portada a pantalla completa: la recopilación de todas las tomas, sola y sin sonido.
+         Pantalla horizontal: 16:9 · vertical: 9:16 (cada toma con su propio encuadre) -->
+    <header class="case-hero-full">
+      <video class="case-hero-full__media" data-autoplay-always autoplay muted loop playsinline preload="auto"
+        width="1440" height="810"
+        poster="/assets/img/clients/moana/recopilacion-16x9.jpg"
+        data-poster-portrait="/assets/img/clients/moana/recopilacion-9x16.jpg"
+        aria-label="Recopilación de las tomas favoritas del viaje por Costa Rica: el volcán, Isla Tortuga, snorkel, la camioneta, la lancha, el río del manglar, playas, surf y cascadas.">
+        <source src="/assets/video/clients/moana/recopilacion-16x9.mp4" type="video/mp4" media="(orientation: landscape)">
+        <source src="/assets/video/clients/moana/recopilacion-9x16.mp4" type="video/mp4">
+      </video>
+      <div class="case-hero-full__text">
+        <p class="case-hero-full__client">Moana · Video de viaje</p>
+        <h1 class="case-hero-full__title">Costa Rica</h1>
+        <p class="case-hero-full__date">Del 1 al 8 de agosto de 2026</p>
+      </div>
+      <button class="case-hero-full__toggle" type="button" data-video-toggle aria-pressed="false">Pausar</button>
+      <a class="case-hero-full__cue" href="#publicaciones">Desliza<span class="case-hero-full__cue-line" aria-hidden="true"></span></a>
     </header>
 
-    <!-- Computadora: 21:9 · Celular: 4:5 (cada versión con su propio encuadre) -->
-    <figure class="case-hero-loop">
-      <video autoplay data-play-visible muted loop playsinline preload="auto" width="1512" height="648"
-        poster="/assets/img/clients/moana/recopilacion-21x9.jpg"
-        aria-label="Recopilación de las tomas favoritas del viaje por Costa Rica: el volcán, Isla Tortuga, snorkel, la camioneta, la lancha, el río del manglar, playas, surf y cascadas.">
-        <source src="/assets/video/clients/moana/recopilacion-21x9.mp4" type="video/mp4" media="(min-width: 900px)">
-        <source src="/assets/video/clients/moana/recopilacion-4x5.mp4" type="video/mp4">
-      </video>
-    </figure>
-
     <!-- 2. Publicaciones favoritas del viaje (reels de Instagram; Instagram no permite autoplay) -->
-    <section class="case-section case-section--tight" aria-labelledby="diario-title">
-      <div class="reveal">
+    <section class="case-section case-section--tight" id="publicaciones" aria-labelledby="diario-title">
+      <div class="case-section__head--center reveal">
         <p class="label label--dot label--dot-yellow">Contenido diario</p>
         <h2 class="case-section__title" id="diario-title">Publicaciones favoritas del viaje</h2>
       </div>
@@ -177,7 +180,32 @@
       </div>
     </section>
 
-    <!-- 3. Créditos -->
+    <!-- 3. El proceso: cómo fue vivirlo, de la preproducción a la entrega -->
+    <section class="case-section case-section--tight reveal" aria-labelledby="proceso-title">
+      <p class="label label--dot label--dot-blue">El proceso</p>
+      <h2 class="case-section__title" id="proceso-title">¿Cómo lo vivimos<span class="q-mark q-mark--blue">?</span></h2>
+      <p class="case-section__text">Una semana con un grupo de siete viajeros de siete países, de Santa Teresa a La Fortuna. No grabamos el viaje para contarlo después: lo contamos mientras sucedía.</p>
+      <ul class="case-work case-work--4">
+        <li class="case-work__item case-accent--red">
+          <h3 class="case-work__title">Preproducción</h3>
+          <p class="case-work__text">Antes de salir: qué contar de cada excursión y con qué equipo. Dron y cámara acuática para grabar en tierra, mar y aire.</p>
+        </li>
+        <li class="case-work__item case-accent--green">
+          <h3 class="case-work__title">Producción</h3>
+          <p class="case-work__text">Ocho días grabando de sol a sol, con una o dos excursiones diarias: surf, cascadas, snorkel, manglar, islas y el volcán.</p>
+        </li>
+        <li class="case-work__item case-accent--blue">
+          <h3 class="case-work__title">Postproducción inmediata</h3>
+          <p class="case-work__text">Esa misma noche editábamos el día. Al amanecer, el recap ya estaba en Instagram, mientras el grupo seguía viajando.</p>
+        </li>
+        <li class="case-work__item case-accent--yellow">
+          <h3 class="case-work__title">Aftermovie y recap</h3>
+          <p class="case-work__text">Al terminar el viaje, la entrega final: el aftermovie y el recap de toda la semana.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. Créditos -->
     <section class="case-section case-section--tight reveal" aria-labelledby="creditos-title">
       <h2 class="label" id="creditos-title">Créditos</h2>
       <dl class="credits credits--grid">

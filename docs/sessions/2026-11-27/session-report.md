@@ -418,3 +418,15 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Archivos:** se borraron los 15 loops sueltos y sus pósters. Se quedan `isla-tortuga.*` (portada en el inicio) y `tarjeta-isla-*`.
     - **JSON-LD:** nuevo VideoObject `#recopilacion`. Título de la página: "Costa Rica · Video de viaje para Moana".
     - Versión de assets: `?v=20261201d`.
+154. **(1 dic) Moana: portada a pantalla completa, proceso y reels más anchos** (lo pidió Raúl).
+    - **Portada (`.case-hero-full`):** el video llena la pantalla (`100svh`) con COSTA RICA, la etiqueta y la fecha encima, en blanco, sobre una capa ligera de negro. Abajo van "Desliza" y un botón discreto de Pausar/Reproducir.
+    - **Recopilación nueva en dos formatos, con el mismo orden y tramos:**
+      - 16:9 a 1440×810, CRF 35, 5.2 MB, para pantallas horizontales.
+      - 9:16 a 540×960, CRF 33, 3.5 MB, para verticales, con un encuadre por toma; se recentraron el coche y la cascada.
+      - La fuente se elige con `media="(orientation: landscape)"`. El póster vertical se pone por JS.
+      - Se borraron los archivos 21:9 y 4:5.
+    - **Autoplay para todos:** `heroAutoplay()` en `main.js`. Pausa al salir de pantalla; si se bloquea, en Safari se cambia por `<img>` con el MP4. `respectReducedMotion()` ya no detiene esta portada. Token nuevo: `--fs-hero-title`.
+    - **Proceso:** "¿Cómo lo vivimos?" va después de las publicaciones, con 4 pasos en `.case-work--4`: Preproducción, Producción, Postproducción inmediata, y Aftermovie y recap. Raúl tiene que revisar el texto.
+    - **Reels:** rejilla de 2 columnas de hasta 540 px, cada tarjeta con su propia altura y el encabezado centrado (`.case-section__head--center`). En celular, una columna.
+    - **CSS retirado:** `.case-hero-loop` y `.case-logo-hero__title--caps`, que ya no se usaban.
+    - Versión de assets: `?v=20261201f`.

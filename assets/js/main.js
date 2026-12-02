@@ -229,12 +229,83 @@
   }
 
   /**
+   * Portada con video a pantalla completa (data-autoplay-always): se reproduce
+   * sola y sin sonido para todos, con un botón para pausar. Se pausa al salir
+   * de pantalla. Si el navegador bloquea el autoplay (por ejemplo, el modo de
+   * bajo consumo del iPhone), en Safari se cambia por un <img> con el mismo
+   * MP4: Safari lo reproduce como imagen animada.
+   */
+  function heroAutoplay() {
+    var video = document.querySelector("video[data-autoplay-always]");
+    if (!video) return;
+    var wrap = video.parentNode;
+    var toggle = wrap.querySelector("[data-video-toggle]");
+    var userPaused = false;
+
+    if (video.dataset.posterPortrait && window.matchMedia("(orientation: portrait)").matches) {
+      video.poster = video.dataset.posterPortrait;
+    }
+    video.muted = true;
+
+    function isWebKitSafari() {
+      var ua = navigator.userAgent;
+      return /AppleWebKit/.test(ua) && (!/Chrome|Chromium|Android|Edg\//.test(ua) || /CriOS|FxiOS|EdgiOS/.test(ua));
+    }
+
+    function swapToImage() {
+      if (!isWebKitSafari() || !video.parentNode) return;
+      var img = document.createElement("img");
+      img.className = video.className;
+      img.src = video.currentSrc || video.querySelector("source:last-of-type").src;
+      img.alt = video.getAttribute("aria-label") || "";
+      wrap.replaceChild(img, video);
+      if (toggle) toggle.hidden = true;
+    }
+
+    function play() {
+      var p = video.play();
+      if (p && p.catch) {
+        p.catch(function (err) {
+          if (err && err.name === "NotAllowedError") swapToImage();
+        });
+      }
+    }
+
+    function setLabel() {
+      if (!toggle) return;
+      toggle.textContent = userPaused ? "Reproducir" : "Pausar";
+      toggle.setAttribute("aria-pressed", userPaused ? "true" : "false");
+    }
+
+    if (toggle) {
+      toggle.addEventListener("click", function () {
+        userPaused = !userPaused;
+        if (userPaused) video.pause(); else play();
+        setLabel();
+      });
+    }
+
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (userPaused) return;
+          if (entry.isIntersecting) play(); else video.pause();
+        });
+      }, { threshold: 0.2 }).observe(wrap);
+    } else {
+      play();
+    }
+  }
+
+  /**
    * Si la persona pidió menos movimiento, los videos de fondo en loop
    * (autoplay) se detienen y se queda su póster.
    */
   function respectReducedMotion() {
     if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    document.querySelectorAll("video[autoplay]").forEach(function (v) {
+    // La portada que pidió Raúl que se reproduzca sola (data-autoplay-always)
+    // sigue corriendo; tiene su botón para pausar.
+    document.querySelectorAll("video[autoplay]:not([data-autoplay-always])").forEach(function (v) {
       v.removeAttribute("autoplay");
       v.pause();
     });
@@ -670,6 +741,7 @@
     initVideoSound();
     playOnView();
     playWhileVisible();
+    heroAutoplay();
     updateYear();
   });
 })();
