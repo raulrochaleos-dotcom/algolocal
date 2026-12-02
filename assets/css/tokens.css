@@ -44,6 +44,7 @@
   --about-text-right: 16vw; /* el texto no se estira hasta la orilla derecha */
   --fs-giant: 14.6vw;                        /* "DOCUMENTAL" de borde a borde */
   --fs-views: 32px;   /* reproducciones de los reels: deben destacar */
+  --fs-fact: clamp(32px, 4vw, 48px); /* cifras de un caso (días, destinos, países…) */
 
   /* Isotipo */
   --dot-size: 14px;

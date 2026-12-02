@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos (orden: tokens → base → componentes → secciones → portada) ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261130u">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261130u">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261130u">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261130u">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261130u">
-  <link rel="stylesheet" href="/assets/css/hero.css?v=20261130u">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261201a">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261201a">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261201a">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261201a">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261201a">
+  <link rel="stylesheet" href="/assets/css/hero.css?v=20261201a">
 
   <!-- ===== Datos estructurados (schema.org, JSON-LD) ===== -->
   <script type="application/ld+json">
@@ -117,7 +117,7 @@
   }
   </script>
 
-  <script src="/assets/js/main.js?v=20261130u" defer></script>
+  <script src="/assets/js/main.js?v=20261201a" defer></script>
 </head>
 <body>
 
@@ -324,6 +324,28 @@
       </div>
     </section>
 
+
+    <!-- 05 · Moana (video de viaje) -->
+    <section class="client" id="moana" aria-labelledby="moana-title">
+      <div class="client__intro">
+        <div class="client__head reveal">
+          <p class="label label--blue">05 · Cliente</p>
+          <h2 class="client__name" id="moana-title">Moana</h2>
+          <p class="client__summary">Video de viaje: una semana por Costa Rica con un grupo de siete países. Contenido diario, aftermovie y recap.</p>
+        </div>
+      </div>
+
+      <div class="client-feature client-feature--blue reveal">
+        <a class="client-feature__head" href="/clientes/moana" aria-label="Ver el caso Moana · Una semana en Costa Rica">
+          <span class="client-feature__meta">Capturar de día, editar de noche, publicar al amanecer · Ver el caso <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="client-feature__media client-feature__media--wide" href="/clientes/moana" tabindex="-1" aria-hidden="true">
+          <video data-play-visible muted loop playsinline preload="none" width="1600" height="900" poster="/assets/img/clients/moana/hero-playa-selva.jpg">
+            <source src="/assets/video/clients/moana/hero-playa-selva.mp4" type="video/mp4">
+          </video>
+        </a>
+      </div>
+    </section>
 
     <!-- Siguiente paso: que nadie se quede sin a dónde ir -->
     <nav class="next-step next-step--green" aria-label="Siguiente paso">

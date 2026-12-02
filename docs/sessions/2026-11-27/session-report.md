@@ -382,3 +382,15 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
 144. **Auditoría de diseño del sitio (PDF).** Capturas de las 10 páginas (escritorio 1440 y celular 390), estudio del lenguaje gráfico (7 recursos), matriz por página y 6 oportunidades con opciones A/B/C. Entregado a Raúl; no se guarda en el repo por peso.
 145. **Descripción de Luigi en /nosotros.** Cargo "Director de arte y fotógrafo", etiqueta "Arte y fotografía", palabra clave ENTENDER en rojo. Su bloque (foto + texto) ahora se centra junto, como Raúl y Cachi. Versión de assets: `?v=20261130u`.
 146. Luigi: la palabra destacada cambia a EXPERIMENTACIÓN (en rojo); ENTENDER queda solo para Cachi.
+147. **(1 dic) Caso nuevo: Moana · Una semana en Costa Rica** (`/clientes/moana`). Sigue la estructura del borrador de Raúl, pero con el estilo del sitio: blanco, Poppins y ¿? completos, sin texto sobre video.
+    - **Orden:** portada con "Moana" y el video grande, luego las cifras (8 días, 2 destinos, 7 países, 12+ experiencias), el reto y la idea lado a lado, el recorrido (Santa Teresa → La Fortuna, 8 experiencias), "Costa Rica, toma por toma" con 15 tomas, créditos y siguiente proyecto (Maja).
+    - **Datos:** salen del borrador de Raúl y de lo que contó antes (grababa todo el día, editaba esa noche y publicaba al día siguiente).
+    - **Sin publicar todavía:** los reels y el aftermovie. No llegaron archivos ni reproducciones; se preguntó a Raúl.
+    - **Componentes nuevos en `case.css`:** `.case-hero-loop` (21:9 en computadora y 4:5 en celular), `.case-facts`, `.case-route` y `.case-loops` (2 columnas, con tomas anchas a 21:9). Token nuevo: `--fs-fact`.
+148. **Las 16 tomas favoritas, en loop.** Son del DJI Mini 4 Pro y una de la Osmo Action 6.
+    - **Formato:** H.264 a 30 fps, sin audio, `-preset veryfast` y `+faststart`. Portada a 1600×900 (CRF 30, 2.1 MB). Tomas anchas a 1280×720 (CRF 29). Las demás a 960×540 (CRF 30–32). Total: 17 MB.
+    - **Loop sin salto:** se cruzan los últimos 0.5–0.8 s con el inicio del tramo (`xfade`). Script de referencia: el tramo se corta de `s` a `s+L+F`, se divide en A (`F` a `L+F`) y B (`0` a `F`), y se hace `xfade` de A con B con duración `F` y offset `L-F`.
+    - **Pósters:** el primer cuadro de cada loop, en JPG.
+    - **JS nuevo:** `playWhileVisible()` para `video[data-play-visible]`. Reproduce cada video mientras se ve y lo pausa al salir. Con `preload="none"`, cada archivo se descarga hasta que aparece. Si la persona pidió menos movimiento, se quedan los pósters.
+149. **Inicio: 05 · Cliente Moana** (etiqueta azul, sigue la rotación) al final de los clientes, con el loop de portada a 21:9. Clases nuevas: `.client-feature--blue` y `.client-feature__media--wide`.
+150. **Proyectos y SEO.** Tarjeta 05 en /proyectos, con el grupo flotando, a 3:2 en JPG y WebP. El siguiente proyecto de Regalando Sonrisas ahora es Moana. También: OG `og-moana.jpg` de 1200×630, JSON-LD (WebPage + CreativeWork + Breadcrumb), `sitemap.xml` y `llms.txt`. Versión de assets: `?v=20261201a`.

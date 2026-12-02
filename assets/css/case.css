@@ -847,3 +847,146 @@
 }
 
 .case-logo-hero__title--logo { width: min(380px, 72vw); }
+
+/* =========================================================
+   Caso de viaje (Moana): video de portada, cifras, recorrido
+   y galería de tomas en loop. Todo sobre blanco.
+   ========================================================= */
+
+/* Video grande debajo del título: lo grande es el trabajo, sin texto encima */
+.case-hero-loop {
+  margin: 0 var(--gutter);
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--color-line);
+}
+
+.case-hero-loop video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;   /* celular: vertical, llena la pantalla */
+  object-fit: cover;
+}
+
+@media (min-width: 900px) {
+  .case-hero-loop video { aspect-ratio: 21 / 9; }
+}
+
+/* Cifras del proyecto: número + etiqueta, con la línea de color arriba */
+.case-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 24px;
+  margin: 48px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.case-facts__item {
+  padding-top: 16px;
+  border-top: 3px solid var(--accent);
+}
+
+.case-facts__num {
+  display: block;
+  font-size: var(--fs-fact);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.case-facts__label {
+  display: block;
+  margin-top: 10px;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+@media (min-width: 900px) {
+  .case-facts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 40px;
+  }
+}
+
+/* Recorrido: de dónde a dónde y lo que se vivió en el camino */
+.case-route__path {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin: 40px 0 0;
+  font-size: var(--fs-h2);
+  font-weight: 600;
+}
+
+.case-route__arrow { color: var(--brand-yellow); }
+
+.case-route__list {
+  display: grid;
+  gap: 14px 32px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.case-route__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--fs-body);
+}
+
+.case-route__item::before {
+  content: "";
+  flex: none;
+  width: var(--dot-size-sm);
+  height: var(--dot-size-sm);
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+@media (min-width: 600px) {
+  .case-route__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 900px) {
+  .case-route__list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* Galería de tomas en loop: una columna en celular; dos en computadora,
+   con algunas tomas a todo lo ancho (recortadas a 21:9) */
+.case-loops {
+  display: grid;
+  gap: 12px;
+  margin: 48px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.case-loops__item {
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--color-line);
+}
+
+.case-loops__item video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+@media (min-width: 900px) {
+  .case-loops {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .case-loops__item--wide { grid-column: 1 / -1; }
+  .case-loops__item--wide video { aspect-ratio: 21 / 9; }
+}

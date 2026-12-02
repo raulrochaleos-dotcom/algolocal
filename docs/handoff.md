@@ -53,15 +53,13 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Raúl:** confirmar el título de Diego. El deck de patrocinio dice "Tricampeón nacional (Duplas Pro y Solos Pro)" y el brief del caso dice "bicampeón nacional en duplas". En la página quedó lo del brief.
 - **Raúl:** mandar los nombres completos de quienes aparecen solo con su @ en los créditos del caso Diego (clohdezgoo, gabriacbdo, thehiperion, sofiagtzreyes, usavich_macias, cesarpacheco.g, coachyorch) y el apellido completo de Leo Olvera, si se quiere.
 
-## Cliente Moana · Costa Rica — QUITADO DEL SITIO POR AHORA
-- Para volver a ponerlo: copiar la sección `<!-- 5. Cliente: Moana -->` del commit `0a222c6` (`git show 0a222c6:index.html`), justo después de Diego. Los estilos siguen en el CSS.
-- **Raúl:** pasar la descripción elegida y el "Día X · excursión" de cada reel. Hoy dice PENDIENTE en el sitio.
-- **Raúl (decidir):** autoplay de los reels. Instagram no lo permite. Hay 3 opciones:
-  - **A:** seguir con Instagram, sin autoplay (así están hoy Maja y Moana).
-  - **B:** subir los 3 videos como MP4 al sitio y reproducirlos solos sin sonido, con un enlace al reel en Instagram.
-  - **C:** subirlos a Vimeo (sin marca) y embeberlos con autoplay sin sonido.
-  B y C sirven también para Maja.
-- **Agente:** responsivo de los 3 reels en celular (quedó pendiente por instrucción).
+## Caso Moana · Una semana en Costa Rica (1 dic)
+- Ya está publicado: `/clientes/moana`, 05 en el inicio y en /proyectos. Tiene 16 tomas en loop en `assets/video/clients/moana/` (17 MB en total). Cada video se descarga solo cuando aparece en pantalla.
+- **Raúl (decidir):** ¿agregamos "Contenido diario" con los 3 reels de Instagram de la sesión anterior (`DboNCi-JCqD`, `DbvaS_dRpim`, `Dbs0vBzRPp2`)? Si sí, mandar las reproducciones de cada uno; no se inventan.
+- **Raúl:** mandar el link del aftermovie (Vimeo o YouTube) para ponerlo como video con sonido.
+- **Raúl:** confirmar los datos del borrador que quedaron publicados: del 1 al 8 de agosto de 2026, siete viajeros de siete países, 8 días, 2 destinos, 12+ experiencias, Santa Teresa → La Fortuna, y "Moana · Anahí (@moana.hauu)" en créditos.
+- Cambio de texto: "Hike en Cabo Blanco" quedó como "Caminata en Cabo Blanco".
+- **Agente:** los estilos de 3 reels en fila (`.client__reels--3`, `.reel__caption`, `.client__handle`, `--reel-w-3`) siguen en el CSS por si se usan.
 
 ## Subpáginas y menú
 - **Raúl (decidir):** ¿pasamos `/clientes/…` a `/proyectos/…`? Las direcciones viejas se redirigen solas.

@@ -177,6 +177,19 @@
 ### 2026-11-27 · Logos de patrocinadores sin archivo original
 - **Solución:** sacarlos de un cuadro 4K del video en que aparecen sobre negro. Recortar, convertir la luminancia en canal alfa y dejarlos en negro de una sola tinta. Para logos en blanco sobre negro, el resultado es limpio.
 
+### 2026-12-01 · ffmpeg dentro de `while read` se come la lista
+- **Síntoma:** el ciclo procesaba solo algunos videos y fallaba con nombres cortados (`$8: unbound variable`).
+- **Causa:** ffmpeg lee la entrada estándar y se come las líneas que faltaban del archivo.
+- **Solución:** usar `ffmpeg -nostdin` (o agregar `< /dev/null` a cada llamada).
+
+### 2026-12-01 · Las tomas de mar con reflejos pesan mucho más
+- **Síntoma:** a 854 px y 6 s, una toma de mar con destellos de sol pesaba 2.4 MB; una de selva o volcán, 0.2 MB.
+- **Causa:** los destellos cambian en cada cuadro. No es ruido, así que un filtro de ruido (`hqdn3d`) casi no ayuda.
+- **Solución:** medir cada toma. Solo en las pesadas, subir el CRF (31–32) y acortarlas a 5 s.
+
+### 2026-12-01 · Loop de video sin salto
+- **Solución:** cruzar los últimos ~0.6 s del tramo con su inicio (`xfade` de ffmpeg). Así el último cuadro coincide con el primero y no se nota dónde vuelve a empezar. Receta en el session report (punto 148).
+
 ## Instagram
 
 ### 2026-11-27 · Los reels de Instagram no se reproducen solos

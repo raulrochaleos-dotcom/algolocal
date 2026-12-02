@@ -200,6 +200,35 @@
   }
 
   /**
+   * Galería de loops (muchos videos en una página): cada video corre solo
+   * mientras se ve y se pausa al salir de pantalla. Con preload="none", el
+   * archivo se descarga hasta la primera vez que aparece.
+   */
+  function playWhileVisible() {
+    var videos = document.querySelectorAll("video[data-play-visible]");
+    if (!videos.length) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!("IntersectionObserver" in window)) return;
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          var video = entry.target;
+          if (entry.isIntersecting) {
+            var p = video.play();
+            if (p && p.catch) p.catch(function () {});
+          } else {
+            video.pause();
+          }
+        });
+      },
+      { threshold: 0.25 }
+    );
+
+    videos.forEach(function (v) { observer.observe(v); });
+  }
+
+  /**
    * Si la persona pidió menos movimiento, los videos de fondo en loop
    * (autoplay) se detienen y se queda su póster.
    */
@@ -640,6 +669,7 @@
     lazyLoadInstagram();
     initVideoSound();
     playOnView();
+    playWhileVisible();
     updateYear();
   });
 })();
