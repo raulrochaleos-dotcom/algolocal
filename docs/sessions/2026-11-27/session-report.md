@@ -447,3 +447,8 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Orden:** 04 Regalando Sonrisas (amarillo) y 05 Toño Navarro (azul). El siguiente proyecto de Costa Rica es Regalando; luego Toño y después Maja. `llms.txt` sigue el mismo orden.
     - **Arreglo:** al mover el CSS quedó una llave de `@media` fuera de lugar y las reglas del enlace no se aplicaban en computadora. Se corrigió y se revisó que todas las llaves de los CSS estén balanceadas.
     - Versión de assets: `?v=20261201h`.
+157. **(1 dic) Menú: sin el recuadro azul en "Proyectos"** (lo pidió Raúl).
+    - **JS:** `open()` y `close()` en `initMenu()` distinguen si se usó teclado (`e.detail === 0`) o mouse. Con mouse, el foco va al menú completo, sin contorno; con teclado se queda el contorno del primer enlace, por accesibilidad.
+    - **Marcado:** `partials/menu.html` lleva `tabindex="-1"` en `.site-menu`, sincronizado en las 11 páginas.
+    - **CSS:** `.site-menu:focus { outline: none; }`.
+    - Versión de assets: `?v=20261201i`.

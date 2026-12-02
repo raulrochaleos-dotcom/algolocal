@@ -350,21 +350,25 @@
       if (a.getAttribute("href") === here) a.setAttribute("aria-current", "page");
     });
 
-    function open() {
+    // Con teclado, el foco va al primer enlace (y se ve su contorno). Con mouse
+    // o dedo, el foco va al menú completo, sin contorno: Safari pintaba un
+    // recuadro azul en "Proyectos" al abrir el menú con un clic.
+    function open(fromKeyboard) {
       menu.hidden = false;
       toggle.setAttribute("aria-expanded", "true");
       document.documentElement.classList.add("has-menu-open");
       requestAnimationFrame(function () { menu.classList.add("is-open"); });
       var first = menu.querySelector("a");
-      if (first) first.focus();
+      if (fromKeyboard && first) first.focus();
+      else menu.focus({ preventScroll: true });
     }
 
-    function close() {
+    function close(fromKeyboard) {
       menu.classList.remove("is-open");
       toggle.setAttribute("aria-expanded", "false");
       document.documentElement.classList.remove("has-menu-open");
       menu.hidden = true;
-      toggle.focus();
+      if (fromKeyboard) toggle.focus();
     }
 
     // Al bajar, el botón se va; al subir (o arriba del todo), regresa
@@ -377,14 +381,16 @@
       lastY = y;
     }, { passive: true });
 
-    toggle.addEventListener("click", function () {
-      if (menu.hidden) { open(); } else { close(); }
+    // Enter o Espacio sobre el botón disparan un clic con detail = 0
+    toggle.addEventListener("click", function (e) {
+      var fromKeyboard = e.detail === 0;
+      if (menu.hidden) { open(fromKeyboard); } else { close(fromKeyboard); }
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && !menu.hidden) close();
+      if (e.key === "Escape" && !menu.hidden) close(true);
     });
     menu.addEventListener("click", function (e) {
-      if (e.target.closest("a")) close();
+      if (e.target.closest("a")) close(false);
     });
   }
 

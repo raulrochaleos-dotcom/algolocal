@@ -212,6 +212,14 @@
 - **Síntoma:** en la fila de 4 reels de 332 px, los dos reels horizontales se veían chiquitos y con espacio en blanco abajo. La fila estira todos los elementos a la altura del más alto.
 - **Solución:** rejilla de 2 columnas, cada una de hasta 540 px (el máximo del embed), con `align-items: start` para que cada tarjeta tome su propia altura.
 
+### 2026-12-01 · Recuadro azul en "Proyectos" al abrir el menú (Safari)
+- **Síntoma:** al abrir el menú con un clic, "Proyectos" aparecía dentro de un recuadro azul.
+- **Causa:** al abrirse, el menú le pasaba el foco al primer enlace con `first.focus()`, y Safari pinta `:focus-visible` aunque se haya abierto con el mouse.
+- **Solución:**
+  - Si se abre con teclado (Enter o Espacio dan un clic con `e.detail === 0`), el foco va al primer enlace y se ve su contorno.
+  - Si se abre con mouse o dedo, el foco va al contenedor `.site-menu` (`tabindex="-1"`, sin contorno) y Tab lleva al primer enlace.
+  - Al cerrar, el foco regresa al botón solo si se cerró con teclado.
+
 ## Instagram
 
 ### 2026-12-01 · Fila con scroll lateral: centrar sin cortar el inicio

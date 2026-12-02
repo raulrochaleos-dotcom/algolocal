@@ -68,6 +68,11 @@
   display: none;
 }
 
+/* El menú recibe el foco al abrirse con mouse o dedo: sin contorno */
+.site-menu:focus {
+  outline: none;
+}
+
 .site-menu.is-open {
   opacity: 1;
 }
