@@ -430,3 +430,8 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Reels:** rejilla de 2 columnas de hasta 540 px, cada tarjeta con su propia altura y el encabezado centrado (`.case-section__head--center`). En celular, una columna.
     - **CSS retirado:** `.case-hero-loop` y `.case-logo-hero__title--caps`, que ya no se usaban.
     - Versión de assets: `?v=20261201f`.
+155. **(1 dic) Costa Rica · Moana pasa al número 3** (lo pidió Raúl). Nuevo orden: 01 Maja, 02 Diego, 03 Costa Rica, 04 Toño, 05 Regalando.
+    - **Inicio:** el bloque se movió después de Diego. Se renumeró y se ajustaron los colores para seguir la rotación (03 verde, 04 amarillo, 05 azul), con los modificadores de `.client-feature` que corresponden.
+    - **/proyectos:** la tarjeta va en el lugar 03; Toño queda en 04 y Regalando en 05.
+    - **Siguiente proyecto:** Diego → Costa Rica → Toño → Regalando → Maja.
+    - `llms.txt` sigue el mismo orden. Solo cambió HTML, así que no hizo falta subir la versión de assets.
