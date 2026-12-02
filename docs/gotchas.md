@@ -192,6 +192,10 @@
 
 ## Instagram
 
+### 2026-12-01 · Fila con scroll lateral: centrar sin cortar el inicio
+- **Síntoma:** con `justify-content: center` en una fila que se desliza (`overflow-x: auto`), el primer elemento queda cortado y no se puede llegar a él.
+- **Solución:** no centrar con `justify-content`. Usar `margin-left: auto` en el primero y `margin-right: auto` en el último: centran cuando sobra espacio y valen 0 cuando hay que deslizar. Ver `.case-reels` en `case.css`.
+
 ### 2026-11-27 · Los reels de Instagram no se reproducen solos
 - **Hecho:** el embed oficial de Instagram (blockquote + embed.js → iframe) no acepta autoplay. Agregar atributos o parámetros no hace nada, y al dar clic lleva a Instagram.
 - **Si se quiere autoplay:** usar MP4 propio con `autoplay muted loop playsinline` (o `data-play-on-view`), o Vimeo sin sonido.

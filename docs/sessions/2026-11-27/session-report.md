@@ -400,3 +400,9 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Galería:** volcán a todo lo ancho; luego snorkel y camioncito; lancha cenital y río; barco estacionado y coche. Después siguen las demás: playa con selva (antes portada, ahora a todo lo ancho), surf cenital, playa, lancha llegando, grupo flotando, surf (a todo lo ancho), cascada y grupo en la arena.
     - **Limpieza:** se renombró `hero-playa-selva` a `playa-selva`. Se borraron `isla-arrecife.*`, `tarjeta-*` (grupo flotando) y `og-moana.jpg`, que ya no se usaban.
     - Versión de assets: `?v=20261201b`.
+152. **(1 dic) Moana: "Contenido diario" con 4 reels de Instagram.** Raúl mandó los links: `DbvaS_dRpim`, `Dbs0vBzRPp2`, `DboNCi-JCqD` y `Db879DBx54A`. Se quitaron los parámetros de rastreo de las URLs y se respetó su orden.
+    - **Lugar:** después del reto y la idea, que explican que el recap salía cada mañana en Instagram, y antes del recorrido.
+    - **Componente nuevo, `.case-reels`:** los 4 van en una fila (332 px cada uno a 1440 px de pantalla). Si no caben, se deslizan de lado con snap; en celular se ve uno y se asoma el siguiente. El script de Instagram ya se cargaba de forma diferida desde `main.js`. No se pusieron reproducciones, porque no llegaron.
+    - **Colores:** el recorrido pasa a azul (punto y flecha) y "Contenido diario" va en amarillo, para repartir los colores.
+    - En la caja de pruebas no hay acceso a Instagram: el acomodo se revisó simulando el tamaño del embed.
+    - Versión de assets: `?v=20261201c`.

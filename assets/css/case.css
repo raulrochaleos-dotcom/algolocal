@@ -926,7 +926,7 @@
   font-weight: 600;
 }
 
-.case-route__arrow { color: var(--brand-yellow); }
+.case-route__arrow { color: var(--brand-blue); }
 
 .case-route__list {
   display: grid;
@@ -992,4 +992,42 @@
 
   .case-loops__item--wide { grid-column: 1 / -1; }
   .case-loops__item--wide video { aspect-ratio: 21 / 9; }
+}
+
+/* Reels de Instagram en una fila. Si no caben (celular, tablet), se deslizan
+   de lado. Instagram no deja que el embed mida menos de ~326 px. Los márgenes
+   automáticos centran la fila cuando sobra espacio, sin cortar el inicio
+   cuando hay que deslizar. */
+.case-reels {
+  display: flex;
+  gap: 16px;
+  margin: 48px calc(var(--gutter) * -1) 0;
+  padding: 0 var(--gutter) 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 var(--gutter);
+  scrollbar-width: thin;
+}
+
+.case-reels .reel {
+  flex: 1 0 326px;
+  max-width: 420px;
+  min-height: calc(326px * 1.25 + 230px); /* reserva el espacio mientras carga Instagram */
+  scroll-snap-align: start;
+}
+
+.case-reels .reel:first-child { margin-left: auto; }
+.case-reels .reel:last-child { margin-right: auto; }
+
+.case-reels .reel .instagram-media {
+  max-width: 100% !important;
+}
+
+@media (max-width: 640px) {
+  .case-reels { gap: 12px; }
+
+  .case-reels .reel {
+    flex: 0 0 min(326px, 82vw);
+    min-height: calc(min(326px, 82vw) * 1.25 + 230px);
+  }
 }
