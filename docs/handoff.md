@@ -53,16 +53,16 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
 - **Raúl:** confirmar el título de Diego. El deck de patrocinio dice "Tricampeón nacional (Duplas Pro y Solos Pro)" y el brief del caso dice "bicampeón nacional en duplas". En la página quedó lo del brief.
 - **Raúl:** mandar los nombres completos de quienes aparecen solo con su @ en los créditos del caso Diego (clohdezgoo, gabriacbdo, thehiperion, sofiagtzreyes, usavich_macias, cesarpacheco.g, coachyorch) y el apellido completo de Leo Olvera, si se quiere.
 
-## Caso Moana · Una semana en Costa Rica (1 dic)
-- Ya está publicado: `/clientes/moana`, 05 en el inicio y en /proyectos. Tiene 16 tomas en loop en `assets/video/clients/moana/` (17 MB en total). Cada video se descarga solo cuando aparece en pantalla.
-- **Portada del proyecto:** Isla Tortuga. Sale arriba del caso, en el 05 del inicio, en la tarjeta de /proyectos y en la imagen para compartir. La galería sigue el orden de Raúl: volcán (a todo lo ancho), snorkel, camioncito, lancha cenital, río, barco estacionado y coche. La isla no se repite en la galería.
-- **Raúl (decidir):** las otras 7 tomas que no mencionó siguen después de las suyas. ¿Se quedan o se quitan? Y si quería el volcán arriba del caso, con la isla solo como portada en el inicio y en /proyectos, es un cambio rápido.
-- **Hecho:** "Contenido diario" con los 4 reels de Instagram, en el orden en que los mandó Raúl (`DbvaS_dRpim`, `Dbs0vBzRPp2`, `DboNCi-JCqD`, `Db879DBx54A`). Van en una fila; en celular se deslizan de lado.
-- **Raúl (opcional):** las reproducciones de cada reel, si se quieren mostrar debajo (como en Maja). No se inventan.
-- **Raúl:** mandar el link del aftermovie (Vimeo o YouTube) para ponerlo como video con sonido.
-- **Raúl:** confirmar los datos del borrador que quedaron publicados: del 1 al 8 de agosto de 2026, siete viajeros de siete países, 8 días, 2 destinos, 12+ experiencias, Santa Teresa → La Fortuna, y "Moana · Anahí (@moana.hauu)" en créditos.
-- Cambio de texto: "Hike en Cabo Blanco" quedó como "Caminata en Cabo Blanco".
-- **Agente:** los estilos de 3 reels en fila (`.client__reels--3`, `.reel__caption`, `.client__handle`, `--reel-w-3`) siguen en el CSS por si se usan.
+## Caso Moana · Costa Rica (1 dic)
+- **Cómo quedó, por petición de Raúl:**
+  - Título COSTA RICA.
+  - Portada con la recopilación automática de las 16 tomas, en el orden que él dio y con el volcán primero. Archivos: `recopilacion-21x9.mp4` para computadora (5.6 MB) y `recopilacion-4x5.mp4` para celular (3.3 MB).
+  - Luego "Publicaciones favoritas del viaje" con los 4 reels, créditos y siguiente proyecto.
+- **Portada del proyecto fuera del caso:** Isla Tortuga, en el 05 del inicio, la tarjeta de /proyectos y la imagen para compartir.
+- **Se quitaron, porque "se pierde mucho":** las cifras, el reto y la idea, el recorrido y la galería de tomas. Si se quieren de vuelta, están en el commit `a5f1335`. Los estilos (`.case-facts`, `.case-route`, `.case-loops`) siguen en `case.css`.
+- **Raúl (opcional):** las reproducciones de cada reel, si se quieren mostrar. No se inventan.
+- **Raúl:** el link del aftermovie (Vimeo o YouTube), si se quiere agregar con sonido.
+- **Raúl:** confirmar los datos que siguen publicados: del 1 al 8 de agosto de 2026 en el caso; siete viajeros de siete países en el inicio, /proyectos, la descripción y `llms.txt`; y "Moana · Anahí (@moana.hauu)" en créditos.
 
 ## Subpáginas y menú
 - **Raúl (decidir):** ¿pasamos `/clientes/…` a `/proyectos/…`? Las direcciones viejas se redirigen solas.

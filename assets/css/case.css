@@ -832,6 +832,9 @@
   letter-spacing: -0.02em;
 }
 
+/* Título de caso en mayúsculas (como el logotipo: letras juntas) */
+.case-logo-hero__title--caps { text-transform: uppercase; }
+
 /* Video de YouTube a 16:9 */
 .case-doc__screen--embed iframe {
   display: block;
@@ -872,8 +875,6 @@
 @media (min-width: 900px) {
   .case-hero-loop video { aspect-ratio: 21 / 9; }
 
-  /* Tomas con lo importante arriba (la cima de Isla Tortuga): recorte más alto */
-  .case-hero-loop--top video { object-position: 50% 18%; }
 }
 
 /* Cifras del proyecto: número + etiqueta, con la línea de color arriba */

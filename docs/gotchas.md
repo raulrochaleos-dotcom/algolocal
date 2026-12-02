@@ -190,6 +190,15 @@
 ### 2026-12-01 · Loop de video sin salto
 - **Solución:** cruzar los últimos ~0.6 s del tramo con su inicio (`xfade` de ffmpeg). Así el último cuadro coincide con el primero y no se nota dónde vuelve a empezar. Receta en el session report (punto 148).
 
+### 2026-12-01 · Video distinto para computadora y para celular
+- **Solución:** usar `<source media="(min-width: 900px)">` dentro de `<video>`. Chrome y Firefox lo soportan otra vez desde la versión 120; Safari, desde siempre. Poner primero la versión de computadora: un navegador que ignore `media` toma la primera, y en celular el recorte con `object-fit` la deja aceptable.
+- El navegador elige la fuente al cargar la página, no al cambiar el tamaño de la ventana.
+
+### 2026-12-01 · En pruebas locales no se puede adelantar un video
+- **Síntoma:** con `python3 -m http.server`, cambiar `currentTime` no movía el video y las capturas salían siempre en el mismo cuadro.
+- **Causa:** ese servidor no responde peticiones `Range`, así que el navegador no puede saltar dentro del archivo. En Vercel sí funciona.
+- **Solución:** revisar los cuadros directo del archivo con ffmpeg (`-ss`).
+
 ## Instagram
 
 ### 2026-12-01 · Fila con scroll lateral: centrar sin cortar el inicio

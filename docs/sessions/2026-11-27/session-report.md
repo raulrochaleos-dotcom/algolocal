@@ -406,3 +406,15 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **Colores:** el recorrido pasa a azul (punto y flecha) y "Contenido diario" va en amarillo, para repartir los colores.
     - En la caja de pruebas no hay acceso a Instagram: el acomodo se revisó simulando el tamaño del embed.
     - Versión de assets: `?v=20261201c`.
+153. **(1 dic) Moana: portada COSTA RICA con la recopilación de todas las tomas, y directo a las publicaciones** (lo pidió Raúl: "se pierde mucho").
+    - **Se quitaron:** las cifras, el reto y la idea, el recorrido y la galería.
+    - **Queda:** portada (etiqueta "Moana · Video de viaje", título "Costa Rica" en mayúsculas con `.case-logo-hero__title--caps` y la fecha), recopilación, "Publicaciones favoritas del viaje" (4 reels), créditos y siguiente proyecto.
+    - **Recopilación:** 16 tomas, en el orden de Raúl (volcán, isla, snorkel, camioncito, lancha cenital, río, barco, coche, y luego las demás). Cada tramo dura 2.4 s y se funde con el siguiente en 0.4 s; el final se funde con el inicio, así que el loop no tiene salto. Dura 32 s, es automática, sin sonido y solo corre mientras se ve.
+    - **Dos encuadres, cada uno ajustado por toma:**
+      - Computadora: 21:9 a 1512×648, CRF 34, 5.6 MB.
+      - Celular: 4:5 a 640×800, CRF 33, 3.3 MB.
+      - El navegador elige con `<source media="(min-width: 900px)">`.
+      - El script de referencia está en el punto 148 (mismo `xfade`); los recortes salen de `crop` con la posición elegida en cada toma.
+    - **Archivos:** se borraron los 15 loops sueltos y sus pósters. Se quedan `isla-tortuga.*` (portada en el inicio) y `tarjeta-isla-*`.
+    - **JSON-LD:** nuevo VideoObject `#recopilacion`. Título de la página: "Costa Rica · Video de viaje para Moana".
+    - Versión de assets: `?v=20261201d`.
