@@ -536,11 +536,5 @@
 }
 .client-feature__media video { aspect-ratio: 1280 / 624; }
 
-/* Variante azul y video ancho (Moana): 16:9 en celular, 21:9 en computadora */
+/* Variante azul (Regalando Sonrisas, 05) */
 .client-feature--blue { --c: var(--brand-blue); }
-.client-feature__media--wide video { aspect-ratio: 16 / 9; }
-
-@media (min-width: 900px) {
-  .client-feature__media--wide video { aspect-ratio: 21 / 9; }
-  .client-feature__media--top video { object-position: 50% 18%; }
-}

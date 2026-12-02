@@ -435,3 +435,15 @@ Ver [`docs/gotchas.md`](../../gotchas.md). Hubo un push rechazado hasta instalar
     - **/proyectos:** la tarjeta va en el lugar 03; Toño queda en 04 y Regalando en 05.
     - **Siguiente proyecto:** Diego → Costa Rica → Toño → Regalando → Maja.
     - `llms.txt` sigue el mismo orden. Solo cambió HTML, así que no hizo falta subir la versión de assets.
+156. **(1 dic) Costa Rica en el inicio con la misma portada del caso, ajustes de títulos y nuevo orden** (lo pidió Raúl).
+    - **Inicio, 03:** en lugar del loop de la isla, va la portada del caso a pantalla completa: la recopilación con "Moana · Video de viaje", COSTA RICA, la fecha y "Ver el caso". Todo el bloque es un enlace, y el botón de pausar queda encima.
+      - Los estilos de `.case-hero-full` pasaron de `case.css` a `components.css` para usarse en las dos páginas. Variante nueva: `.case-hero-full__link` y `__cta`.
+      - En el inicio el video usa `preload="none"`: se descarga cuando aparece y se comparte en caché con el caso.
+      - `heroAutoplay()` ahora atiende todas las portadas con `data-autoplay-always`, a través de `setupAutoplayVideo()`.
+      - Se borraron `isla-tortuga.mp4` y `.jpg`, que ya no se usaban, y las clases `client-feature__media--wide` y `--top`.
+    - **Caso:**
+      - "Publicaciones favoritas del viaje" va en un solo renglón con `.case-section__title--one-line`; en pantallas angostas se achica para caber.
+      - "¿Cómo lo VIVIMOS?": VIVIMOS en mayúsculas y verde (`.case-key--green`) y el signo en negro. El título y el párrafo van centrados.
+    - **Orden:** 04 Regalando Sonrisas (amarillo) y 05 Toño Navarro (azul). El siguiente proyecto de Costa Rica es Regalando; luego Toño y después Maja. `llms.txt` sigue el mismo orden.
+    - **Arreglo:** al mover el CSS quedó una llave de `@media` fuera de lugar y las reglas del enlace no se aplicaban en computadora. Se corrigió y se revisó que todas las llaves de los CSS estén balanceadas.
+    - Versión de assets: `?v=20261201h`.

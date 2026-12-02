@@ -471,3 +471,150 @@
   align-items: center;
 }
 
+/* --- Portada a pantalla completa con video (caso Costa Rica · Moana, y su bloque en el inicio) ---
+   El video llena la pantalla y el título va encima, en blanco, con una capa
+   ligera de negro para que se lea. */
+.case-hero-full {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  height: 100svh;
+  min-height: 480px;
+  overflow: hidden;
+  color: #FFFFFF;
+  text-align: center;
+  background: var(--color-line);
+}
+
+.case-hero-full__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.case-hero-full::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.08) 45%, rgba(0, 0, 0, 0.32) 100%);
+  pointer-events: none;
+}
+
+.case-hero-full > :not(.case-hero-full__media) {
+  position: relative;
+  z-index: 1;
+}
+
+.case-hero-full__text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 0 var(--gutter);
+}
+
+.case-hero-full__client,
+.case-hero-full__date {
+  margin: 0;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.case-hero-full__title {
+  margin: 0;
+  font-size: var(--fs-hero-title);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Pausar / reproducir (abajo a la derecha, discreto) */
+.case-hero-full .case-hero-full__toggle {
+  position: absolute;
+  right: var(--gutter);
+  bottom: 28px;
+  min-height: var(--target-min);
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  font: inherit;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  background: rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.case-hero-full__toggle:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 3px;
+}
+
+/* "Desliza" al centro, abajo */
+.case-hero-full .case-hero-full__cue {
+  position: absolute;
+  left: 50%;
+  bottom: 28px;
+  translate: -50% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  font-size: var(--fs-label);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.case-hero-full__cue-line {
+  width: 1px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 899px) {
+  .case-hero-full .case-hero-full__toggle { bottom: 24px; }
+  .case-hero-full .case-hero-full__cue { bottom: 20px; }
+}
+
+/* Variante para el inicio: todo el bloque es un enlace al caso; el botón de
+   pausar queda encima del enlace */
+.case-hero-full .case-hero-full__link {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 0 var(--gutter);
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.case-hero-full__link:hover { color: #FFFFFF; }
+
+.case-hero-full__link:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: -8px;
+}
+
+.case-hero-full__cta {
+  margin-top: 8px;
+  font-size: var(--fs-small);
+  font-weight: 500;
+  border-bottom: 1px solid currentColor;
+}
+
+.case-hero-full .case-hero-full__toggle { z-index: 2; }

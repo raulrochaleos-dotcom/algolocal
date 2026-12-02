@@ -43,12 +43,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
   <!-- ===== Estilos (orden: tokens → base → componentes → secciones → portada) ===== -->
-  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261201f">
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261201f">
-  <link rel="stylesheet" href="/assets/css/components.css?v=20261201f">
-  <link rel="stylesheet" href="/assets/css/menu.css?v=20261201f">
-  <link rel="stylesheet" href="/assets/css/sections.css?v=20261201f">
-  <link rel="stylesheet" href="/assets/css/hero.css?v=20261201f">
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=20261201h">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261201h">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20261201h">
+  <link rel="stylesheet" href="/assets/css/menu.css?v=20261201h">
+  <link rel="stylesheet" href="/assets/css/sections.css?v=20261201h">
+  <link rel="stylesheet" href="/assets/css/hero.css?v=20261201h">
 
   <!-- ===== Datos estructurados (schema.org, JSON-LD) ===== -->
   <script type="application/ld+json">
@@ -117,7 +117,7 @@
   }
   </script>
 
-  <script src="/assets/js/main.js?v=20261201f" defer></script>
+  <script src="/assets/js/main.js?v=20261201h" defer></script>
 </head>
 <body>
 
@@ -289,29 +289,59 @@
         </div>
       </div>
 
-      <div class="client-feature reveal">
-        <a class="client-feature__head" href="/clientes/moana" aria-label="Ver el caso Moana · Una semana en Costa Rica">
-          <span class="client-feature__meta">Capturar de día, editar de noche, publicar al amanecer · Ver el caso <span aria-hidden="true">→</span></span>
+      <!-- Misma portada que el caso: la recopilación de todas las tomas, sola y sin sonido -->
+      <div class="case-hero-full case-hero-full--cover">
+        <video class="case-hero-full__media" data-autoplay-always autoplay muted loop playsinline preload="none"
+          width="1440" height="810"
+          poster="/assets/img/clients/moana/recopilacion-16x9.jpg"
+          data-poster-portrait="/assets/img/clients/moana/recopilacion-9x16.jpg"
+          aria-hidden="true">
+          <source src="/assets/video/clients/moana/recopilacion-16x9.mp4" type="video/mp4" media="(orientation: landscape)">
+          <source src="/assets/video/clients/moana/recopilacion-9x16.mp4" type="video/mp4">
+        </video>
+        <a class="case-hero-full__link" href="/clientes/moana" aria-label="Ver el caso Costa Rica, video de viaje para Moana">
+          <span class="case-hero-full__client">Moana · Video de viaje</span>
+          <span class="case-hero-full__title">Costa Rica</span>
+          <span class="case-hero-full__date">Del 1 al 8 de agosto de 2026</span>
+          <span class="case-hero-full__cta">Ver el caso <span aria-hidden="true">→</span></span>
         </a>
-        <a class="client-feature__media client-feature__media--wide client-feature__media--top" href="/clientes/moana" tabindex="-1" aria-hidden="true">
-          <video data-play-visible muted loop playsinline preload="none" width="1600" height="900" poster="/assets/img/clients/moana/isla-tortuga.jpg">
-            <source src="/assets/video/clients/moana/isla-tortuga.mp4" type="video/mp4">
-          </video>
-        </a>
+        <button class="case-hero-full__toggle" type="button" data-video-toggle aria-pressed="false">Pausar</button>
       </div>
     </section>
 
-    <!-- 04 · Toño Navarro (marketing político) -->
-    <section class="client" id="tono-navarro" aria-labelledby="tono-title">
+    <!-- 04 · Regalando Sonrisas (responsabilidad social) -->
+    <section class="client" id="regalando-sonrisas" aria-labelledby="sonrisas-title">
       <div class="client__intro">
         <div class="client__head reveal">
           <p class="label label--yellow">04 · Cliente</p>
+          <h2 class="client__name" id="sonrisas-title">Regalando Sonrisas</h2>
+          <p class="client__summary">Responsabilidad social: desde 2023 donamos nuestro servicio para contar este proyecto. 2026 es nuestra cuarta edición.</p>
+        </div>
+      </div>
+
+      <div class="client-feature client-feature--yellow reveal">
+        <a class="client-feature__head" href="/clientes/regalando-sonrisas" aria-label="Ver el caso Regalando Sonrisas">
+          <img class="client-feature__logo client-feature__logo--badge" src="/assets/img/clients/regalando-sonrisas/logo.png" alt="Regalando Sonrisas" width="959" height="584" loading="lazy" decoding="async">
+          <span class="client-feature__meta">Cuatro años contando su historia · Ver el caso <span aria-hidden="true">→</span></span>
+        </a>
+        <div class="client-feature__media">
+          <iframe src="https://www.youtube-nocookie.com/embed/LyGS-uKT-a4?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=LyGS-uKT-a4&amp;rel=0&amp;playsinline=1" title="Regalando Sonrisas — video de ALGOLOCAL" loading="lazy"
+            allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · Toño Navarro (marketing político) -->
+    <section class="client" id="tono-navarro" aria-labelledby="tono-title">
+      <div class="client__intro">
+        <div class="client__head reveal">
+          <p class="label label--blue">05 · Cliente</p>
           <h2 class="client__name" id="tono-title">Toño Navarro</h2>
           <p class="client__summary">Marketing político: dirección creativa, dirección y edición de su video de presentación.</p>
         </div>
       </div>
 
-      <div class="client-feature client-feature--yellow reveal">
+      <div class="client-feature client-feature--blue reveal">
         <a class="client-feature__head" href="/clientes/tono-navarro" aria-label="Ver el caso Toño Navarro">
           <img class="client-feature__logo" src="/assets/img/clients/tono-navarro/logo-tono-navarro-v2.png" alt="Toño Navarro" width="1344" height="164" loading="lazy" decoding="async">
           <span class="client-feature__meta">Toda una vida en 1:30 · Ver el caso <span aria-hidden="true">→</span></span>
@@ -321,28 +351,6 @@
             <source src="/assets/video/clients/tono-navarro/inicio-loop.mp4" type="video/mp4">
           </video>
         </a>
-      </div>
-    </section>
-
-    <!-- 05 · Regalando Sonrisas (responsabilidad social) -->
-    <section class="client" id="regalando-sonrisas" aria-labelledby="sonrisas-title">
-      <div class="client__intro">
-        <div class="client__head reveal">
-          <p class="label label--blue">05 · Cliente</p>
-          <h2 class="client__name" id="sonrisas-title">Regalando Sonrisas</h2>
-          <p class="client__summary">Responsabilidad social: desde 2023 donamos nuestro servicio para contar este proyecto. 2026 es nuestra cuarta edición.</p>
-        </div>
-      </div>
-
-      <div class="client-feature client-feature--blue reveal">
-        <a class="client-feature__head" href="/clientes/regalando-sonrisas" aria-label="Ver el caso Regalando Sonrisas">
-          <img class="client-feature__logo client-feature__logo--badge" src="/assets/img/clients/regalando-sonrisas/logo.png" alt="Regalando Sonrisas" width="959" height="584" loading="lazy" decoding="async">
-          <span class="client-feature__meta">Cuatro años contando su historia · Ver el caso <span aria-hidden="true">→</span></span>
-        </a>
-        <div class="client-feature__media">
-          <iframe src="https://www.youtube-nocookie.com/embed/LyGS-uKT-a4?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=LyGS-uKT-a4&amp;rel=0&amp;playsinline=1" title="Regalando Sonrisas — video de ALGOLOCAL" loading="lazy"
-            allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </div>
       </div>
     </section>
 

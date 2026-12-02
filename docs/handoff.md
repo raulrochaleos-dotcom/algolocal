@@ -61,8 +61,8 @@ Resolver #1 y #2 (publicar), luego #4 y #5 (contenido de Maja).
   - Créditos.
 - **Raúl (revisar):** los textos de "¿Cómo lo vivimos?". La preproducción ("qué contar de cada excursión y con qué equipo") se redactó sin detalles suyos; ajustarla a lo que realmente se hizo.
 - **Raúl (revisar):** cómo se ven los reels en vivo. Dos son horizontales y antes salían aplastados en columnas de 332 px; ahora miden hasta 540 px y cada uno toma su propia altura. Si queda espacio en blanco dentro de alguno, es del embed de Instagram. La solución de fondo es subir los 4 videos de los reels como MP4 que se reproducen solos, con link a cada publicación (hace falta que Raúl mande los archivos).
-- **Orden de proyectos (1 dic, pedido por Raúl):** 01 Maja, 02 Diego, 03 Costa Rica · Moana, 04 Toño Navarro, 05 Regalando Sonrisas. Es el mismo en el inicio, en /proyectos y en el "siguiente proyecto" de cada caso.
-- **Portada del proyecto fuera del caso:** Isla Tortuga, en el 03 del inicio, la tarjeta de /proyectos y la imagen para compartir.
+- **Orden de proyectos (1 dic, pedido por Raúl):** 01 Maja, 02 Diego, 03 Costa Rica · Moana, 04 Regalando Sonrisas, 05 Toño Navarro. Es el mismo en el inicio, en /proyectos y en el "siguiente proyecto" de cada caso: Diego → Costa Rica → Regalando → Toño → Maja.
+- **Portada del proyecto fuera del caso:** en el 03 del inicio va la misma portada que en el caso (recopilación con COSTA RICA al centro y "Ver el caso"). La tarjeta de /proyectos y la imagen para compartir siguen con Isla Tortuga.
 - **Quitado antes:** las cifras, el recorrido y la galería de tomas (commit `a5f1335`). Los estilos siguen en `case.css`.
 - **Raúl (opcional):** las reproducciones de cada reel y el link del aftermovie.
 - **Raúl:** confirmar los datos publicados: del 1 al 8 de agosto de 2026, siete viajeros de siete países y "Moana · Anahí (@moana.hauu)" en créditos.

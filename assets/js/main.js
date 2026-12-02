@@ -229,15 +229,22 @@
   }
 
   /**
-   * Portada con video a pantalla completa (data-autoplay-always): se reproduce
-   * sola y sin sonido para todos, con un botón para pausar. Se pausa al salir
+   * Portadas con video a pantalla completa (data-autoplay-always): se reproducen
+   * solas y sin sonido para todos, con un botón para pausar. Se pausan al salir
    * de pantalla. Si el navegador bloquea el autoplay (por ejemplo, el modo de
    * bajo consumo del iPhone), en Safari se cambia por un <img> con el mismo
    * MP4: Safari lo reproduce como imagen animada.
    */
   function heroAutoplay() {
-    var video = document.querySelector("video[data-autoplay-always]");
-    if (!video) return;
+    document.querySelectorAll("video[data-autoplay-always]").forEach(setupAutoplayVideo);
+  }
+
+  function isWebKitSafari() {
+    var ua = navigator.userAgent;
+    return /AppleWebKit/.test(ua) && (!/Chrome|Chromium|Android|Edg\//.test(ua) || /CriOS|FxiOS|EdgiOS/.test(ua));
+  }
+
+  function setupAutoplayVideo(video) {
     var wrap = video.parentNode;
     var toggle = wrap.querySelector("[data-video-toggle]");
     var userPaused = false;
@@ -247,17 +254,13 @@
     }
     video.muted = true;
 
-    function isWebKitSafari() {
-      var ua = navigator.userAgent;
-      return /AppleWebKit/.test(ua) && (!/Chrome|Chromium|Android|Edg\//.test(ua) || /CriOS|FxiOS|EdgiOS/.test(ua));
-    }
-
     function swapToImage() {
       if (!isWebKitSafari() || !video.parentNode) return;
       var img = document.createElement("img");
       img.className = video.className;
       img.src = video.currentSrc || video.querySelector("source:last-of-type").src;
       img.alt = video.getAttribute("aria-label") || "";
+      if (video.getAttribute("aria-hidden") === "true") img.setAttribute("aria-hidden", "true");
       wrap.replaceChild(img, video);
       if (toggle) toggle.hidden = true;
     }
